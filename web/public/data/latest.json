@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-11-28T16:56:59.753063+00:00",
+  "generated_at": "2026-11-28T22:50:06.182192+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -179,6 +179,746 @@
   ],
   "articles": [
     {
+      "id": "557ff68f61e79bbc8c2a",
+      "source_id": "orf",
+      "title": "Im Opernmantel durch den Winter",
+      "url": "https://orf.at/stories/3449334/",
+      "summary": "Nicht die Daunenjacke, sondern der Opernmantel gilt laut Modemagazinen wie „Vogue“, „Elle“ und „Harper’s Bazaar“ pünktlich zu Beginn der Adventszeit als das „Must-have“ der Saison. Gefallen daran fand zuletzt eine Schar an Promis von Supermodel Kate Moss über Modeikone Hailey Bieber bis hin zu Schauspielerin Jennifer Lawrence. Ihr Motto? Je opulenter, desto besser.",
+      "published_at": "2026-11-28T22:44:50+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Lifestyle"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "db5414ea5258769a1307",
+      "source_id": "fox-politics",
+      "title": "Fort Hood terrorist fights Texas transfer as feds call last-minute execution challenge 'meritless'",
+      "url": "https://www.foxnews.com/politics/fort-hood-terrorist-fights-texas-transfer-feds-call-last-minute-execution-challenge-meritless",
+      "summary": "Convicted Fort Hood mass shooter Nidal Hasan is fighting his transfer to Texas and renewing his bid to halt his execution, even as federal attorneys argue his anticipated legal claims are meritless and further delays would harm his victims and their families. In an 11-page filing Saturday in the U.S. District Court for the District of Kansas, American Civil Liberties Union (ACLU) attorneys argued Hasan should remain at Fort Leavenworth, Kansas, while he pursues a constitutional challenge to his death sentence. Hasan, 56, is scheduled to be executed Thursday for the 2009 massacre that killed 13",
+      "published_at": "2026-11-28T22:39:51+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "cde20075-3a9f-51da-8554-64121d1ac574",
+        "fnc",
+        "Fox News",
+        "fox-news/us/military/army",
+        "fox-news/politics/federal-judges",
+        "fox-news/us/military/military-trials",
+        "fox-news/us/terror",
+        "fox-news/politics/justice-department",
+        "fox-news/politics/defense/threats",
+        "fox-news/us/us-regions/midwest/kansas"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "4d7bf080711f61679fcd",
+      "source_id": "fox-politics",
+      "title": "Virginia sheriff's ICE partnership halted by court ruling after 330 inmate transfers this year",
+      "url": "https://www.foxnews.com/politics/virginia-sheriffs-ice-partnership-halted-court-ruling-330-inmate-transfers-year",
+      "summary": "A Virginia sheriff's office is suspending its agreement with ICE after a federal appeals court cleared the way for a law signed by Democratic Gov. Abigail Spanberger imposing sweeping restrictions on local law enforcement cooperation with federal immigration authorities. The Loudoun County Sheriff's Office announced it would suspend what is called a 287(g) agreement with ICE, which allows federal immigration authorities to deputize state and local law enforcement officers, after the 4th U.S. Circuit Court of Appeals on Monday lifted a preliminary injunction blocking key provisions of the law S",
+      "published_at": "2026-11-28T22:39:08+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "3846ba0b-2fb1-5b18-9972-3d119b3b39fd",
+        "fnc",
+        "Fox News",
+        "fox-news/us/us-regions/southeast/virginia",
+        "fox-news/person/abigail-spanberger",
+        "fox-news/politics/judiciary/state-and-local",
+        "fox-news/us/crime/police-and-law-enforcement",
+        "fox-news/politics/executive/homeland-security",
+        "fox-news/us/immigration/deportation",
+        "fox-news/politics"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "c221884fa2afcfbd9db5",
+      "source_id": "standard",
+      "title": "Real Madrid kassiert 1:2-Heimniederlage gegen Deportivo Alaves",
+      "url": "https://www.derstandard.at/story/3000000351520/real-madrid-kassiert-12-heimniederlage-gegen-deportivo-alaves?ref=rss",
+      "summary": "Mbappé gelang nach 2:0-Führung der Gäste nur noch Resultatskosmetik, Bellingham im Finish ausgeschlossen",
+      "published_at": "2026-11-28T22:26:41+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "7ecb9b1b7234121b075a",
+      "source_id": "orf",
+      "title": "DR Kongo kämpft für höhere Kobaltpreise",
+      "url": "https://orf.at/stories/3449357/",
+      "summary": "Der weltweit führende Produzent und Exporteur von Kobalt, die Demokratische Republik Kongo (DR Kongo) hat ein umfassendes Exportverbot für das Metall erlassen. Gelten soll das Ausfuhrverbot aus dem derzeit von einer Ebola-Epidemie gebeutelten Land ab Montag. Kobalt wird für wiederaufladbare Batterien etwa für E-Autos verwendet. Ziel der Maßnahme ist es, die Weltmarktpreise zu stützen.",
+      "published_at": "2026-11-28T22:11:23+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "3903a5ce979175524228",
+      "source_id": "orf",
+      "title": "Spanien-Wahl: Sanchez droht Abwahl",
+      "url": "https://orf.at/stories/3449564/",
+      "summary": "",
+      "published_at": "2026-11-28T22:09:36+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "7be43de7275e3a45827e",
+      "source_id": "guardian-us",
+      "title": "Cair-Minnesota mourns death of Somali American Uber driver after brutal attack",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
+      "summary": "Mohamed Yusuf passes away from injuries sustained during attack that family says ‘appears to be a hate crime’ The Minnesota chapter of the Council on American-Islamic Relations (Cair-Minnesota), the country’s largest Muslim civil rights and advocacy organization, expressed its condolences at the death of a Somali American Uber driver, who passed away this morning after an allegedly brutal attack that his family says “appears to be a hate crime”. Mohamed Yusuf passed away this morning at Hennepin County medical center from injuries sustained during the 14 November attack. Continue reading...",
+      "published_at": "2026-11-28T21:47:15+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "Keely Aouga",
+      "categories": [
+        "Minnesota",
+        "US news",
+        "Religion",
+        "Islam",
+        "Islamophobia"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "83f2e7502eae44dffbb8",
+      "source_id": "fox-politics",
+      "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
+      "url": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice",
+      "summary": "A new lawsuit accuses the Trump administration of weaponizing federal grand jury subpoenas to unmask anonymous social media users, including one who expressed a desire to kill Immigration and Customs Enforcement (ICE) officers and another who likened an agent to a \"rabid dog\" who should be \"put down.\" The American Civil Liberties Union (ACLU) filed a lawsuit on behalf of four anonymous social media users seeking to shut down a federal investigation dubbed \"Investigation 18,\" alleging the government is violating Americans' First and Fourth Amendment rights by investigating protected political s",
+      "published_at": "2026-11-28T21:28:33+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "f1f20214-94c9-5564-8c4a-52dda20b7a4f",
+        "fnc",
+        "Fox News",
+        "fox-news/us/personal-freedoms/first-amendment",
+        "fox-news/us/personal-freedoms/bill-of-rights",
+        "fox-news/politics/judiciary/federal-courts",
+        "fox-news/politics/executive/homeland-security",
+        "fox-news/politics/justice-department",
+        "fox-news/politics/attorney-general",
+        "fox-news/us/immigration/immigrant-rights"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "fe53b52fa20de69f97b0",
+      "source_id": "orf",
+      "title": "Israel: Eisenkot und Netanjahu vereinbaren Treffen",
+      "url": "https://orf.at/stories/3449562/",
+      "summary": "",
+      "published_at": "2026-11-28T21:15:37+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "d601e47c70484871f787",
+      "source_id": "telegraph",
+      "title": "New Zealand batter unruly England to earn revenge in Nations Championship",
+      "url": "https://www.telegraph.co.uk/rugby-union/2026/11/28/england-v-new-zealand-live-score-nations-championship/",
+      "summary": "New Zealand batter unruly England to earn revenge in Nations Championship",
+      "published_at": "2026-11-28T21:12:07+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "Fiona Tomas",
+      "categories": [
+        "topics:organisations/rugby-nations-championship",
+        "topics:organisations/england-rugby-union-team",
+        "topics:organisations/new-zealand-rugby-union-team",
+        "topics:people/steve-borthwick",
+        "structure:apple-news-free",
+        "structure:rugby-union",
+        "structure:sport",
+        "structure:live-priority"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "19d49dd756ae35ae2c8d",
+      "source_id": "guardian-us",
+      "title": "Tua Tagovailoa released by Falcons after just three passes thrown for Atlanta",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/atlanta-falcons-release-tua-tagovailoa",
+      "summary": "Tagovailoa made one appearance for Atlanta this season Oblique injury kept him out of Atlanta’s season opener Quarterback spent his first six NFL seasons with Miami Tua Tagovailoa’s time with the Atlanta Falcons is over after less than a season. The Falcons released the quarterback on Saturday, a day before their road game against the Minnesota Vikings. Continue reading...",
+      "published_at": "2026-11-28T21:11:53+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "Agencies",
+      "categories": [
+        "Atlanta Falcons",
+        "NFL",
+        "Sport",
+        "US sports"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "37ffff00d6be3acb45b6",
+      "source_id": "standard",
+      "title": "Rapid prolongiert Siegeslauf bei Austria Lustenau",
+      "url": "https://www.derstandard.at/story/3000000351518/rapid-prolongierte-siegeslauf-mit-32-in-lustenau?ref=rss",
+      "summary": "Hütteldorfer gewinnen 3:2 in Vorarlberg und liegen nach dem elften Pflichtspielsieg en suite vorerst neun Punkte vor Verfolger Salzburg",
+      "published_at": "2026-11-28T20:29:14+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "4a58faecae4de75d575d",
+      "source_id": "standard",
+      "title": "Arabische Partei in Israel stuft Hamas als Terrorgruppe ein",
+      "url": "https://www.derstandard.at/story/3000000351519/arabische-partei-in-israel-stuft-hamas-als-terrorgruppe-ein?ref=rss",
+      "summary": "Mansur Abbas, Vorsitzender der Raam-Partei, kam damit einer Bedingung nach, die Eisenkot für die Beteiligung an einer Koalition gesetzt hatte",
+      "published_at": "2026-11-28T20:02:23+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "628356d5b80d42a92ce5",
+      "source_id": "telegraph",
+      "title": "Russell beats frustrated Antonelli to pole in Qatar",
+      "url": "https://www.telegraph.co.uk/formula-1/2026/11/28/qatar-grand-prix-2026-qualifying-f1-live-latest-updates/",
+      "summary": "Russell beats frustrated Antonelli to pole in Qatar",
+      "published_at": "2026-11-28T19:41:59+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "Luke Slater",
+      "categories": [
+        "topics:in-the-news/f1-live",
+        "topics:events/formula-1-grand-prix",
+        "topics:places/qatar",
+        "topics:people/george-russell",
+        "topics:people/lewis-hamilton",
+        "topics:people/max-verstappen",
+        "structure:apple-news-free",
+        "structure:formula-1",
+        "structure:sport",
+        "structure:us-content"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "fd0553808655ca1d42e9",
+      "source_id": "orf",
+      "title": "„Krone“: Verbot von Smartbrillen in Schulen per Verordnung",
+      "url": "https://orf.at/stories/3449560/",
+      "summary": "",
+      "published_at": "2026-11-28T19:35:52+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Inland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "62a028300f8e10c50258",
+      "source_id": "standard",
+      "title": "Russell vor Weltmeister Antonelli in Doha auf Pole Position",
+      "url": "https://www.derstandard.at/story/3000000351517/russell-vor-weltmeister-antonelli-in-doha-auf-pole-position?ref=rss",
+      "summary": "Mercedes dominierte vor McLaren und Red Bull. Die Ferraris von Hamilton und Leclerc enttäuschten",
+      "published_at": "2026-11-28T19:34:17+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "70fdf0b035397e60a0c3",
+      "source_id": "standard",
+      "title": "Erdbeben der Stärke 5,0 erschüttert Großraum Los Angeles",
+      "url": "https://www.derstandard.at/story/3000000351516/erdbeben-der-st228rke-50-ersch252ttert-gro223raum-los-angeles?ref=rss",
+      "summary": "Das Zentrum des Bebens lag unweit des Flughafens der Metropole. Berichte über Verletzte oder größere Schäden gibt es bislang nicht",
+      "published_at": "2026-11-28T19:33:32+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "596279ce44f618b2e8dd",
+      "source_id": "standard",
+      "title": "Super-G der Männer in Copper Mountain abgesagt",
+      "url": "https://www.derstandard.at/story/3000000351515/super-g-der-maenner-in-copper-mountain-abgesagt?ref=rss",
+      "summary": "Schneefall und stärker werdender Wind führten zur Absage. Für Sonntag ist im Skiort in Colorado ein Riesentorlauf geplant",
+      "published_at": "2026-11-28T19:19:38+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "829037d124d2c1e2bd31",
+      "source_id": "fox-politics",
+      "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
+      "url": "https://www.foxnews.com/politics/melania-trump-urges-democratic-governors-put-children-above-politics-foster-care-initiative",
+      "summary": "First lady Melania Trump urged 22 Democratic governors on Saturday to back her plan to open savings accounts for children in foster care, saying every Republican governor and just two Democrats had pledged support. \"Millions of Americans live in states that have not committed to opening Fostering the Future Accounts,\" she wrote in a post on X. \"All Republican Governors have pledged their support. Only Democratic Governors Josh Green of Hawaii and Jared Polis of Colorado have joined in the ‘Blue’ States.\" \"A foster child’s financial future should never depend on geography or politics,\" she cont",
+      "published_at": "2026-11-28T19:16:35+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "05489f1e-d97e-5c06-8b12-4203a009dbc4",
+        "fnc",
+        "Fox News",
+        "fox-news/politics",
+        "fox-news/person/melania-trump",
+        "fox-news/politics/executive/white-house",
+        "fox-news/politics/state-and-local/governors",
+        "fox-news/us/democratic-party",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "c2cffb7850c59dcb6f80",
+      "source_id": "telegraph",
+      "title": "Pochettino’s first home game turns into a slaughter",
+      "url": "https://www.telegraph.co.uk/football/2026/11/28/man-utd-vs-brentford-live-score-updates-leeds-coventry/",
+      "summary": "Pochettino’s first home game turns into a slaughter",
+      "published_at": "2026-11-28T19:15:33+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "Will Conroy",
+      "categories": [
+        "topics:organisations/manchester-united-fc",
+        "topics:organisations/brentford-fc",
+        "topics:organisations/coventry-city-fc",
+        "topics:organisations/leeds-united-fc",
+        "topics:events/premier-league",
+        "topics:people/mauricio-pochettino",
+        "structure:apple-news-free",
+        "structure:sport",
+        "structure:football",
+        "structure:us-content"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "9b74ed03854a339892e8",
+      "source_id": "fox-politics",
+      "title": "Ukrainian strongwoman who ‘lost everything’ in war now fighting to stay in America",
+      "url": "https://www.foxnews.com/politics/ukrainian-strongwoman-lost-everything-war-fighting-stay-america",
+      "summary": "Professional strongwoman athlete Olga Liashchuk says she had spent more than 15 years building a life in Ukraine when Russia’s invasion suddenly left her wondering what, if anything, would remain. The champion strongwoman had an apartment, a business and an athletic career in Kyiv. Then came the early-morning sounds of war, sleepless nights and the realization that the life she knew could disappear. \"I feel like I lose everything that day,\" Liashchuk told Fox News Digital. Four years later, the 11-time world champion has built another life in the United States — finding a new training communit",
+      "published_at": "2026-11-28T19:00:52+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "52a13ff2-5e90-5de5-9313-3f45c022ae49",
+        "fnc",
+        "Fox News",
+        "fox-news/world/conflicts/ukraine",
+        "fox-news/us/immigration",
+        "fox-news/world/world-regions/russia",
+        "fox-news/us/immigration/deportation",
+        "fox-news/us/immigration/naturalization",
+        "fox-news/politics",
+        "fox-news/politics"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "0691c5ff3789e36e5b21",
+      "source_id": "express-uk-politics",
+      "title": "Andy Burnham's Brexit betrayal could give four million migrants right to live in UK",
+      "url": "https://www.express.co.uk/news/politics/2270015/andy-burnhams-brexit-betrayal-could",
+      "summary": "New shocking detail emerges about the price of rejoining the EU",
+      "published_at": "2026-11-28T19:00:00+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "Jonathan Walker",
+      "categories": [
+        "Politics",
+        "Brexit News",
+        "Migrant Crisis",
+        "Andy Burnham",
+        "Politics (section)",
+        "Brexit reversal",
+        "EU migration",
+        "freedom of movement"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "87713b8520c73f48496a",
+      "source_id": "orf",
+      "title": "New York feierte hundertste Thanksgiving-Parade",
+      "url": "https://orf.at/stories/3449557/",
+      "summary": "",
+      "published_at": "2026-11-28T18:46:36+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Chronik"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "76bfe21b98fd8b63538c",
+      "source_id": "orf",
+      "title": "Erdbeben erschüttert Großraum Los Angeles",
+      "url": "https://orf.at/stories/3449558/",
+      "summary": "",
+      "published_at": "2026-11-28T18:46:35+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Chronik"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "b5d54d8e22d828ef9145",
+      "source_id": "guardian-us",
+      "title": "Magnitude 5 earthquake hits Los Angeles area",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+      "summary": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage A magnitude 5 earthquake hit the area of Manhattan Beach, California, on Saturday morning, according to the United States Geological Survey (USGS). There were no immediate reports of injuries or damage. The Los Angeles fire department went into earthquake mode, deploying personnel from 106 neighborhood fire stations to examine infrastructure for damages. No injuries or structural damage had been reported, the department said in an alert. Continue reading...",
+      "published_at": "2026-11-28T18:29:42+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "Guardian staff and agencies",
+      "categories": [
+        "California",
+        "Earthquakes",
+        "Los Angeles",
+        "West Coast",
+        "US news"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "2d7b852e68e3b45b71a6",
+      "source_id": "orf",
+      "title": "Siedlergewalt erreicht neues Ausmaß",
+      "url": "https://orf.at/stories/3449117/",
+      "summary": "Spätestens seit dem Überfall der Terrororganisation Hamas am 7. Oktober 2023 und dem Gaza-Krieg sind Angriffe radikaler israelischer Siedler für viele Palästinenserinnen und Palästinenser im Westjordanland zu einer ständigen Bedrohung geworden. In den vergangenen Monaten nahmen die Übergriffe in dem von Israel seit 1967 besetzten Gebiet weiter zu. Zuletzt wurden am Samstag mehrere arabische Mitarbeiter eines Stromversorgers offenbar von radikalen israelischen Siedlern angegriffen und verletzt.",
+      "published_at": "2026-11-28T18:10:24+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "e0f5ed122472bb527406",
+      "source_id": "standard",
+      "title": "Austria schlägt Schlusslicht WAC und feiert zweiten Erfolg en suite",
+      "url": "https://www.derstandard.at/story/3000000351513/austria-schlaegt-swac-und-feiert-zweiten-erfolg-en-suite?ref=rss",
+      "summary": "Die nach Gelb-Rot für Dragovic lange dezimierten Violetten fixierten den Sieg im Finish und liegen nach dem 4:1-Heimsieg acht Punkte vor den Kärntnern",
+      "published_at": "2026-11-28T18:01:53+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "869b7933a92d4c99929d",
+      "source_id": "express-uk-politics",
+      "title": "Andy Burnham faces Brexit nightmare as Labour and Tory politicians unite to block EU deal",
+      "url": "https://www.express.co.uk/news/politics/2269938/andy-burnham-faces-brexit-nightmare",
+      "summary": "A new cross-party campaign is launching to defend Brexit and oppose the PM's new trade deal",
+      "published_at": "2026-11-28T18:00:00+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "Jonathan Walker",
+      "categories": [
+        "Politics",
+        "Brexit News",
+        "Trade deals",
+        "Andy Burnham",
+        "Politics (section)",
+        "Brexit",
+        "No2EU",
+        "UK-EU trade deal"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "38f46d65ce259eb0b0b6",
+      "source_id": "standard",
+      "title": "Verletzte bei weiterem Siedlerangriff im Westjordanland",
+      "url": "https://www.derstandard.at/story/3000000351514/nahost-verletzte-bei-weiterem-siedlerangriff-im-westjordanland?ref=rss",
+      "summary": "Vermummte Siedler überfielen Elektriker, die von den Siedlern zuvor angerichteten Schaden an Stromleitungen beheben wollten. Die Täter konnten zunächst fliehen",
+      "published_at": "2026-11-28T17:57:10+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "b1d71f0a9db8dc03e50c",
+      "source_id": "standard",
+      "title": "Embacher baut mit Sieg in Ruka Weltcupführung im Skispringen aus",
+      "url": "https://www.derstandard.at/story/3000000351512/embacher-baut-mit-sieg-in-ruka-weltcupfuehrung-iaus?ref=rss",
+      "summary": "Ortner vor erstmals fünftplatzierten Aigner knapp hinter Podest. Zimmermann vor Tschofenig Achter",
+      "published_at": "2026-11-28T17:48:34+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "6259ab74e25d08df9035",
+      "source_id": "orf",
+      "title": "Taliban streichen Namen von Frauen aus Krankenakten",
+      "url": "https://orf.at/stories/3449553/",
+      "summary": "",
+      "published_at": "2026-11-28T17:19:14+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "cc610d74a82291a40d22",
+      "source_id": "standard",
+      "title": "0:4 gegen Brentford: Manchester United weiter in der Krise",
+      "url": "https://www.derstandard.at/story/3000000351511/04-gegen-brentford-manchester-united-weiter-in-der-krise?ref=rss",
+      "summary": "Ernüchternde Zwischenbilanz: Nur ein Sieg in den jüngsten 14 Pflichtspielen und Platz 19 für die Red Devils",
+      "published_at": "2026-11-28T17:15:32+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "5551e9aec827faa92a21",
+      "source_id": "standard",
+      "title": "Vom Handwerkerhof zum grünen Refugium: Wie sich Wiens Hinterhöfe verändert haben",
+      "url": "https://www.derstandard.at/story/3000000350115/vom-handwerkerhof-zum-gruenen-refugium-wie-sich-wiens-hinterhoefe-veraendert-haben?ref=rss",
+      "summary": "Ein Buch widmet sich den Wiener Innenhöfen: eine Annäherung an einen meist übersehenen Raum der Stadt – und an seine vielfältigen Funktionen im Laufe der Geschichte",
+      "published_at": "2026-11-28T17:00:00+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "b0abac76cdd843a7e731",
+      "source_id": "standard",
+      "title": "\"Das wird nix mehr\": Oliver Welter von Naked Lunch singt Kärntnerisch",
+      "url": "https://www.derstandard.at/story/3000000350912/das-wird-nix-mehr-oliver-welter-von-naked-lunch-singt-kaerntnerisch?ref=rss",
+      "summary": "Dialekt und Lagerfeuergitarren liegen im Trend. Nun hat sich auch der ansonsten auf Englisch rockende Kärntner der Sprache seiner Heimat angenommen",
+      "published_at": "2026-11-28T17:00:00+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "e21e077a066486ceefdd",
+      "source_id": "standard",
+      "title": "Terra Mystica: Fremdes Land, bekanntes Spiel",
+      "url": "https://www.derstandard.at/story/3000000351417/terra-mystica-fremdes-land-bekanntes-spiel?ref=rss",
+      "summary": "Ein Meisterwerk, das jedem (Euro)spieler die Tränchen der Begeisterung aus den Augenwinkeln drückt. Ein Loblied auf einen großen Klassiker",
+      "published_at": "2026-11-28T17:00:00+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "2216ce6d8ac739e92dae",
+      "source_id": "standard",
+      "title": "Smart Sudoku schwierig 803b",
+      "url": "https://www.derstandard.at/story/3000000346627/smart-sudoku-schwierig-73a?ref=rss",
+      "summary": "",
+      "published_at": "2026-11-28T17:00:00+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "47c9bc958305af0d674c",
+      "source_id": "standard",
+      "title": "Smart Sudoku mittel 803a",
+      "url": "https://www.derstandard.at/story/3000000346626/smart-sudoku-schwierig-73a?ref=rss",
+      "summary": "",
+      "published_at": "2026-11-28T17:00:00+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "5f31afbedfeeff102f6c",
+      "source_id": "express-uk-politics",
+      "title": "I promise Express readers Reform UK will shred Andy Burnham’s Brussels betrayal on day one",
+      "url": "https://www.express.co.uk/news/politics/2269931/nigel-farage-well-tear-andy",
+      "summary": "Reform UK leader Nigel Farage writes exclusively for the Express",
+      "published_at": "2026-11-28T17:00:00+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "Nigel Farage leader of Reform UK",
+      "categories": [
+        "Politics",
+        "Nigel Farage",
+        "Andy Burnham",
+        "Politics (section)",
+        "EU surrender deal",
+        "Brexit freedoms"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "003fc4d1d3518229f51c",
+      "source_id": "express-uk-politics",
+      "title": "Only Andy Burnham's Labour could commission welfare report that recommends MORE spending",
+      "url": "https://www.express.co.uk/news/politics/2269846/nick-labpur-welfare-spending-timms-report-neets",
+      "summary": "OPINION - NICK FERRARI: Is anyone really benefitting from our broken benefits system?",
+      "published_at": "2026-11-28T17:00:00+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "Nick Ferrari",
+      "categories": [
+        "Politics",
+        "Westminster",
+        "UK Politics (section)",
+        "Benefits",
+        "Andy Burnham",
+        "Labour welfare report",
+        "Personal Independence Payments (PIPs)",
+        "UK benefit system reform"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
       "id": "2f83d544342ae2d16b09",
       "source_id": "standard",
       "title": "Admira rückt mit Lastminute-Sieg auf Platz drei in Liga zwei",
@@ -192,6 +932,21 @@
       "language": "de",
       "country": "AT",
       "category": "Politics"
+    },
+    {
+      "id": "44fbf2ee280a0384179d",
+      "source_id": "bbc-world",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_campaign=rss&at_medium=RSS",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "published_at": "2026-11-28T16:53:20+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
     },
     {
       "id": "07ed9fa13c9cd4515d41",
@@ -218,6 +973,21 @@
       "summary": "Münchner kommen in Hamburg nicht über ein 0:0 hinaus, Laimer musste verletzt vom Platz - Siege für Köln und Mainz",
       "published_at": "2026-11-28T16:50:15+00:00",
       "fetched_at": "2026-11-28T16:56:59.753063+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "9d44cc35e534d62ee7e0",
+      "source_id": "standard",
+      "title": "FC Bayern patzt beim Hamburger SV, Paderborn demütigt Schalke mit 8:1",
+      "url": "https://www.derstandard.at/story/3000000351508/fcbayern-patzen-beim-hsv-paderborn-demuetigt-schalke-mit-81?ref=rss",
+      "summary": "Münchner kommen in Hamburg nicht über ein 0:0 hinaus, Laimer musste verletzt vom Platz - Siege für Köln und Mainz, 2:2 zwischen Stuttgart und Frankfurt",
+      "published_at": "2026-11-28T16:50:15+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
       "date_estimated": false,
       "author": "standard",
       "categories": [],
@@ -519,6 +1289,21 @@
       "summary": "Die US-Amerikanerin verwies im ersten Durchgang Robinson und Hector auf die Plätze zwei und drei. Scheib bereits mehr als eine Sekunde zurück",
       "published_at": "2026-11-28T15:27:37+00:00",
       "fetched_at": "2026-11-28T16:56:59.753063+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "6edee39dd4e9ecdd51bf",
+      "source_id": "standard",
+      "title": "Robinson fängt Shiffrin im Riesentorlauf von Killington ab, Scheib wieder out",
+      "url": "https://www.derstandard.at/story/3000000351504/shiffrin-fuehrt-im-riesentorlauf-von-killington-scheib?ref=rss",
+      "summary": "Die Neuseeländerin setzte sich vor den US-Amerikanerinnen Shiffrin und Moltzan durch. Scheib scheiterte nach Halbzeitrang vier im Finale",
+      "published_at": "2026-11-28T15:27:37+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
       "date_estimated": false,
       "author": "standard",
       "categories": [],
@@ -2530,6 +3315,21 @@
       "language": "en",
       "country": "US",
       "category": "Politics"
+    },
+    {
+      "id": "22846f264cd03a2c95a3",
+      "source_id": "bbc-world",
+      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_campaign=rss&at_medium=RSS",
+      "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
+      "published_at": "2026-11-28T01:31:28+00:00",
+      "fetched_at": "2026-11-28T22:50:06.182192+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
     },
     {
       "id": "eaadb331e8f31159f7de",
@@ -25352,759 +26152,1384 @@
       "language": "en",
       "country": "US",
       "category": "Politics"
-    },
-    {
-      "id": "c47260d63d5b6132b377",
-      "source_id": "fox-politics",
-      "title": "Federal appeals court clears Army to detonate volatile Iowa explosives as Dem gov-elect refuses to sign off",
-      "url": "https://www.foxnews.com/politics/federal-appeals-court-clears-army-detonate-volatile-iowa-explosives-dem-gov-elect-refuses-sign-off",
-      "summary": "A federal appeals court on Monday cleared a key legal hurdle for the U.S. Army to detonate degrading explosives in Iowa, leaving the next step uncertain after President Donald Trump said the blast would not move forward unless Gov.-elect Rob Sand also agrees to it. Earlier Monday, Trump declared on Truth Social that he ordered the military to hold off on detonating degrading lead azide at the Iowa Army Ammunition Plant unless both the Eighth Circuit Court of Appeals and Sand signed off. \"I feel the proper course is to get rid of this longterm problem but, at the same time, have ordered the Mil",
-      "published_at": "2026-11-23T18:05:55+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "98836cd3-f4c1-58d6-b363-f0603b2b792d",
-        "fnc",
-        "Fox News",
-        "fox-news/us",
-        "fox-news/us/military/army",
-        "fox-news/us/us-regions/midwest/iowa",
-        "fox-news/health",
-        "fox-news/us/military",
-        "fox-news/politics",
-        "article"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "eefab41b4086f2358919",
-      "source_id": "bbc-world",
-      "title": "Iranian authorities flog singer who performed without hijab, lawyers say",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j6585l5g6o?at_campaign=rss&at_medium=RSS",
-      "summary": "Parastoo Ahmadi, three musicians and a producer were reportedly given 74 lashes in Qom.",
-      "published_at": "2026-11-23T18:04:20+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "78ae79a44eb7429b3bbc",
-      "source_id": "standard",
-      "title": "Australien als großes Vorbild der Asyl-Auslagerung – gewirkt hat aber etwas anderes",
-      "url": "https://www.derstandard.at/story/3000000349581/australien-als-grosses-vorbild-der-asyl-auslagerung-gewirkt-hat-aber-etwas-anderes?ref=rss",
-      "summary": "In Down Under werden schon länger Bootsflüchtlinge abgefangen und in Drittstaaten untergebracht. Doch es gibt gravierende Unterschiede zur Situation in Europa",
-      "published_at": "2026-11-23T18:00:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "912548ed4274ca840c64",
-      "source_id": "fox-politics",
-      "title": "Federal judge blocks blue state’s ICE mask mandate and other rules targeting federal officers",
-      "url": "https://www.foxnews.com/politics/federal-judge-blocks-blue-state-ice-mask-mandate-rules-targeting-federal-officers",
-      "summary": "Connecticut’s effort to impose state rules on federal immigration officers hit a major legal obstacle after a federal judge ruled that the provisions are likely unconstitutional. In a preliminary ruling Friday, U.S. District Judge Vernon D. Oliver blocked Connecticut officials from enforcing certain sections of SB 397 against federal officers while the federal government’s lawsuit over the law continues. The blocked provisions of the law, passed in May, set statewide use-of-force standards, gave state officials authority to investigate and prosecute certain cases involving federal officers — s",
-      "published_at": "2026-11-23T17:57:51+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "00cea243-edd0-5917-8a0b-c7aa5f4d5a4e",
-        "fnc",
-        "Fox News",
-        "fox-news/us/us-regions/northeast/connecticut",
-        "fox-news/politics/justice-department",
-        "fox-news/politics/judiciary/federal-courts",
-        "fox-news/politics/state-and-local/states-rights",
-        "fox-news/us/constitution",
-        "fox-news/politics",
-        "fox-news/politics"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "e1f70b873490e8f298fc",
-      "source_id": "orf",
-      "title": "Bericht: Neun Deutsche unter Kriegstoten auf russischer Seite",
-      "url": "https://orf.at/stories/3449064/",
-      "summary": "",
-      "published_at": "2026-11-23T17:50:39+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "384e977093bb1ebd1b5d",
-      "source_id": "orf",
-      "title": "Scheitern auch als Hoffnungsschimmer",
-      "url": "https://orf.at/stories/3449012/",
-      "summary": "Auf der UNO-Klimakonferenz im türkischen Antalya ist keine Einigung zustande gekommen. Während die Enttäuschung allgemein groß ist, gibt es auch laute Stimmen, die das Scheitern loben. Kein Kompromiss sei besser als ein fauler, so der Tenor. Die Alternative wäre gewesen, sich von der ausdrücklichen Abkehr von fossilen Brennstoffen zu verabschieden. Und das sei für viele standfeste Länder nicht infrage gekommen.",
-      "published_at": "2026-11-23T17:32:51+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Umwelt"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "05f04fa31940328b9674",
-      "source_id": "guardian-uk-politics",
-      "title": "Talk of scrapping Natural England smacks of a government not joining the dots",
-      "url": "https://www.theguardian.com/environment/2026/nov/23/abolishing-natural-england-would-be-travesty-say-campaigners",
-      "summary": "Environmentalists say abolishing independent body will make it easier for landowners and developers ‘to trash nature’ Not just any quango, Natural England is the only public body that exists to legally protect the jewels in the crown of English nature – places increasingly under threat in a country that is overseeing an ongoing and devastating decline in its natural world. Ecologists who work for Natural England are independent, and have the legal duty to scrutinise political decisions and ensure that short-term gallops for growth are not allowed to bulldoze forever rare and declining habitats",
-      "published_at": "2026-11-23T17:27:51+00:00",
-      "fetched_at": "2026-11-25T10:02:17.661077+00:00",
-      "date_estimated": false,
-      "author": "Sandra Laville",
-      "categories": [
-        "Natural England",
-        "Conservation",
-        "Environment",
-        "UK news",
-        "England",
-        "Wildlife",
-        "Labour",
-        "Politics"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "7913699b10d16ea3905a",
-      "source_id": "bbc-world",
-      "title": "What failure of COP31 reveals about a divided world",
-      "url": "https://www.bbc.co.uk/news/articles/cky970n83rvjo?at_campaign=rss&at_medium=RSS",
-      "summary": "Interests of oil-producing countries, a US boycott and a dispute over finance may have torpedoed climate talks.",
-      "published_at": "2026-11-23T17:24:25+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "1efc78a1defef94a421e",
-      "source_id": "guardian-us",
-      "title": "Mamdani says New York will cap ebike fares to ‘significantly’ cut cost of rides",
-      "url": "https://www.theguardian.com/us-news/2026/nov/23/nyc-ebike-cost-capped-mamdani",
-      "summary": "City reaches deal with Lyft, parent company of Citi Bike, in effort to ‘make biking affordable for every New Yorker’ Zohran Mamdani, New York City’s mayor, announced on Monday that the city has reached an agreement with Lyft, the parent company of Citi Bike, the city’s bike-share system, to cap ebike fares for members at $3.65 for rides of up to 45 minutes, starting in mid-January. In a video announcing the changes, the mayor’s office said that a 45-minute ebike ride currently costs members $12.15, but that under the new agreement, that price will fall to $3.65 from 19 January 2027. Continue r",
-      "published_at": "2026-11-23T17:22:05+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "Anna Betts in New York",
-      "categories": [
-        "New York",
-        "Zohran Mamdani",
-        "Lyft",
-        "US news",
-        "Cycling",
-        "Ebikes"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "850fb305b8aa70c1479d",
-      "source_id": "standard",
-      "title": "Iranische Sängerin laut Bericht nach Urteil ausgepeitscht",
-      "url": "https://www.derstandard.at/story/3000000350675/iranische-s228ngerin-laut-bericht-nach-urteil-ausgepeitscht?ref=rss",
-      "summary": "Heftige Kritik für die Strafe kam von der in Norwegen ansässigen Menschenrechtsorganisation Iran Human Rights",
-      "published_at": "2026-11-23T17:18:13+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "5fdae9acc7f6d9304139",
-      "source_id": "bbc-world",
-      "title": "Comedian impersonates Trump's dance moves, mocks trade talks at Canada press dinner",
-      "url": "https://www.bbc.co.uk/news/articles/cr930y92dyx4o?at_campaign=rss&at_medium=RSS",
-      "summary": "The impersonator, Canadian comedian Mark Critch, poked fun at the US president's search for a new press secretary and US-Canada trade talks.",
-      "published_at": "2026-11-23T17:14:50+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "ca2a222e1553a06b4f6d",
-      "source_id": "standard",
-      "title": "Gewalt gegen Frauen: Experte für Prävention statt höherem Strafmaß",
-      "url": "https://www.derstandard.at/story/3000000350588/gewalt-gegen-frauen-experte-fuer-praevention-statt-hoeherem-strafmass?ref=rss",
-      "summary": "WU-Strafrechtsprofessor Robert Kert plädiert für Ausbau von Gewaltambulanzen in Österreich. Verbesserungspotenzial sieht er bei Durchsetzung bestehender Schutzmaßnahmen",
-      "published_at": "2026-11-23T17:14:21+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "26c3d1df9ee02809e501",
-      "source_id": "standard",
-      "title": "\"Mikrodramen\" über sexy Werwölfe und geheime Milliardäre: KI-Kino fürs Handy",
-      "url": "https://www.derstandard.at/story/3000000350584/mikrodramen-ueber-sexy-werwoelfe-und-geheime-milliardaere-ki-kino-fuers-handy?ref=rss",
-      "summary": "Auch österreichische Firmen springen auf den chinesischen Trend der Mikrodramen auf. Das Geschäftsmodell baut auf Algorithmen, Sexismus und KI",
-      "published_at": "2026-11-23T17:13:10+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "85caf7015acab429acb0",
-      "source_id": "bbc-business",
-      "title": "Faisal Islam: Why Jensen Huang proved too big to fire",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g8edl94eo?at_campaign=rss&at_medium=RSS",
-      "summary": "Huang's role at the centre of his company's journey to lynchpin of AI proved crucial.",
-      "published_at": "2026-11-23T17:11:58+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "bbc-business",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "bbae0594c4492f83b449",
-      "source_id": "guardian-us",
-      "title": "Democrats to hold a dozen 2028 presidential primary debates starting in June",
-      "url": "https://www.theguardian.com/us-news/2026/nov/23/dnc-democrats-presidential-primary-debates",
-      "summary": "DNC unveils plans to hold 12 primary debates over 10 months, allowing up to 20 candidates to participate The Democratic National Committee (DNC) unveiled on Monday its plans to hold a dozen 2028 presidential primary debates over 10 months, with the first set to take place in June. Between June 2027 and March 2028, the DNC will host 12 debates, allowing up to 20 candidates to participate, so long as they agree to new criteria. That includes pledging to reject “dark money” – or funding from outside groups that do not disclose their donors – and not participating in unsanctioned debates. Continue",
-      "published_at": "2026-11-23T17:07:55+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "Ariana Baio",
-      "categories": [
-        "Democrats",
-        "US midterm elections 2026",
-        "US news",
-        "US politics"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "4bd6d93fd2420d8ba153",
-      "source_id": "standard",
-      "title": "Wirtschaftskammer: Schultz streicht 100 Fachbereiche",
-      "url": "https://www.derstandard.at/story/3000000350301/wirtschaftskammer-schultz-streicht-100-fachbereiche?ref=rss",
-      "summary": "Die WKO-Präsidentin folgt Empfehlungen des Rechnungshofes und reduziert von 683 auf 583 Fachorganisationen",
-      "published_at": "2026-11-23T17:00:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "b796f4b0b8cf387485c7",
-      "source_id": "standard",
-      "title": "Smart Sudoku schwierig 798b",
-      "url": "https://www.derstandard.at/story/3000000346617/smart-sudoku-schwierig-73a?ref=rss",
-      "summary": "",
-      "published_at": "2026-11-23T17:00:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "136d486cb128cee11a17",
-      "source_id": "standard",
-      "title": "Smart Sudoku mittel 798a",
-      "url": "https://www.derstandard.at/story/3000000346616/smart-sudoku-schwierig-73a?ref=rss",
-      "summary": "",
-      "published_at": "2026-11-23T17:00:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "85b5e0a3cb74e403ad26",
-      "source_id": "standard",
-      "title": "Squiggly Sudoku mittel 6579b",
-      "url": "https://www.derstandard.at/story/3000000348436/squiggly-sudoku-s6434b?ref=rss",
-      "summary": "",
-      "published_at": "2026-11-23T17:00:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "2b9a5e2510831a4bee93",
-      "source_id": "standard",
-      "title": "Betrug mit gefälschter Sofortüberweisung beim Autokauf in Italien",
-      "url": "https://www.derstandard.at/story/3000000350674/betrug-mit-gef228lschter-sofort252berweisung-beim-autokauf-in-italien?ref=rss",
-      "summary": "Der Wagen wurde nach einer Anzeige in Österreich sichergestellt",
-      "published_at": "2026-11-23T16:57:53+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "6b0c229e9777bdd8d7b9",
-      "source_id": "guardian-us",
-      "title": "Florida city cancels Christmas parade after tax amendment forces budget cuts",
-      "url": "https://www.theguardian.com/us-news/2026/nov/23/deltona-florida-christmas-parade-amendment-3",
-      "summary": "Deltona officials say parade is getting cancelled due to state’s voter-approved Amendment 3 property tax overhaul A city in south-western Florida has cancelled its Christmas parade, citing pending state legislation, to ensure the city remains “fiscally responsible”. City officials in Deltona said the parade – which typically include floats, marching bands, dancers and Santa Claus appearing in the finale – was getting cancelled due to Florida’s voter-approved property tax overhaul. Continue reading...",
-      "published_at": "2026-11-23T16:48:11+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "Edward Helmore",
-      "categories": [
-        "Florida",
-        "US politics",
-        "US news",
-        "Public sector cuts",
-        "World news",
-        "US economy"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "51a7368e18781b038490",
-      "source_id": "standard",
-      "title": "Levent Alpöge: Der Mann, der den \"Gral\" der Mathematik fand",
-      "url": "https://www.derstandard.at/story/3000000350538/levent-alpoege-der-mann-der-den-gral-der-mathematik-fand?ref=rss",
-      "summary": "Der bei Anthropic beschäftigte Mathematiker löst mithilfe von Claude das legendärste offene Problem seines Fachs: die Riemannsche Vermutung",
-      "published_at": "2026-11-23T16:43:46+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "84b3f6e9be42dc0c6785",
-      "source_id": "standard",
-      "title": "Vučić droht nun mit Hungerstreik",
-      "url": "https://www.derstandard.at/story/3000000350671/vucic-droht-nun-mit-hungerstreik?ref=rss",
-      "summary": "Bei einer eventuellen Festnahme würde er nicht nur in den Streik treten, sondern auch \"eine Million Menschen auf die Straße gehen\"",
-      "published_at": "2026-11-23T16:23:52+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "f9965c28fde098c28ec0",
-      "source_id": "fox-politics",
-      "title": "Trump officials told 'not to stab each other' amid demands Nvidia dispute be put under oath in Congress",
-      "url": "https://www.foxnews.com/politics/trump-officials-told-not-stab-each-other-amid-demands-nvidia-dispute-put-under-oath-congress",
-      "summary": "Sen. John Kennedy, R-La., is among the lawmakers who want Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent to put their dispute on the record amid the ongoing Nvidia affair scandal tied to the company's chip sales to China. Tensions are reportedly running high among two of President Donald Trump's top Cabinet officials, so Kennedy says he hopes the two can not \"stab each other\" if they testify before the Senate Banking Committee. Asked about Nvidia founder reportedly Jensen Huang agreeing to appear amid claims he placed U.S. national security at risk by having an affair w",
-      "published_at": "2026-11-23T16:17:17+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "b29fb1f8-897b-51fa-83d5-705f9ffd34b2",
-        "fnc",
-        "Fox News",
-        "fox-news/politics",
-        "fox-news/person/scott-bessent",
-        "fox-news/politics/senate",
-        "fox-news/hearings",
-        "fox-news/us/congress",
-        "fox-news/commerce",
-        "fox-news/world/world-regions/china"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "f75ee90e728db5cb20a9",
-      "source_id": "fox-politics",
-      "title": "Rubio ducks questions on Nvidia CEO's reinstatement after reportedly sounding alarm over suspected Chinese spy",
-      "url": "https://www.foxnews.com/politics/trump-directly-indirectly-intervened-get-nvidias-ceo-reinstated-potus-says",
-      "summary": "U.S. Secretary of State Marco Rubio declined to address President Donald Trump’s efforts to reinstate Jensen Huang as chief executive officer at NVIDIA, exiting a press conference without taking any questions on Monday. \"Is Jensen Huang’s reinstatement a national security risk?\" Rubio was asked by reporters as he met with the Qatari prime minister at the State Department. He turned around and walked away without answering. His abrupt departure comes on the heels of statements from Trump, confirming that the president and the vice president had helped persuade NVIDIA to reinstate Huang — despit",
-      "published_at": "2026-11-23T16:15:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "89dc94dd-5ec4-5455-92f6-1b51da541261",
-        "fnc",
-        "Fox News",
-        "fox-news/person/donald-trump",
-        "fox-news/tech/artificial-intelligence",
-        "fox-news/politics/executive/national-security",
-        "fox-news/world/world-regions/china",
-        "fox-news/politics",
-        "fox-news/politics",
-        "article"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "7c5f9732ef0b0f355498",
-      "source_id": "standard",
-      "title": "Der Streit ums EU-Budget ist eher dumm, weil es Investitionen braucht",
-      "url": "https://www.derstandard.at/story/3000000350403/der-streit-ums-eu-budget-ist-eher-dumm-weil-es-investitionen-braucht?ref=rss",
-      "summary": "Alle sieben Jahre spielen die Mitgliedsstaaten das gleiche Spiel: Sie kämpfen zukunftsvergessen um nationale Pfründe und schwächen Europas Position in der Welt",
-      "published_at": "2026-11-23T16:09:04+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "15a9254b9ba0c4edd779",
-      "source_id": "standard",
-      "title": "Reformideen für den UN-Sicherheitsrat, während \"die Welt buchstäblich zusammenbricht\"",
-      "url": "https://www.derstandard.at/story/3000000349879/reformideen-fuer-den-un-sicherheitsrat-waehrend-die-welt-buchstaeblich-zusammenbricht?ref=rss",
-      "summary": "Die Expertinnen Lina Abou-Habib und Angela Muvumba Sellström leugnen bestehende Probleme und Reformnotwendigkeiten nicht. Die massiven Angriffe auf die Uno stünden dazu aber in keinem Verhältnis",
-      "published_at": "2026-11-23T16:03:37+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "79fb65aa98512000e5a7",
-      "source_id": "standard",
-      "title": "Britischer \"GTA VI\"-Hacker zu sieben Jahren Haft verurteilt",
-      "url": "https://www.derstandard.at/story/3000000350668/britischer-gta-vi-hacker-zu-sieben-jahren-haft-verurteilt?ref=rss",
-      "summary": "21-Jähriger wurde 2022 gefasst und ist inzwischen wieder frei. Soll Schaden von rund fünf Millionen US-Dollar verursacht haben",
-      "published_at": "2026-11-23T16:01:57+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "fac251280c620db47546",
-      "source_id": "standard",
-      "title": "Was Sie heute Abend streamen können: Aschenbrödels wilde Stiefschwestern in \"Steps\"",
-      "url": "https://www.derstandard.at/story/3000000350447/was-sie-heute-abend-streamen-koennen-aschenbroedels-wilde-stiefschwestern-in-steps?ref=rss",
-      "summary": "\"Parks-and-Recreation\"-Star Amy Poehler interpretiert Grimms Märchen mit den Stimmen von Amanda Seyfried und Daniel Redcliffe neu. Super!",
-      "published_at": "2026-11-23T16:00:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "dca5a29da3f4eb374587",
-      "source_id": "standard",
-      "title": "Muss man bei tragischen Schicksalen von Unbekannten mitfühlen?",
-      "url": "https://www.derstandard.at/story/3000000350513/muss-man-bei-tragischen-schicksalen-von-unbekannten-mitfuehlen?ref=rss",
-      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
-      "published_at": "2026-11-23T16:00:00+00:00",
-      "fetched_at": "2026-11-25T10:02:17.661077+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "3353aa5bf088c98b7f7d",
-      "source_id": "orf",
-      "title": "Nach fast 20 Jahren: Altes Akropolismuseum wiedereröffnet",
-      "url": "https://orf.at/stories/3449055/",
-      "summary": "",
-      "published_at": "2026-11-23T15:59:12+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Kultur"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "65597b87c634b96d3a08",
-      "source_id": "standard",
-      "title": "Putins Lehrling",
-      "url": "https://www.derstandard.at/story/3000000350616/putins-lehrling?ref=rss",
-      "summary": "Über die psychische Abhängigkeit des US-Präsidenten vom russischen Diktator",
-      "published_at": "2026-11-23T15:52:37+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "fbc5015b8f04bae72070",
-      "source_id": "orf",
-      "title": "Spanien: Verfahren gegen Puigdemont endgültig eingestellt",
-      "url": "https://orf.at/stories/3449054/",
-      "summary": "",
-      "published_at": "2026-11-23T15:52:09+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "978b70fe568acd96f10a",
-      "source_id": "orf",
-      "title": "IT-Kollektivvertrag: Weiter keine Einigung",
-      "url": "https://orf.at/stories/3449053/",
-      "summary": "",
-      "published_at": "2026-11-23T15:49:26+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Wirtschaft"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "e707b3e63d291bb83aa7",
-      "source_id": "standard",
-      "title": "Deutsche Wirtschaft nimmt Fahrt auf - Frankreich im Abwärtsstrudel",
-      "url": "https://www.derstandard.at/story/3000000350619/deutsche-wirtschaft-nimmt-fahrt-auf--frankreich-im-abwaertsstrudel?ref=rss",
-      "summary": "Deutsche Wirtschaft wächst so stark wie seit März 2022 nicht mehr, Frankreich beschleunigt hingegen die Talfahrt",
-      "published_at": "2026-11-23T15:45:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "6c54e429c45fa76d2d5e",
-      "source_id": "guardian-us",
-      "title": "California on edge as high tides and floods set to wreak havoc over Thanksgiving. Here is what to know",
-      "url": "https://www.theguardian.com/us-news/2026/nov/23/california-high-tides-floods-weather-thanksgiving",
-      "summary": "Coastal cities race to prepare for possible historic floods colliding with El Niño conditions before busy travel week It has already been a rough year for coastal Californians – who have endured flooding, extreme waves and beach erosion during the super El Niño season. Now experts are warning that Thanksgiving week could see more havoc, as a winter high tide event brings potentially record-breaking floods on the coast and farther inland. Continue reading...",
-      "published_at": "2026-11-23T15:43:23+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "Lois Beckett in Los Angeles",
-      "categories": [
-        "California",
-        "US weather",
-        "West Coast",
-        "US news",
-        "Flooding",
-        "El Niño southern oscillation",
-        "Extreme weather",
-        "Environment",
-        "Coastlines",
-        "San Francisco"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "e35724273d2db8899077",
-      "source_id": "standard",
-      "title": "235 Kilo Pyrotechnik in Wiener Billigwarengeschäft beschlagnahmt",
-      "url": "https://www.derstandard.at/story/3000000350664/235-kilo-pyrotechnik-in-wiener-billigwarengesch228ft-beschlagnahmt?ref=rss",
-      "summary": "Auslöser der Kontrolle war der Hinweis eines Schuldirektors. Daraufhin folgten zahlreiche Anzeigen wegen weiterer Mängel",
-      "published_at": "2026-11-23T15:35:31+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "7156ffcb2da30f9b9ef6",
-      "source_id": "telegraph",
-      "title": "Dengue more widespread than previously thought",
-      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/dengue-more-widespread-than-previously-thought/",
-      "summary": "Mosquito-borne disease is expanding faster and more intensely than ever, researchers warn",
-      "published_at": "2026-11-23T15:32:14+00:00",
-      "fetched_at": "2026-11-25T10:02:17.661077+00:00",
-      "date_estimated": false,
-      "author": "Sarah Newey",
-      "categories": [
-        "topics:in-the-news/global-health-security",
-        "topics:things/Dengue-fever",
-        "topics:things/mosquitos",
-        "topics:things/climate-change",
-        "structure:global-health-security",
-        "structure:science-and-disease",
-        "storytype:standard"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "866ecf0aa818f84fcdd6",
-      "source_id": "orf",
-      "title": "Südsudan: Entführungsfall bei Ärzte ohne Grenzen",
-      "url": "https://orf.at/stories/3449051/",
-      "summary": "",
-      "published_at": "2026-11-23T15:32:07+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "0a411867f05e9c782492",
-      "source_id": "standard",
-      "title": "Was tun mit kindlichen Kriminellen? Sperrt sie ein?",
-      "url": "https://www.derstandard.at/story/3000000350566/was-tun-mit-kindlichen-kriminellen-sperrt-sie-ein?ref=rss",
-      "summary": "Es braucht bessere gesetzliche Grundlagen, um gegen Intensivtäter unter 14 auch Zwangsmaßnahmen anwenden zu können. Das Gefängnis wird das Problem aber nicht lösen",
-      "published_at": "2026-11-23T15:29:26+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "abc5b47d7b7e1672519f",
-      "source_id": "orf",
-      "title": "Russland-Flagge soll bei Sportevents in EU verboten werden",
-      "url": "https://orf.at/stories/3449052/",
-      "summary": "",
-      "published_at": "2026-11-23T15:24:29+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "8487a68412836a7107b6",
-      "source_id": "standard",
-      "title": "Kinder ins Gefängnis? Was tun mit Straftätern unter 14?",
-      "url": "https://www.derstandard.at/story/3000000350530/kinder-ins-gefaengnis-was-tun-mit-straftaetern-unter-14?ref=rss",
-      "summary": "Wieder sorgt ein 13-Jähriger mit mehreren Überfällen auf Trafiken für Aufsehen. Er war in der Auszeit-WG untergebracht. Jetzt wird über Konsequenzen debattiert",
-      "published_at": "2026-11-23T15:18:51+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "8fe42d6c2315a64fdcc1",
-      "source_id": "standard",
-      "title": "Gratis wohnen in Italien? Kalabrien verschenkt 50 renovierte Häuser",
-      "url": "https://www.derstandard.at/story/3000000350623/gratis-wohnen-in-italien-kalabrien-verschenkt-50-renovierte-haeuser?ref=rss",
-      "summary": "Kalabrien vergibt die Häuser mietfrei für zehn Jahre, der Hintergrund ist ernst",
-      "published_at": "2026-11-23T15:13:11+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
     }
   ],
   "stories": [
+    {
+      "id": "story-8f99048a1e6ba9d3ce81",
+      "title": "Im Opernmantel durch den Winter",
+      "overview": "Nicht die Daunenjacke, sondern der Opernmantel gilt laut Modemagazinen wie „Vogue“, „Elle“ und „Harper’s Bazaar“ pünktlich zu Beginn der Adventszeit als das „Must-have“ der Saison. Gefallen daran fand zuletzt eine Schar an Promis von Supermodel Kate Moss über Modeikone Hailey Bieber bis hin zu Schauspielerin Jennifer Lawrence. Ihr Motto? Je opulenter, desto besser.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T22:44:50+00:00",
+      "updated_at": "2026-11-28T22:44:50+00:00",
+      "article_ids": [
+        "557ff68f61e79bbc8c2a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c7a7b058e7468ea4a186",
+      "title": "Fort Hood terrorist fights Texas transfer as feds call last-minute execution challenge 'meritless'",
+      "overview": "Convicted Fort Hood mass shooter Nidal Hasan is fighting his transfer to Texas and renewing his bid to halt his execution, even as federal attorneys argue his anticipated legal claims are meritless and further delays would harm his victims and their families. In an 11-page filing Saturday in the U.S. District Court for the District of Kansas, American Civil Liberties Union (ACLU) attorneys argued Hasan should remain at Fort Leavenworth, Kansas, while he pursues a constitutional challenge to his death sentence. Hasan, 56, is scheduled to be executed Thursday for the 2009 massacre that killed 13",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T22:39:51+00:00",
+      "updated_at": "2026-11-28T22:39:51+00:00",
+      "article_ids": [
+        "db5414ea5258769a1307"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-461506ab4f90234207ce",
+      "title": "Virginia sheriff's ICE partnership halted by court ruling after 330 inmate transfers this year",
+      "overview": "A Virginia sheriff's office is suspending its agreement with ICE after a federal appeals court cleared the way for a law signed by Democratic Gov. Abigail Spanberger imposing sweeping restrictions on local law enforcement cooperation with federal immigration authorities. The Loudoun County Sheriff's Office announced it would suspend what is called a 287(g) agreement with ICE, which allows federal immigration authorities to deputize state and local law enforcement officers, after the 4th U.S. Circuit Court of Appeals on Monday lifted a preliminary injunction blocking key provisions of the law S",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T22:39:08+00:00",
+      "updated_at": "2026-11-28T22:39:08+00:00",
+      "article_ids": [
+        "4d7bf080711f61679fcd"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c46f62bf656d6c727058",
+      "title": "Real Madrid kassiert 1:2-Heimniederlage gegen Deportivo Alaves",
+      "overview": "Mbappé gelang nach 2:0-Führung der Gäste nur noch Resultatskosmetik, Bellingham im Finish ausgeschlossen",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T22:26:41+00:00",
+      "updated_at": "2026-11-28T22:26:41+00:00",
+      "article_ids": [
+        "c221884fa2afcfbd9db5"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9435ec5875023e19c84c",
+      "title": "DR Kongo kämpft für höhere Kobaltpreise",
+      "overview": "Der weltweit führende Produzent und Exporteur von Kobalt, die Demokratische Republik Kongo (DR Kongo) hat ein umfassendes Exportverbot für das Metall erlassen. Gelten soll das Ausfuhrverbot aus dem derzeit von einer Ebola-Epidemie gebeutelten Land ab Montag. Kobalt wird für wiederaufladbare Batterien etwa für E-Autos verwendet. Ziel der Maßnahme ist es, die Weltmarktpreise zu stützen.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T22:11:23+00:00",
+      "updated_at": "2026-11-28T22:11:23+00:00",
+      "article_ids": [
+        "7ecb9b1b7234121b075a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-0ecff13b37cbc5b92491",
+      "title": "Spanien-Wahl: Sanchez droht Abwahl",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T22:09:36+00:00",
+      "updated_at": "2026-11-28T22:09:36+00:00",
+      "article_ids": [
+        "3903a5ce979175524228"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b02d88250abd7a13ddd1",
+      "title": "Cair-Minnesota mourns death of Somali American Uber driver after brutal attack",
+      "overview": "Mohamed Yusuf passes away from injuries sustained during attack that family says ‘appears to be a hate crime’ The Minnesota chapter of the Council on American-Islamic Relations (Cair-Minnesota), the country’s largest Muslim civil rights and advocacy organization, expressed its condolences at the death of a Somali American Uber driver, who passed away this morning after an allegedly brutal attack that his family says “appears to be a hate crime”. Mohamed Yusuf passed away this morning at Hennepin County medical center from injuries sustained during the 14 November attack. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T21:47:15+00:00",
+      "updated_at": "2026-11-28T21:47:15+00:00",
+      "article_ids": [
+        "7be43de7275e3a45827e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-df67893365c08144e958",
+      "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
+      "overview": "A new lawsuit accuses the Trump administration of weaponizing federal grand jury subpoenas to unmask anonymous social media users, including one who expressed a desire to kill Immigration and Customs Enforcement (ICE) officers and another who likened an agent to a \"rabid dog\" who should be \"put down.\" The American Civil Liberties Union (ACLU) filed a lawsuit on behalf of four anonymous social media users seeking to shut down a federal investigation dubbed \"Investigation 18,\" alleging the government is violating Americans' First and Fourth Amendment rights by investigating protected political s",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T21:28:33+00:00",
+      "updated_at": "2026-11-28T21:28:33+00:00",
+      "article_ids": [
+        "83f2e7502eae44dffbb8"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-154231481a8960dfd6d7",
+      "title": "Israel: Eisenkot und Netanjahu vereinbaren Treffen",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T21:15:37+00:00",
+      "updated_at": "2026-11-28T21:15:37+00:00",
+      "article_ids": [
+        "fe53b52fa20de69f97b0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a2caf0fa779c35146ebe",
+      "title": "New Zealand batter unruly England to earn revenge in Nations Championship",
+      "overview": "New Zealand batter unruly England to earn revenge in Nations Championship",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T21:12:07+00:00",
+      "updated_at": "2026-11-28T21:12:07+00:00",
+      "article_ids": [
+        "d601e47c70484871f787"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-ac77a34250017f0b88df",
+      "title": "Tua Tagovailoa released by Falcons after just three passes thrown for Atlanta",
+      "overview": "Tagovailoa made one appearance for Atlanta this season Oblique injury kept him out of Atlanta’s season opener Quarterback spent his first six NFL seasons with Miami Tua Tagovailoa’s time with the Atlanta Falcons is over after less than a season. The Falcons released the quarterback on Saturday, a day before their road game against the Minnesota Vikings. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T21:11:53+00:00",
+      "updated_at": "2026-11-28T21:11:53+00:00",
+      "article_ids": [
+        "19d49dd756ae35ae2c8d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-015d7fc5f494937d8779",
+      "title": "Rapid prolongiert Siegeslauf bei Austria Lustenau",
+      "overview": "Hütteldorfer gewinnen 3:2 in Vorarlberg und liegen nach dem elften Pflichtspielsieg en suite vorerst neun Punkte vor Verfolger Salzburg",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T20:29:14+00:00",
+      "updated_at": "2026-11-28T20:29:14+00:00",
+      "article_ids": [
+        "37ffff00d6be3acb45b6"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-03114b7322dfc5d561ce",
+      "title": "Arabische Partei in Israel stuft Hamas als Terrorgruppe ein",
+      "overview": "Mansur Abbas, Vorsitzender der Raam-Partei, kam damit einer Bedingung nach, die Eisenkot für die Beteiligung an einer Koalition gesetzt hatte",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T20:02:23+00:00",
+      "updated_at": "2026-11-28T20:02:23+00:00",
+      "article_ids": [
+        "4a58faecae4de75d575d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e8a091e8b4056ae5a381",
+      "title": "Russell beats frustrated Antonelli to pole in Qatar",
+      "overview": "Russell beats frustrated Antonelli to pole in Qatar",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T19:41:59+00:00",
+      "updated_at": "2026-11-28T19:41:59+00:00",
+      "article_ids": [
+        "628356d5b80d42a92ce5"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c9664654e6ef82ba2eaa",
+      "title": "„Krone“: Verbot von Smartbrillen in Schulen per Verordnung",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T19:35:52+00:00",
+      "updated_at": "2026-11-28T19:35:52+00:00",
+      "article_ids": [
+        "fd0553808655ca1d42e9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-ca87beb643af0fb24c6c",
+      "title": "Russell vor Weltmeister Antonelli in Doha auf Pole Position",
+      "overview": "Mercedes dominierte vor McLaren und Red Bull. Die Ferraris von Hamilton und Leclerc enttäuschten",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T19:34:17+00:00",
+      "updated_at": "2026-11-28T19:34:17+00:00",
+      "article_ids": [
+        "62a028300f8e10c50258"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a7bb6c64604c17a1922b",
+      "title": "Erdbeben erschüttert Großraum Los Angeles",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T18:46:35+00:00",
+      "updated_at": "2026-11-28T19:33:32+00:00",
+      "article_ids": [
+        "76bfe21b98fd8b63538c",
+        "70fdf0b035397e60a0c3"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "angeles",
+        "erdbeben",
+        "erschüttert",
+        "großraum",
+        "los"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-158701d763b60626369b",
+      "title": "Super-G der Männer in Copper Mountain abgesagt",
+      "overview": "Schneefall und stärker werdender Wind führten zur Absage. Für Sonntag ist im Skiort in Colorado ein Riesentorlauf geplant",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T19:19:38+00:00",
+      "updated_at": "2026-11-28T19:19:38+00:00",
+      "article_ids": [
+        "596279ce44f618b2e8dd"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-acd996b91ee031e20c02",
+      "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
+      "overview": "First lady Melania Trump urged 22 Democratic governors on Saturday to back her plan to open savings accounts for children in foster care, saying every Republican governor and just two Democrats had pledged support. \"Millions of Americans live in states that have not committed to opening Fostering the Future Accounts,\" she wrote in a post on X. \"All Republican Governors have pledged their support. Only Democratic Governors Josh Green of Hawaii and Jared Polis of Colorado have joined in the ‘Blue’ States.\" \"A foster child’s financial future should never depend on geography or politics,\" she cont",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T19:16:35+00:00",
+      "updated_at": "2026-11-28T19:16:35+00:00",
+      "article_ids": [
+        "829037d124d2c1e2bd31"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4a990454416191273334",
+      "title": "Pochettino’s first home game turns into a slaughter",
+      "overview": "Pochettino’s first home game turns into a slaughter",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T19:15:33+00:00",
+      "updated_at": "2026-11-28T19:15:33+00:00",
+      "article_ids": [
+        "c2cffb7850c59dcb6f80"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4577233bc98947311cc7",
+      "title": "Ukrainian strongwoman who ‘lost everything’ in war now fighting to stay in America",
+      "overview": "Professional strongwoman athlete Olga Liashchuk says she had spent more than 15 years building a life in Ukraine when Russia’s invasion suddenly left her wondering what, if anything, would remain. The champion strongwoman had an apartment, a business and an athletic career in Kyiv. Then came the early-morning sounds of war, sleepless nights and the realization that the life she knew could disappear. \"I feel like I lose everything that day,\" Liashchuk told Fox News Digital. Four years later, the 11-time world champion has built another life in the United States — finding a new training communit",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T19:00:52+00:00",
+      "updated_at": "2026-11-28T19:00:52+00:00",
+      "article_ids": [
+        "9b74ed03854a339892e8"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-6acdf96a3faea2cd6677",
+      "title": "Andy Burnham's Brexit betrayal could give four million migrants right to live in UK",
+      "overview": "New shocking detail emerges about the price of rejoining the EU",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T19:00:00+00:00",
+      "updated_at": "2026-11-28T19:00:00+00:00",
+      "article_ids": [
+        "0691c5ff3789e36e5b21"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-71488b7c484ba55757ba",
+      "title": "New York feierte hundertste Thanksgiving-Parade",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T18:46:36+00:00",
+      "updated_at": "2026-11-28T18:46:36+00:00",
+      "article_ids": [
+        "87713b8520c73f48496a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9113bec788c68d0facbf",
+      "title": "Magnitude 5 earthquake hits Los Angeles area",
+      "overview": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage A magnitude 5 earthquake hit the area of Manhattan Beach, California, on Saturday morning, according to the United States Geological Survey (USGS). There were no immediate reports of injuries or damage. The Los Angeles fire department went into earthquake mode, deploying personnel from 106 neighborhood fire stations to examine infrastructure for damages. No injuries or structural damage had been reported, the department said in an alert. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T18:29:42+00:00",
+      "updated_at": "2026-11-28T18:29:42+00:00",
+      "article_ids": [
+        "b5d54d8e22d828ef9145"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9517eaa377d54d67fcc7",
+      "title": "Siedlergewalt erreicht neues Ausmaß",
+      "overview": "Spätestens seit dem Überfall der Terrororganisation Hamas am 7. Oktober 2023 und dem Gaza-Krieg sind Angriffe radikaler israelischer Siedler für viele Palästinenserinnen und Palästinenser im Westjordanland zu einer ständigen Bedrohung geworden. In den vergangenen Monaten nahmen die Übergriffe in dem von Israel seit 1967 besetzten Gebiet weiter zu. Zuletzt wurden am Samstag mehrere arabische Mitarbeiter eines Stromversorgers offenbar von radikalen israelischen Siedlern angegriffen und verletzt.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T18:10:24+00:00",
+      "updated_at": "2026-11-28T18:10:24+00:00",
+      "article_ids": [
+        "2d7b852e68e3b45b71a6"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b485f71572433e68e1c2",
+      "title": "Austria schlägt Schlusslicht WAC und feiert zweiten Erfolg en suite",
+      "overview": "Die nach Gelb-Rot für Dragovic lange dezimierten Violetten fixierten den Sieg im Finish und liegen nach dem 4:1-Heimsieg acht Punkte vor den Kärntnern",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T18:01:53+00:00",
+      "updated_at": "2026-11-28T18:01:53+00:00",
+      "article_ids": [
+        "e0f5ed122472bb527406"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-252c7190cf7a55deea53",
+      "title": "Andy Burnham faces Brexit nightmare as Labour and Tory politicians unite to block EU deal",
+      "overview": "A new cross-party campaign is launching to defend Brexit and oppose the PM's new trade deal",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T18:00:00+00:00",
+      "updated_at": "2026-11-28T18:00:00+00:00",
+      "article_ids": [
+        "869b7933a92d4c99929d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-82159c8def40bb0f5333",
+      "title": "Verletzte bei weiterem Siedlerangriff im Westjordanland",
+      "overview": "Vermummte Siedler überfielen Elektriker, die von den Siedlern zuvor angerichteten Schaden an Stromleitungen beheben wollten. Die Täter konnten zunächst fliehen",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:57:10+00:00",
+      "updated_at": "2026-11-28T17:57:10+00:00",
+      "article_ids": [
+        "38f46d65ce259eb0b0b6"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-ac28c0ea3bad38bdcb43",
+      "title": "Embacher baut mit Sieg in Ruka Weltcupführung im Skispringen aus",
+      "overview": "Ortner vor erstmals fünftplatzierten Aigner knapp hinter Podest. Zimmermann vor Tschofenig Achter",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:48:34+00:00",
+      "updated_at": "2026-11-28T17:48:34+00:00",
+      "article_ids": [
+        "b1d71f0a9db8dc03e50c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-024dfc3f7ad6e905efc6",
+      "title": "Taliban streichen Namen von Frauen aus Krankenakten",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:19:14+00:00",
+      "updated_at": "2026-11-28T17:19:14+00:00",
+      "article_ids": [
+        "6259ab74e25d08df9035"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-489ce3babc5a6f7c8a68",
+      "title": "0:4 gegen Brentford: Manchester United weiter in der Krise",
+      "overview": "Ernüchternde Zwischenbilanz: Nur ein Sieg in den jüngsten 14 Pflichtspielen und Platz 19 für die Red Devils",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:15:32+00:00",
+      "updated_at": "2026-11-28T17:15:32+00:00",
+      "article_ids": [
+        "cc610d74a82291a40d22"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7525f50470ad987f20ae",
+      "title": "Only Andy Burnham's Labour could commission welfare report that recommends MORE spending",
+      "overview": "OPINION - NICK FERRARI: Is anyone really benefitting from our broken benefits system?",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:00:00+00:00",
+      "updated_at": "2026-11-28T17:00:00+00:00",
+      "article_ids": [
+        "003fc4d1d3518229f51c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a0052be2f89dd835be64",
+      "title": "Smart Sudoku schwierig 803b",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:00:00+00:00",
+      "updated_at": "2026-11-28T17:00:00+00:00",
+      "article_ids": [
+        "2216ce6d8ac739e92dae"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-552bf8cae753c4733061",
+      "title": "Smart Sudoku mittel 803a",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:00:00+00:00",
+      "updated_at": "2026-11-28T17:00:00+00:00",
+      "article_ids": [
+        "47c9bc958305af0d674c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4a13f40e7811132b0c48",
+      "title": "Vom Handwerkerhof zum grünen Refugium: Wie sich Wiens Hinterhöfe verändert haben",
+      "overview": "Ein Buch widmet sich den Wiener Innenhöfen: eine Annäherung an einen meist übersehenen Raum der Stadt – und an seine vielfältigen Funktionen im Laufe der Geschichte",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:00:00+00:00",
+      "updated_at": "2026-11-28T17:00:00+00:00",
+      "article_ids": [
+        "5551e9aec827faa92a21"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-df7efb273a449017ab9c",
+      "title": "I promise Express readers Reform UK will shred Andy Burnham’s Brussels betrayal on day one",
+      "overview": "Reform UK leader Nigel Farage writes exclusively for the Express",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:00:00+00:00",
+      "updated_at": "2026-11-28T17:00:00+00:00",
+      "article_ids": [
+        "5f31afbedfeeff102f6c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-82601fc985244c8ac122",
+      "title": "\"Das wird nix mehr\": Oliver Welter von Naked Lunch singt Kärntnerisch",
+      "overview": "Dialekt und Lagerfeuergitarren liegen im Trend. Nun hat sich auch der ansonsten auf Englisch rockende Kärntner der Sprache seiner Heimat angenommen",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:00:00+00:00",
+      "updated_at": "2026-11-28T17:00:00+00:00",
+      "article_ids": [
+        "b0abac76cdd843a7e731"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-1f3867232dc19d26fc11",
+      "title": "Terra Mystica: Fremdes Land, bekanntes Spiel",
+      "overview": "Ein Meisterwerk, das jedem (Euro)spieler die Tränchen der Begeisterung aus den Augenwinkeln drückt. Ein Loblied auf einen großen Klassiker",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T17:00:00+00:00",
+      "updated_at": "2026-11-28T17:00:00+00:00",
+      "article_ids": [
+        "e21e077a066486ceefdd"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-bc1540005935a2166a7f",
       "title": "Admira rückt mit Lastminute-Sieg auf Platz drei in Liga zwei",
@@ -26133,6 +27558,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-034153ccbd5216e5a828",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "overview": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T16:53:20+00:00",
+      "updated_at": "2026-11-28T16:53:20+00:00",
+      "article_ids": [
+        "44fbf2ee280a0384179d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -26192,11 +27653,12 @@
       "first_published": "2026-11-28T16:50:15+00:00",
       "updated_at": "2026-11-28T16:50:15+00:00",
       "article_ids": [
-        "1699c162385cdc3f526e"
+        "1699c162385cdc3f526e",
+        "9d44cc35e534d62ee7e0"
       ],
       "publisher_count": 1,
       "article_counts": {
-        "left": 1,
+        "left": 2,
         "centre": 0,
         "right": 0,
         "unknown": 0
@@ -26212,7 +27674,13 @@
         "AT"
       ],
       "language": "de",
-      "common_terms": [],
+      "common_terms": [
+        "bayern",
+        "beim",
+        "demütigt",
+        "paderborn",
+        "schalke"
+      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -26767,17 +28235,18 @@
     },
     {
       "id": "story-e6e214966c0b72c0947e",
-      "title": "Shiffrin führt im Riesentorlauf von Killington, Scheib als Vierte mit Respektabstand",
-      "overview": "Die US-Amerikanerin verwies im ersten Durchgang Robinson und Hector auf die Plätze zwei und drei. Scheib bereits mehr als eine Sekunde zurück",
+      "title": "Robinson fängt Shiffrin im Riesentorlauf von Killington ab, Scheib wieder out",
+      "overview": "Die Neuseeländerin setzte sich vor den US-Amerikanerinnen Shiffrin und Moltzan durch. Scheib scheiterte nach Halbzeitrang vier im Finale",
       "title_kind": "source_headline",
       "first_published": "2026-11-28T15:27:37+00:00",
       "updated_at": "2026-11-28T15:27:37+00:00",
       "article_ids": [
+        "6edee39dd4e9ecdd51bf",
         "a338f31b629d1822901e"
       ],
       "publisher_count": 1,
       "article_counts": {
-        "left": 1,
+        "left": 2,
         "centre": 0,
         "right": 0,
         "unknown": 0
@@ -26793,7 +28262,12 @@
         "AT"
       ],
       "language": "de",
-      "common_terms": [],
+      "common_terms": [
+        "killington",
+        "riesentorlauf",
+        "scheib",
+        "shiffrin"
+      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -30838,6 +32312,42 @@
       "ai": null
     },
     {
+      "id": "story-fb207f2c5093dbb14c97",
+      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "overview": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T01:31:28+00:00",
+      "updated_at": "2026-11-28T01:31:28+00:00",
+      "article_ids": [
+        "22846f264cd03a2c95a3"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-e30b6a95020fd0467588",
       "title": "Nigeria's 'ultimate hard man' who become an online meme",
       "overview": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
@@ -33294,21 +34804,60 @@
       "ai": null
     },
     {
+      "id": "story-e27057233137cce88641",
+      "title": "Smart Sudoku mittel 800a",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-25T17:00:00+00:00",
+      "updated_at": "2026-11-27T17:00:00+00:00",
+      "article_ids": [
+        "dc00b85942c38d6c1a8d",
+        "174b2ee426912e9170cf"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 2,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "mittel",
+        "smart",
+        "sudoku"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-67799e14ebebac832db8",
-      "title": "Smart Sudoku sehr schwierig 801b",
+      "title": "Sudoku sehr schwierig 6582a",
       "overview": "",
       "title_kind": "source_headline",
       "first_published": "2026-11-26T17:00:00+00:00",
       "updated_at": "2026-11-27T17:00:00+00:00",
       "article_ids": [
-        "0c20d3c3c30600cfe80d",
         "55a842f16580bd9622b3",
-        "a51e1292da72bc9a5d47",
         "59f6133bbe6c78f4c8cf"
       ],
       "publisher_count": 1,
       "article_counts": {
-        "left": 4,
+        "left": 2,
         "centre": 0,
         "right": 0,
         "unknown": 0
@@ -33327,7 +34876,6 @@
       "common_terms": [
         "schwierig",
         "sehr",
-        "smart",
         "sudoku"
       ],
       "limitations": [
@@ -33371,42 +34919,6 @@
         "squiggly",
         "sudoku"
       ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0a6f488c9069cfa8cdff",
-      "title": "Smart Sudoku mittel 802a",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-27T17:00:00+00:00",
-      "updated_at": "2026-11-27T17:00:00+00:00",
-      "article_ids": [
-        "174b2ee426912e9170cf"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -43366,6 +44878,51 @@
       ],
       "language": "en",
       "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-d17b91afc496a7f45532",
+      "title": "Smart Sudoku schwierig 799a",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-24T17:00:00+00:00",
+      "updated_at": "2026-11-26T17:00:00+00:00",
+      "article_ids": [
+        "12147a43206054d87f72",
+        "de8a2a6dae336b00f758",
+        "769bff9e7bc7c1d47eda",
+        "0c20d3c3c30600cfe80d",
+        "a51e1292da72bc9a5d47"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 5,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "schwierig",
+        "sehr",
+        "smart",
+        "sudoku"
+      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -55515,132 +57072,6 @@
       "ai": null
     },
     {
-      "id": "story-e27057233137cce88641",
-      "title": "Smart Sudoku mittel 798a",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:00:00+00:00",
-      "updated_at": "2026-11-25T17:00:00+00:00",
-      "article_ids": [
-        "136d486cb128cee11a17",
-        "dc00b85942c38d6c1a8d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 2,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "mittel",
-        "smart",
-        "sudoku"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-8c7016f9272f258b0e57",
-      "title": "Squiggly Sudoku mittel 6579b",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:00:00+00:00",
-      "updated_at": "2026-11-25T17:00:00+00:00",
-      "article_ids": [
-        "85b5e0a3cb74e403ad26",
-        "ae7f1dfe3c913824c400"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 2,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "mittel",
-        "squiggly",
-        "sudoku"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d17b91afc496a7f45532",
-      "title": "Smart Sudoku schwierig 798b",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:00:00+00:00",
-      "updated_at": "2026-11-25T17:00:00+00:00",
-      "article_ids": [
-        "b796f4b0b8cf387485c7",
-        "12147a43206054d87f72",
-        "de8a2a6dae336b00f758",
-        "769bff9e7bc7c1d47eda"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 4,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "schwierig",
-        "sehr",
-        "smart",
-        "sudoku"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
       "id": "story-06303bbfc7ed26b25946",
       "title": "Sudoku schwierig 6581a",
       "overview": "",
@@ -55704,6 +57135,42 @@
         "UK"
       ],
       "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-8c7016f9272f258b0e57",
+      "title": "Squiggly Sudoku mittel 6581b",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-25T17:00:00+00:00",
+      "updated_at": "2026-11-25T17:00:00+00:00",
+      "article_ids": [
+        "ae7f1dfe3c913824c400"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -76138,1446 +77605,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-453d64d54effbc40851c",
-      "title": "Federal appeals court clears Army to detonate volatile Iowa explosives as Dem gov-elect refuses to sign off",
-      "overview": "A federal appeals court on Monday cleared a key legal hurdle for the U.S. Army to detonate degrading explosives in Iowa, leaving the next step uncertain after President Donald Trump said the blast would not move forward unless Gov.-elect Rob Sand also agrees to it. Earlier Monday, Trump declared on Truth Social that he ordered the military to hold off on detonating degrading lead azide at the Iowa Army Ammunition Plant unless both the Eighth Circuit Court of Appeals and Sand signed off. \"I feel the proper course is to get rid of this longterm problem but, at the same time, have ordered the Mil",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T18:05:55+00:00",
-      "updated_at": "2026-11-23T18:05:55+00:00",
-      "article_ids": [
-        "c47260d63d5b6132b377"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-827eb34857b15e2a39aa",
-      "title": "Iranian authorities flog singer who performed without hijab, lawyers say",
-      "overview": "Parastoo Ahmadi, three musicians and a producer were reportedly given 74 lashes in Qom.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T18:04:20+00:00",
-      "updated_at": "2026-11-23T18:04:20+00:00",
-      "article_ids": [
-        "eefab41b4086f2358919"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d7b79acc2a655922e04a",
-      "title": "Australien als großes Vorbild der Asyl-Auslagerung – gewirkt hat aber etwas anderes",
-      "overview": "In Down Under werden schon länger Bootsflüchtlinge abgefangen und in Drittstaaten untergebracht. Doch es gibt gravierende Unterschiede zur Situation in Europa",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T18:00:00+00:00",
-      "updated_at": "2026-11-23T18:00:00+00:00",
-      "article_ids": [
-        "78ae79a44eb7429b3bbc"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-8e2cb9b82c25bc7360f2",
-      "title": "Federal judge blocks blue state’s ICE mask mandate and other rules targeting federal officers",
-      "overview": "Connecticut’s effort to impose state rules on federal immigration officers hit a major legal obstacle after a federal judge ruled that the provisions are likely unconstitutional. In a preliminary ruling Friday, U.S. District Judge Vernon D. Oliver blocked Connecticut officials from enforcing certain sections of SB 397 against federal officers while the federal government’s lawsuit over the law continues. The blocked provisions of the law, passed in May, set statewide use-of-force standards, gave state officials authority to investigate and prosecute certain cases involving federal officers — s",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:57:51+00:00",
-      "updated_at": "2026-11-23T17:57:51+00:00",
-      "article_ids": [
-        "912548ed4274ca840c64"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-edde650f7d81840b39c2",
-      "title": "Bericht: Neun Deutsche unter Kriegstoten auf russischer Seite",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:50:39+00:00",
-      "updated_at": "2026-11-23T17:50:39+00:00",
-      "article_ids": [
-        "e1f70b873490e8f298fc"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-1749af0625d81a84ba1c",
-      "title": "Scheitern auch als Hoffnungsschimmer",
-      "overview": "Auf der UNO-Klimakonferenz im türkischen Antalya ist keine Einigung zustande gekommen. Während die Enttäuschung allgemein groß ist, gibt es auch laute Stimmen, die das Scheitern loben. Kein Kompromiss sei besser als ein fauler, so der Tenor. Die Alternative wäre gewesen, sich von der ausdrücklichen Abkehr von fossilen Brennstoffen zu verabschieden. Und das sei für viele standfeste Länder nicht infrage gekommen.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:32:51+00:00",
-      "updated_at": "2026-11-23T17:32:51+00:00",
-      "article_ids": [
-        "384e977093bb1ebd1b5d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-1995623c2cf4004ab805",
-      "title": "Talk of scrapping Natural England smacks of a government not joining the dots",
-      "overview": "Environmentalists say abolishing independent body will make it easier for landowners and developers ‘to trash nature’ Not just any quango, Natural England is the only public body that exists to legally protect the jewels in the crown of English nature – places increasingly under threat in a country that is overseeing an ongoing and devastating decline in its natural world. Ecologists who work for Natural England are independent, and have the legal duty to scrutinise political decisions and ensure that short-term gallops for growth are not allowed to bulldoze forever rare and declining habitats",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:27:51+00:00",
-      "updated_at": "2026-11-23T17:27:51+00:00",
-      "article_ids": [
-        "05f04fa31940328b9674"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-23067aaad882a7a343ec",
-      "title": "What failure of COP31 reveals about a divided world",
-      "overview": "Interests of oil-producing countries, a US boycott and a dispute over finance may have torpedoed climate talks.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:24:25+00:00",
-      "updated_at": "2026-11-23T17:24:25+00:00",
-      "article_ids": [
-        "7913699b10d16ea3905a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-862e622e3aea14b79e61",
-      "title": "Mamdani says New York will cap ebike fares to ‘significantly’ cut cost of rides",
-      "overview": "City reaches deal with Lyft, parent company of Citi Bike, in effort to ‘make biking affordable for every New Yorker’ Zohran Mamdani, New York City’s mayor, announced on Monday that the city has reached an agreement with Lyft, the parent company of Citi Bike, the city’s bike-share system, to cap ebike fares for members at $3.65 for rides of up to 45 minutes, starting in mid-January. In a video announcing the changes, the mayor’s office said that a 45-minute ebike ride currently costs members $12.15, but that under the new agreement, that price will fall to $3.65 from 19 January 2027. Continue r",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:22:05+00:00",
-      "updated_at": "2026-11-23T17:22:05+00:00",
-      "article_ids": [
-        "1efc78a1defef94a421e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-85603923e3f32c17bfe5",
-      "title": "Iranische Sängerin laut Bericht nach Urteil ausgepeitscht",
-      "overview": "Heftige Kritik für die Strafe kam von der in Norwegen ansässigen Menschenrechtsorganisation Iran Human Rights",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:18:13+00:00",
-      "updated_at": "2026-11-23T17:18:13+00:00",
-      "article_ids": [
-        "850fb305b8aa70c1479d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ab79ec0a23bcfb4b61aa",
-      "title": "Comedian impersonates Trump's dance moves, mocks trade talks at Canada press dinner",
-      "overview": "The impersonator, Canadian comedian Mark Critch, poked fun at the US president's search for a new press secretary and US-Canada trade talks.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:14:50+00:00",
-      "updated_at": "2026-11-23T17:14:50+00:00",
-      "article_ids": [
-        "5fdae9acc7f6d9304139"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-9a114eab96a47809a0aa",
-      "title": "Gewalt gegen Frauen: Experte für Prävention statt höherem Strafmaß",
-      "overview": "WU-Strafrechtsprofessor Robert Kert plädiert für Ausbau von Gewaltambulanzen in Österreich. Verbesserungspotenzial sieht er bei Durchsetzung bestehender Schutzmaßnahmen",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:14:21+00:00",
-      "updated_at": "2026-11-23T17:14:21+00:00",
-      "article_ids": [
-        "ca2a222e1553a06b4f6d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b09c883f334a2396b40d",
-      "title": "\"Mikrodramen\" über sexy Werwölfe und geheime Milliardäre: KI-Kino fürs Handy",
-      "overview": "Auch österreichische Firmen springen auf den chinesischen Trend der Mikrodramen auf. Das Geschäftsmodell baut auf Algorithmen, Sexismus und KI",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:13:10+00:00",
-      "updated_at": "2026-11-23T17:13:10+00:00",
-      "article_ids": [
-        "26c3d1df9ee02809e501"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a62fd56e6f672ea6e8cf",
-      "title": "Faisal Islam: Why Jensen Huang proved too big to fire",
-      "overview": "Huang's role at the centre of his company's journey to lynchpin of AI proved crucial.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:11:58+00:00",
-      "updated_at": "2026-11-23T17:11:58+00:00",
-      "article_ids": [
-        "85caf7015acab429acb0"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-31f768f323080c4f4285",
-      "title": "Democrats to hold a dozen 2028 presidential primary debates starting in June",
-      "overview": "DNC unveils plans to hold 12 primary debates over 10 months, allowing up to 20 candidates to participate The Democratic National Committee (DNC) unveiled on Monday its plans to hold a dozen 2028 presidential primary debates over 10 months, with the first set to take place in June. Between June 2027 and March 2028, the DNC will host 12 debates, allowing up to 20 candidates to participate, so long as they agree to new criteria. That includes pledging to reject “dark money” – or funding from outside groups that do not disclose their donors – and not participating in unsanctioned debates. Continue",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:07:55+00:00",
-      "updated_at": "2026-11-23T17:07:55+00:00",
-      "article_ids": [
-        "bbae0594c4492f83b449"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0835b3176abfa51a5725",
-      "title": "Wirtschaftskammer: Schultz streicht 100 Fachbereiche",
-      "overview": "Die WKO-Präsidentin folgt Empfehlungen des Rechnungshofes und reduziert von 683 auf 583 Fachorganisationen",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T17:00:00+00:00",
-      "updated_at": "2026-11-23T17:00:00+00:00",
-      "article_ids": [
-        "4bd6d93fd2420d8ba153"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3b8cab31f6eaac5b8d7b",
-      "title": "Betrug mit gefälschter Sofortüberweisung beim Autokauf in Italien",
-      "overview": "Der Wagen wurde nach einer Anzeige in Österreich sichergestellt",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:57:53+00:00",
-      "updated_at": "2026-11-23T16:57:53+00:00",
-      "article_ids": [
-        "2b9a5e2510831a4bee93"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b27b0a8606ec6ace1732",
-      "title": "Florida city cancels Christmas parade after tax amendment forces budget cuts",
-      "overview": "Deltona officials say parade is getting cancelled due to state’s voter-approved Amendment 3 property tax overhaul A city in south-western Florida has cancelled its Christmas parade, citing pending state legislation, to ensure the city remains “fiscally responsible”. City officials in Deltona said the parade – which typically include floats, marching bands, dancers and Santa Claus appearing in the finale – was getting cancelled due to Florida’s voter-approved property tax overhaul. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:48:11+00:00",
-      "updated_at": "2026-11-23T16:48:11+00:00",
-      "article_ids": [
-        "6b0c229e9777bdd8d7b9"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-2b38417fd082cb75cb13",
-      "title": "Levent Alpöge: Der Mann, der den \"Gral\" der Mathematik fand",
-      "overview": "Der bei Anthropic beschäftigte Mathematiker löst mithilfe von Claude das legendärste offene Problem seines Fachs: die Riemannsche Vermutung",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:43:46+00:00",
-      "updated_at": "2026-11-23T16:43:46+00:00",
-      "article_ids": [
-        "51a7368e18781b038490"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-be0acbe600ebe0d00708",
-      "title": "Vučić droht nun mit Hungerstreik",
-      "overview": "Bei einer eventuellen Festnahme würde er nicht nur in den Streik treten, sondern auch \"eine Million Menschen auf die Straße gehen\"",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:23:52+00:00",
-      "updated_at": "2026-11-23T16:23:52+00:00",
-      "article_ids": [
-        "84b3f6e9be42dc0c6785"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-cee2d433b806fec8c6de",
-      "title": "Trump officials told 'not to stab each other' amid demands Nvidia dispute be put under oath in Congress",
-      "overview": "Sen. John Kennedy, R-La., is among the lawmakers who want Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent to put their dispute on the record amid the ongoing Nvidia affair scandal tied to the company's chip sales to China. Tensions are reportedly running high among two of President Donald Trump's top Cabinet officials, so Kennedy says he hopes the two can not \"stab each other\" if they testify before the Senate Banking Committee. Asked about Nvidia founder reportedly Jensen Huang agreeing to appear amid claims he placed U.S. national security at risk by having an affair w",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:17:17+00:00",
-      "updated_at": "2026-11-23T16:17:17+00:00",
-      "article_ids": [
-        "f9965c28fde098c28ec0"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-393c1f595c362d88d444",
-      "title": "Rubio ducks questions on Nvidia CEO's reinstatement after reportedly sounding alarm over suspected Chinese spy",
-      "overview": "U.S. Secretary of State Marco Rubio declined to address President Donald Trump’s efforts to reinstate Jensen Huang as chief executive officer at NVIDIA, exiting a press conference without taking any questions on Monday. \"Is Jensen Huang’s reinstatement a national security risk?\" Rubio was asked by reporters as he met with the Qatari prime minister at the State Department. He turned around and walked away without answering. His abrupt departure comes on the heels of statements from Trump, confirming that the president and the vice president had helped persuade NVIDIA to reinstate Huang — despit",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:15:00+00:00",
-      "updated_at": "2026-11-23T16:15:00+00:00",
-      "article_ids": [
-        "f75ee90e728db5cb20a9"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-8411de75bd27f1c7a8fe",
-      "title": "Der Streit ums EU-Budget ist eher dumm, weil es Investitionen braucht",
-      "overview": "Alle sieben Jahre spielen die Mitgliedsstaaten das gleiche Spiel: Sie kämpfen zukunftsvergessen um nationale Pfründe und schwächen Europas Position in der Welt",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:09:04+00:00",
-      "updated_at": "2026-11-23T16:09:04+00:00",
-      "article_ids": [
-        "7c5f9732ef0b0f355498"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b3dab34ab42804a093a9",
-      "title": "Reformideen für den UN-Sicherheitsrat, während \"die Welt buchstäblich zusammenbricht\"",
-      "overview": "Die Expertinnen Lina Abou-Habib und Angela Muvumba Sellström leugnen bestehende Probleme und Reformnotwendigkeiten nicht. Die massiven Angriffe auf die Uno stünden dazu aber in keinem Verhältnis",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:03:37+00:00",
-      "updated_at": "2026-11-23T16:03:37+00:00",
-      "article_ids": [
-        "15a9254b9ba0c4edd779"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d5102f1de6c60a77b8f0",
-      "title": "Britischer \"GTA VI\"-Hacker zu sieben Jahren Haft verurteilt",
-      "overview": "21-Jähriger wurde 2022 gefasst und ist inzwischen wieder frei. Soll Schaden von rund fünf Millionen US-Dollar verursacht haben",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:01:57+00:00",
-      "updated_at": "2026-11-23T16:01:57+00:00",
-      "article_ids": [
-        "79fb65aa98512000e5a7"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-9055db10f1fc20645257",
-      "title": "Muss man bei tragischen Schicksalen von Unbekannten mitfühlen?",
-      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:00:00+00:00",
-      "updated_at": "2026-11-23T16:00:00+00:00",
-      "article_ids": [
-        "dca5a29da3f4eb374587"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-8547cf19d35a030864ae",
-      "title": "Was Sie heute Abend streamen können: Aschenbrödels wilde Stiefschwestern in \"Steps\"",
-      "overview": "\"Parks-and-Recreation\"-Star Amy Poehler interpretiert Grimms Märchen mit den Stimmen von Amanda Seyfried und Daniel Redcliffe neu. Super!",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T16:00:00+00:00",
-      "updated_at": "2026-11-23T16:00:00+00:00",
-      "article_ids": [
-        "fac251280c620db47546"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-664adfabe55f912cf8fd",
-      "title": "Nach fast 20 Jahren: Altes Akropolismuseum wiedereröffnet",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:59:12+00:00",
-      "updated_at": "2026-11-23T15:59:12+00:00",
-      "article_ids": [
-        "3353aa5bf088c98b7f7d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b594ae1651b56920649b",
-      "title": "Putins Lehrling",
-      "overview": "Über die psychische Abhängigkeit des US-Präsidenten vom russischen Diktator",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:52:37+00:00",
-      "updated_at": "2026-11-23T15:52:37+00:00",
-      "article_ids": [
-        "65597b87c634b96d3a08"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e79a17a44d558f12c81c",
-      "title": "Spanien: Verfahren gegen Puigdemont endgültig eingestellt",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:52:09+00:00",
-      "updated_at": "2026-11-23T15:52:09+00:00",
-      "article_ids": [
-        "fbc5015b8f04bae72070"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-638d981e377d51edb2c8",
-      "title": "IT-Kollektivvertrag: Weiter keine Einigung",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:49:26+00:00",
-      "updated_at": "2026-11-23T15:49:26+00:00",
-      "article_ids": [
-        "978b70fe568acd96f10a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3b001678860913d72a2b",
-      "title": "Deutsche Wirtschaft nimmt Fahrt auf - Frankreich im Abwärtsstrudel",
-      "overview": "Deutsche Wirtschaft wächst so stark wie seit März 2022 nicht mehr, Frankreich beschleunigt hingegen die Talfahrt",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:45:00+00:00",
-      "updated_at": "2026-11-23T15:45:00+00:00",
-      "article_ids": [
-        "e707b3e63d291bb83aa7"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ddb7007166686bcff131",
-      "title": "California on edge as high tides and floods set to wreak havoc over Thanksgiving. Here is what to know",
-      "overview": "Coastal cities race to prepare for possible historic floods colliding with El Niño conditions before busy travel week It has already been a rough year for coastal Californians – who have endured flooding, extreme waves and beach erosion during the super El Niño season. Now experts are warning that Thanksgiving week could see more havoc, as a winter high tide event brings potentially record-breaking floods on the coast and farther inland. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:43:23+00:00",
-      "updated_at": "2026-11-23T15:43:23+00:00",
-      "article_ids": [
-        "6c54e429c45fa76d2d5e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-6493612d7fd4d1f700f5",
-      "title": "235 Kilo Pyrotechnik in Wiener Billigwarengeschäft beschlagnahmt",
-      "overview": "Auslöser der Kontrolle war der Hinweis eines Schuldirektors. Daraufhin folgten zahlreiche Anzeigen wegen weiterer Mängel",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:35:31+00:00",
-      "updated_at": "2026-11-23T15:35:31+00:00",
-      "article_ids": [
-        "e35724273d2db8899077"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-9328a186d47301107ff4",
-      "title": "Dengue more widespread than previously thought",
-      "overview": "Mosquito-borne disease is expanding faster and more intensely than ever, researchers warn",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:32:14+00:00",
-      "updated_at": "2026-11-23T15:32:14+00:00",
-      "article_ids": [
-        "7156ffcb2da30f9b9ef6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-884ab5119129e6e34275",
-      "title": "Südsudan: Entführungsfall bei Ärzte ohne Grenzen",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:32:07+00:00",
-      "updated_at": "2026-11-23T15:32:07+00:00",
-      "article_ids": [
-        "866ecf0aa818f84fcdd6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ac16df879b9bb30b3c50",
-      "title": "Was tun mit kindlichen Kriminellen? Sperrt sie ein?",
-      "overview": "Es braucht bessere gesetzliche Grundlagen, um gegen Intensivtäter unter 14 auch Zwangsmaßnahmen anwenden zu können. Das Gefängnis wird das Problem aber nicht lösen",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:29:26+00:00",
-      "updated_at": "2026-11-23T15:29:26+00:00",
-      "article_ids": [
-        "0a411867f05e9c782492"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-c3b1d10a7d7130717887",
-      "title": "Russland-Flagge soll bei Sportevents in EU verboten werden",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:24:29+00:00",
-      "updated_at": "2026-11-23T15:24:29+00:00",
-      "article_ids": [
-        "abc5b47d7b7e1672519f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e7f8c05c40af4082a499",
-      "title": "Kinder ins Gefängnis? Was tun mit Straftätern unter 14?",
-      "overview": "Wieder sorgt ein 13-Jähriger mit mehreren Überfällen auf Trafiken für Aufsehen. Er war in der Auszeit-WG untergebracht. Jetzt wird über Konsequenzen debattiert",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:18:51+00:00",
-      "updated_at": "2026-11-23T15:18:51+00:00",
-      "article_ids": [
-        "8487a68412836a7107b6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-4d5e75c7148b4ef500b6",
-      "title": "Gratis wohnen in Italien? Kalabrien verschenkt 50 renovierte Häuser",
-      "overview": "Kalabrien vergibt die Häuser mietfrei für zehn Jahre, der Hintergrund ist ernst",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T15:13:11+00:00",
-      "updated_at": "2026-11-23T15:13:11+00:00",
-      "article_ids": [
-        "8fe42d6c2315a64fdcc1"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -77702,18 +77729,18 @@
   "markets": [],
   "status": {
     "state": "ok",
-    "attempted_at": "2026-11-28T16:56:59.753063+00:00",
-    "last_success_at": "2026-11-28T16:56:59.753063+00:00",
+    "attempted_at": "2026-11-28T22:50:06.182192+00:00",
+    "last_success_at": "2026-11-28T22:50:06.182192+00:00",
     "errors": [],
     "source_results": {
-      "bbc-world": "24 entries",
+      "bbc-world": "26 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
       "bbc-business": "32 entries",
-      "orf": "24 entries",
-      "standard": "154 entries",
+      "orf": "22 entries",
+      "standard": "155 entries",
       "bbc-uk-politics": "42 entries",
-      "sky-uk-politics": "2 entries",
+      "sky-uk-politics": "not modified",
       "guardian-uk-politics": "21 entries",
       "telegraph": "33 entries",
       "express-uk-politics": "10 entries",
