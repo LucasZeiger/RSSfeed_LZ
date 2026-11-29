@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-11-28T22:50:06.182192+00:00",
+  "generated_at": "2026-11-29T03:47:18.205662+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -178,6 +178,101 @@
     }
   ],
   "articles": [
+    {
+      "id": "df3cb7fa35d92c357a82",
+      "source_id": "bbc-world",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_campaign=rss&at_medium=RSS",
+      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "published_at": "2026-11-29T02:28:05+00:00",
+      "fetched_at": "2026-11-29T03:47:18.205662+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "cebe4f26bf4c6916b017",
+      "source_id": "guardian-us",
+      "title": "Michigan’s Chick-fil-A sandwiches go up in smoke after record loss to Ohio State",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/michigan-ohio-state-45-0-kyle-whittingham-locker-room-fire",
+      "summary": "Wolverines suffer worst loss in 122 rivalry meetings Postgame sandwich warmer catches fire at stadium Kyle Whittingham’s future remains uncertain Leave it to a warming container outside the locker room to encapsulate a nightmare week for Michigan. After the Wolverines suffered their worst loss to Ohio State in 122 meetings of ‘The Game’, the container holding their postgame Chick-fil-A sandwiches caught fire as coach Kyle Whittingham and his players were trying to process a 45-0 drubbing at Ohio Stadium. Continue reading...",
+      "published_at": "2026-11-29T02:22:49+00:00",
+      "fetched_at": "2026-11-29T03:47:18.205662+00:00",
+      "date_estimated": false,
+      "author": "Agencies",
+      "categories": [
+        "College football",
+        "College sports",
+        "Sport",
+        "US sports"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "0dff40e8c5104d801f72",
+      "source_id": "bbc-world",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_campaign=rss&at_medium=RSS",
+      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "published_at": "2026-11-29T02:17:31+00:00",
+      "fetched_at": "2026-11-29T03:47:18.205662+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "c4e568649aa95a234dcb",
+      "source_id": "bbc-world",
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_campaign=rss&at_medium=RSS",
+      "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+      "published_at": "2026-11-29T00:15:37+00:00",
+      "fetched_at": "2026-11-29T03:47:18.205662+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "a870e07100afbd47b781",
+      "source_id": "bbc-world",
+      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_campaign=rss&at_medium=RSS",
+      "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+      "published_at": "2026-11-29T00:00:53+00:00",
+      "fetched_at": "2026-11-29T03:47:18.205662+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "1562be590edca473e174",
+      "source_id": "bbc-world",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_campaign=rss&at_medium=RSS",
+      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "published_at": "2026-11-28T23:14:55+00:00",
+      "fetched_at": "2026-11-29T03:47:18.205662+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
     {
       "id": "557ff68f61e79bbc8c2a",
       "source_id": "orf",
@@ -405,6 +500,21 @@
       "category": "Politics"
     },
     {
+      "id": "83e3ec5eea32e4fa6637",
+      "source_id": "bbc-world",
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_campaign=rss&at_medium=RSS",
+      "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+      "published_at": "2026-11-28T20:57:51+00:00",
+      "fetched_at": "2026-11-29T03:47:18.205662+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
       "id": "37ffff00d6be3acb45b6",
       "source_id": "standard",
       "title": "Rapid prolongiert Siegeslauf bei Austria Lustenau",
@@ -433,6 +543,21 @@
       "language": "de",
       "country": "AT",
       "category": "Politics"
+    },
+    {
+      "id": "8a3f20822977a02a3cad",
+      "source_id": "bbc-world",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_campaign=rss&at_medium=RSS",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "published_at": "2026-11-28T19:54:16+00:00",
+      "fetched_at": "2026-11-29T03:47:18.205662+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
     },
     {
       "id": "628356d5b80d42a92ce5",
@@ -5509,6 +5634,21 @@
       "category": "Politics"
     },
     {
+      "id": "140d3843075c09abc539",
+      "source_id": "standard",
+      "title": "Wichtelzeit - Oh Schreck oder Oh ja?",
+      "url": "https://www.derstandard.at/story/3000000351332/wichtelzeit--oh-schreck-oder-oh-ja?ref=rss",
+      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "published_at": "2026-11-27T14:00:00+00:00",
+      "fetched_at": "2026-11-29T03:47:18.205662+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
       "id": "081c8c367e8a8921967b",
       "source_id": "bbc-uk-politics",
       "title": "What we know about Department for Work and Pensions 'cyber incident'",
@@ -7163,6 +7303,21 @@
       ],
       "language": "en",
       "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "3c5e8b5cb2bd4da35e73",
+      "source_id": "standard",
+      "title": "Gasthermentausch in Wien: Warten, bis sie kaputt ist, oder vorher umsteigen?",
+      "url": "https://www.derstandard.at/story/3000000351255/gasthermentausch-in-wien-warten-bis-sie-kaputt-ist-oder-vorher-umsteigen?ref=rss",
+      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "published_at": "2026-11-27T09:00:00+00:00",
+      "fetched_at": "2026-11-29T03:47:18.205662+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
       "category": "Politics"
     },
     {
@@ -25976,185 +26131,225 @@
       "language": "de",
       "country": "AT",
       "category": "World"
-    },
-    {
-      "id": "3e6ee6f21ceef0783fe0",
-      "source_id": "standard",
-      "title": "Österreichischer Buchpreis geht an Elias Hirschl für \"Schleifen\"",
-      "url": "https://www.derstandard.at/story/3000000350502/oesterreichischer-buchpreis-geht-an-elias-hirschl-fuer-schleifen?ref=rss",
-      "summary": "Die Auszeichnungen für das beste Buch und das beste Debüt des Jahres wurden im Vorfeld der Buch Wien am Montagabend im Wiener Konzerthaus vergeben",
-      "published_at": "2026-11-23T19:03:02+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "b2aad53d8587cd8eae3a",
-      "source_id": "standard",
-      "title": "Matchwinner: Der große Moment des Willi Vorsager",
-      "url": "https://www.derstandard.at/story/3000000350651/matchwinner-der-grosse-moment-des-willi-vorsager?ref=rss",
-      "summary": "Einst modelte er in Mailand, nun schoss der 29-jährige Innenverteidiger die Austria zum Überraschungssieg gegen Red Bull Salzburg. Trainer Maximilian Uhlig hält große Stücke auf ihn",
-      "published_at": "2026-11-23T19:00:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "f502af0c111a2699b582",
-      "source_id": "standard",
-      "title": "Wieso nun auch im Alltag Pyjama getragen wird",
-      "url": "https://www.derstandard.at/story/3000000350547/wieso-nun-auch-im-alltag-pyjama-getragen-wird?ref=rss",
-      "summary": "Vor etwa hundert Jahren eroberten Schlafanzüge die Damenmode. Seit einiger Zeit sollen sie auch auf der Straße ausgeführt werden",
-      "published_at": "2026-11-23T19:00:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "d830db7244d9b5fa91ec",
-      "source_id": "standard",
-      "title": "Speichern statt aussteigen: Warum Carbon Capture allein das Klima nicht rettet",
-      "url": "https://www.derstandard.at/story/3000000350505/speichern-statt-aussteigen-warum-carbon-capture-allein-das-klima-nicht-rettet?ref=rss",
-      "summary": "Die COP31 ist gescheitert. Der große Blockierer Saudi-Arabien pocht auf Technologien zur Speicherung von Kohlenstoffdioxid. Doch wie sehr hilft das dem Klima wirklich?",
-      "published_at": "2026-11-23T19:00:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "c5c3577ed22356ec62a7",
-      "source_id": "orf",
-      "title": "Sexualstrafrecht: Fachleute Kert und Aziz im Studio",
-      "url": "https://orf.at/stories/3449068/",
-      "summary": "",
-      "published_at": "2026-11-23T18:56:54+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Inland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "04c37937c5ee63b7b404",
-      "source_id": "bbc-world",
-      "title": "First Lady Melania Trump welcomes this year's White House Christmas tree",
-      "url": "https://www.bbc.co.uk/news/videos/c51k9vp48d2vo?at_campaign=rss&at_medium=RSS",
-      "summary": "The official 2026 White House Christmas tree is an 18-foot fir from Silent Night Evergreens, a farm in Endeavor, Wisconsin.",
-      "published_at": "2026-11-23T18:49:19+00:00",
-      "fetched_at": "2026-11-24T13:54:41.474275+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "2e63b1850ce02bc43806",
-      "source_id": "bbc-world",
-      "title": "'Biggest U-turn in economic history': Experts react to Jensen Huang's return to Nvidia",
-      "url": "https://www.bbc.co.uk/news/videos/cq8r7e35mkzlo?at_campaign=rss&at_medium=RSS",
-      "summary": "The Nvidia CEO was reinstated after weeks of controversy over his affair with an alleged Chinese spy.",
-      "published_at": "2026-11-23T18:43:00+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "dca8895ddf4618820d00",
-      "source_id": "fox-politics",
-      "title": "Jeffries faces online fury over cryptic answer when asked if Dems would risk gov't shutdown: 'Political games'",
-      "url": "https://www.foxnews.com/politics/jeffries-faces-online-fury-cryptic-answer-dems-risk-govt-shutdown-political-games",
-      "summary": "Speaker-designate Hakeem Jeffries, D-N.Y., triggered online backlash after declining to say \"one way or the other\" whether the Democratic Party would pursue a government shutdown to advance its agenda during an interview with The New York Times. When asked by The New York Times' Lulu Garcia-Navarro if he would be willing to risk shutting down the government to achieve Democrats' goals, Jeffries declined to rule out the possibility. \"I'm not going to say that one way or the other because we got to figure out right now what's possible in terms of the appropriations process,\" he said. Jeffries sa",
-      "published_at": "2026-11-23T18:30:31+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "383e86ec-f008-501f-a2c4-45fb15500f90",
-        "fnc",
-        "Fox News",
-        "fox-news/politics",
-        "fox-news/topic/government-shutdown",
-        "fox-news/us/democratic-party",
-        "fox-news/politics/house-of-representatives",
-        "fox-news/person/donald-trump",
-        "fox-news/politics",
-        "article"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "6ca14a050d258ad91c01",
-      "source_id": "orf",
-      "title": "WKO will Zahl der Fachorganisationen reduzieren",
-      "url": "https://orf.at/stories/3449067/",
-      "summary": "",
-      "published_at": "2026-11-23T18:22:11+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Inland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "d750a279abe9b68888f6",
-      "source_id": "fox-politics",
-      "title": "Trump admin announces sweeping measure to cut Iran’s ‘last financial lifeline’",
-      "url": "https://www.foxnews.com/politics/trump-admin-announces-sweeping-measure-cut-iran-last-financial-lifeline",
-      "summary": "FIRST ON FOX: The Treasury Department on Monday imposed sweeping new sanctions against more than two dozen Iranian exchange houses, overseas front companies and financial operatives accused of moving billions of dollars through a global \"shadow banking\" network to keep Iran connected to international trade. The action, carried out by the Treasury’s Office of Foreign Assets Control (OFAC), targeted \"financial plumbing\" spanning Iran, Dubai, Hong Kong and Turkey that officials say enables Tehran to bypass U. S. restrictions, sell oil and petrochemicals, and settle transactions in Russian rubles ",
-      "published_at": "2026-11-23T18:08:49+00:00",
-      "fetched_at": "2026-11-24T02:18:41.027529+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "51e6d31c-430c-5f55-ac9e-652fab77201a",
-        "fnc",
-        "Fox News",
-        "fox-news/politics/defense/wars/war-with-iran",
-        "fox-news/person/scott-bessent",
-        "fox-news/politics/finance/sanctions",
-        "fox-news/world/conflicts/iran",
-        "fox-news/politics",
-        "fox-news/politics/executive/national-security",
-        "fox-news/politics"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
     }
   ],
   "stories": [
+    {
+      "id": "story-406a3e7adcd1bd7d8838",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "overview": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T02:28:05+00:00",
+      "updated_at": "2026-11-29T02:28:05+00:00",
+      "article_ids": [
+        "df3cb7fa35d92c357a82"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-80f603766d2a29c2f79e",
+      "title": "Michigan’s Chick-fil-A sandwiches go up in smoke after record loss to Ohio State",
+      "overview": "Wolverines suffer worst loss in 122 rivalry meetings Postgame sandwich warmer catches fire at stadium Kyle Whittingham’s future remains uncertain Leave it to a warming container outside the locker room to encapsulate a nightmare week for Michigan. After the Wolverines suffered their worst loss to Ohio State in 122 meetings of ‘The Game’, the container holding their postgame Chick-fil-A sandwiches caught fire as coach Kyle Whittingham and his players were trying to process a 45-0 drubbing at Ohio Stadium. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T02:22:49+00:00",
+      "updated_at": "2026-11-29T02:22:49+00:00",
+      "article_ids": [
+        "cebe4f26bf4c6916b017"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-ffa9697cda0cb415fc8c",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "overview": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T02:17:31+00:00",
+      "updated_at": "2026-11-29T02:17:31+00:00",
+      "article_ids": [
+        "0dff40e8c5104d801f72"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7992e9d3fa2d32a80978",
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "overview": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T00:15:37+00:00",
+      "updated_at": "2026-11-29T00:15:37+00:00",
+      "article_ids": [
+        "c4e568649aa95a234dcb"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-615da6cbceaefff482b7",
+      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "overview": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T00:00:53+00:00",
+      "updated_at": "2026-11-29T00:00:53+00:00",
+      "article_ids": [
+        "a870e07100afbd47b781"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-fad7a5198bbd64bf7ffb",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "overview": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T23:14:55+00:00",
+      "updated_at": "2026-11-28T23:14:55+00:00",
+      "article_ids": [
+        "1562be590edca473e174"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-8f99048a1e6ba9d3ce81",
       "title": "Im Opernmantel durch den Winter",
@@ -26552,6 +26747,42 @@
       "ai": null
     },
     {
+      "id": "story-13b2f4b38ffc7712c933",
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "overview": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T20:57:51+00:00",
+      "updated_at": "2026-11-28T20:57:51+00:00",
+      "article_ids": [
+        "83e3ec5eea32e4fa6637"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-015d7fc5f494937d8779",
       "title": "Rapid prolongiert Siegeslauf bei Austria Lustenau",
       "overview": "Hütteldorfer gewinnen 3:2 in Vorarlberg und liegen nach dem elften Pflichtspielsieg en suite vorerst neun Punkte vor Verfolger Salzburg",
@@ -26615,6 +26846,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4fc7fdd8015953a6b2c0",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "overview": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T19:54:16+00:00",
+      "updated_at": "2026-11-28T19:54:16+00:00",
+      "article_ids": [
+        "8a3f20822977a02a3cad"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -36698,6 +36965,42 @@
       "ai": null
     },
     {
+      "id": "story-6840a3633c070ff340ab",
+      "title": "Wichtelzeit - Oh Schreck oder Oh ja?",
+      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-27T14:00:00+00:00",
+      "updated_at": "2026-11-27T14:00:00+00:00",
+      "article_ids": [
+        "140d3843075c09abc539"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-c63c15a17a19f58528a5",
       "title": "Mehrheit der Österreicher will Zugang zur Staatsbürgerschaft nicht lockern",
       "overview": "68 Prozent unterstützen aber leichtere Hürden für gut integrierte Personen. Die österreichische Staatsbürgerschaft gilt als eine der restriktivsten der Welt",
@@ -40174,6 +40477,42 @@
       "updated_at": "2026-11-27T09:06:19+00:00",
       "article_ids": [
         "7df096eef9d81994a7d0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-48ed5ca0d1c897db1b57",
+      "title": "Gasthermentausch in Wien: Warten, bis sie kaputt ist, oder vorher umsteigen?",
+      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-27T09:00:00+00:00",
+      "updated_at": "2026-11-27T09:00:00+00:00",
+      "article_ids": [
+        "3c5e8b5cb2bd4da35e73"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -77242,164 +77581,14 @@
     },
     {
       "id": "story-2e21a1747f4de55b0d84",
-      "title": "Österreichischer Buchpreis geht an Elias Hirschl für \"Schleifen\"",
-      "overview": "Die Auszeichnungen für das beste Buch und das beste Debüt des Jahres wurden im Vorfeld der Buch Wien am Montagabend im Wiener Konzerthaus vergeben",
+      "title": "Österreichischer Buchpreis an Elias Hirschl",
+      "overview": "Der mit 20.000 Euro dotierte Österreichische Buchpreis geht heuer an Elias Hirschl für seinen ideensprühenden, um Sprache kreisenden Roman „Schleifen“. Den Debütpreis, der mit 10.000 Euro verbunden ist, erhält Marlen Mairhofer für „Alice“. Das wurde Montagabend bekanntgegeben. Die Verleihung fand traditionellerweise im Vorfeld der Buch Wien statt, die am Mittwoch startet.",
       "title_kind": "source_headline",
-      "first_published": "2026-11-23T19:03:02+00:00",
+      "first_published": "2026-11-23T19:06:16+00:00",
       "updated_at": "2026-11-23T19:06:16+00:00",
       "article_ids": [
-        "3e6ee6f21ceef0783fe0",
         "0726322ea06f44d2765e"
       ],
-      "publisher_count": 2,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "buchpreis",
-        "elias",
-        "hirschl",
-        "österreichischer"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-01306664c3326ae12c12",
-      "title": "Matchwinner: Der große Moment des Willi Vorsager",
-      "overview": "Einst modelte er in Mailand, nun schoss der 29-jährige Innenverteidiger die Austria zum Überraschungssieg gegen Red Bull Salzburg. Trainer Maximilian Uhlig hält große Stücke auf ihn",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T19:00:00+00:00",
-      "updated_at": "2026-11-23T19:00:00+00:00",
-      "article_ids": [
-        "b2aad53d8587cd8eae3a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-30de23fd516169ce3761",
-      "title": "Speichern statt aussteigen: Warum Carbon Capture allein das Klima nicht rettet",
-      "overview": "Die COP31 ist gescheitert. Der große Blockierer Saudi-Arabien pocht auf Technologien zur Speicherung von Kohlenstoffdioxid. Doch wie sehr hilft das dem Klima wirklich?",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T19:00:00+00:00",
-      "updated_at": "2026-11-23T19:00:00+00:00",
-      "article_ids": [
-        "d830db7244d9b5fa91ec"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0e9cc129ef92e4a5a0be",
-      "title": "Wieso nun auch im Alltag Pyjama getragen wird",
-      "overview": "Vor etwa hundert Jahren eroberten Schlafanzüge die Damenmode. Seit einiger Zeit sollen sie auch auf der Straße ausgeführt werden",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T19:00:00+00:00",
-      "updated_at": "2026-11-23T19:00:00+00:00",
-      "article_ids": [
-        "f502af0c111a2699b582"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-5550fba0c08400603779",
-      "title": "Sexualstrafrecht: Fachleute Kert und Aziz im Studio",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T18:56:54+00:00",
-      "updated_at": "2026-11-23T18:56:54+00:00",
-      "article_ids": [
-        "c5c3577ed22356ec62a7"
-      ],
       "publisher_count": 1,
       "article_counts": {
         "left": 0,
@@ -77418,186 +77607,6 @@
         "AT"
       ],
       "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-876e1ad917b6b5327dde",
-      "title": "First Lady Melania Trump welcomes this year's White House Christmas tree",
-      "overview": "The official 2026 White House Christmas tree is an 18-foot fir from Silent Night Evergreens, a farm in Endeavor, Wisconsin.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T18:49:19+00:00",
-      "updated_at": "2026-11-23T18:49:19+00:00",
-      "article_ids": [
-        "04c37937c5ee63b7b404"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ffc25313e8f1287af50f",
-      "title": "'Biggest U-turn in economic history': Experts react to Jensen Huang's return to Nvidia",
-      "overview": "The Nvidia CEO was reinstated after weeks of controversy over his affair with an alleged Chinese spy.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T18:43:00+00:00",
-      "updated_at": "2026-11-23T18:43:00+00:00",
-      "article_ids": [
-        "2e63b1850ce02bc43806"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-9046b153278eb8e78aba",
-      "title": "Jeffries faces online fury over cryptic answer when asked if Dems would risk gov't shutdown: 'Political games'",
-      "overview": "Speaker-designate Hakeem Jeffries, D-N.Y., triggered online backlash after declining to say \"one way or the other\" whether the Democratic Party would pursue a government shutdown to advance its agenda during an interview with The New York Times. When asked by The New York Times' Lulu Garcia-Navarro if he would be willing to risk shutting down the government to achieve Democrats' goals, Jeffries declined to rule out the possibility. \"I'm not going to say that one way or the other because we got to figure out right now what's possible in terms of the appropriations process,\" he said. Jeffries sa",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T18:30:31+00:00",
-      "updated_at": "2026-11-23T18:30:31+00:00",
-      "article_ids": [
-        "dca8895ddf4618820d00"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-4dde01bdb048e6556b7e",
-      "title": "WKO will Zahl der Fachorganisationen reduzieren",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T18:22:11+00:00",
-      "updated_at": "2026-11-23T18:22:11+00:00",
-      "article_ids": [
-        "6ca14a050d258ad91c01"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-311381a35fa8d22cbe31",
-      "title": "Trump admin announces sweeping measure to cut Iran’s ‘last financial lifeline’",
-      "overview": "FIRST ON FOX: The Treasury Department on Monday imposed sweeping new sanctions against more than two dozen Iranian exchange houses, overseas front companies and financial operatives accused of moving billions of dollars through a global \"shadow banking\" network to keep Iran connected to international trade. The action, carried out by the Treasury’s Office of Foreign Assets Control (OFAC), targeted \"financial plumbing\" spanning Iran, Dubai, Hong Kong and Turkey that officials say enables Tehran to bypass U. S. restrictions, sell oil and petrochemicals, and settle transactions in Russian rubles ",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-23T18:08:49+00:00",
-      "updated_at": "2026-11-23T18:08:49+00:00",
-      "article_ids": [
-        "d750a279abe9b68888f6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -77728,22 +77737,24 @@
   ],
   "markets": [],
   "status": {
-    "state": "ok",
-    "attempted_at": "2026-11-28T22:50:06.182192+00:00",
+    "state": "partial",
+    "attempted_at": "2026-11-29T03:47:18.205662+00:00",
     "last_success_at": "2026-11-28T22:50:06.182192+00:00",
-    "errors": [],
+    "errors": [
+      "express-uk-politics: HTTPStatusError; previous articles retained"
+    ],
     "source_results": {
-      "bbc-world": "26 entries",
+      "bbc-world": "22 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
       "bbc-business": "32 entries",
       "orf": "22 entries",
-      "standard": "155 entries",
+      "standard": "154 entries",
       "bbc-uk-politics": "42 entries",
       "sky-uk-politics": "not modified",
       "guardian-uk-politics": "21 entries",
-      "telegraph": "33 entries",
-      "express-uk-politics": "10 entries",
+      "telegraph": "not modified",
+      "express-uk-politics": "failed",
       "telegraph-uk-politics": "not modified"
     },
     "market_status": "Market price data not configured",

@@ -1,20 +1,22 @@
 {
-  "state": "ok",
-  "attempted_at": "2026-11-28T22:50:06.182192+00:00",
+  "state": "partial",
+  "attempted_at": "2026-11-29T03:47:18.205662+00:00",
   "last_success_at": "2026-11-28T22:50:06.182192+00:00",
-  "errors": [],
+  "errors": [
+    "express-uk-politics: HTTPStatusError; previous articles retained"
+  ],
   "source_results": {
-    "bbc-world": "26 entries",
+    "bbc-world": "22 entries",
     "guardian-us": "33 entries",
     "fox-politics": "25 entries",
     "bbc-business": "32 entries",
     "orf": "22 entries",
-    "standard": "155 entries",
+    "standard": "154 entries",
     "bbc-uk-politics": "42 entries",
     "sky-uk-politics": "not modified",
     "guardian-uk-politics": "21 entries",
-    "telegraph": "33 entries",
-    "express-uk-politics": "10 entries",
+    "telegraph": "not modified",
+    "express-uk-politics": "failed",
     "telegraph-uk-politics": "not modified"
   },
   "market_status": "Market price data not configured",
