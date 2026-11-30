@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-11-29T21:48:49.963260+00:00",
+  "generated_at": "2026-11-30T03:30:17.629222+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -178,6 +178,330 @@
     }
   ],
   "articles": [
+    {
+      "id": "c8b690c8ec584c44eb1c",
+      "source_id": "bbc-world",
+      "title": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_campaign=rss&at_medium=RSS",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "published_at": "2026-11-30T02:41:45+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "eca909abd3b8f89def45",
+      "source_id": "bbc-world",
+      "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_campaign=rss&at_medium=RSS",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "published_at": "2026-11-30T02:40:09+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "839eb2680edd5af93ba0",
+      "source_id": "bbc-world",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_campaign=rss&at_medium=RSS",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "published_at": "2026-11-30T02:00:50+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "aeaab5df35d938e53925",
+      "source_id": "guardian-us",
+      "title": "Shiffrin claims 100th World Cup slalom podium as Rast wins at Killington",
+      "url": "https://www.theguardian.com/sport/2026/nov/29/mikaela-shiffrin-100th-world-cup-slalom-podium-camille-rast-killington",
+      "summary": "Shiffrin first to reach 100 podiums in one discipline Rast beats Colturi by 0.09sec after strong second run Third place ends Shiffrin’s five-race slalom win streak Switzerland’s Camille Rast used a storming second run to win the women’s World Cup slalom at Killington on Sunday as Mikaela Shiffrin finished third to cap her return to Vermont. Rast, the silver medalist behind Shiffrin at this year’s Milano Cortina Olympics, was third after the opening run, 0.18sec behind the American. Continue reading...",
+      "published_at": "2026-11-30T01:30:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Agencies",
+      "categories": [
+        "Mikaela Shiffrin",
+        "Skiing",
+        "Sport",
+        "US sports"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "e118966830fd336c23db",
+      "source_id": "guardian-us",
+      "title": "NFL roundup: 49ers roar back to beat Seahawks without Purdy; Cousins downs former team Atlanta",
+      "url": "https://www.theguardian.com/sport/2026/nov/29/nfl-roundup-sunday-football-scores",
+      "summary": "Jaguars maintain control of AFC South with win Joe Burrow’s Bengals win in Cincinnati downpour Giants stage late comeback over Colts Mac Jones threw two touchdown passes in his first start of the season and the San Francisco 49ers rallied from 14 points down at half-time to beat the Seattle Seahawks (6-5). The defending Super Bowl champions looked to be in good shape when they built a 17-3 lead and appeared to have Jones flustered after he was forced into a starting role with Brock Purdy out with an ankle injury. The win gives San Francisco (10-1) a stranglehold in the division race with a thr",
+      "published_at": "2026-11-30T00:49:24+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Agencies",
+      "categories": [
+        "NFL",
+        "US sports",
+        "Sport"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "ca5316950d27495e5552",
+      "source_id": "bbc-uk-politics",
+      "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+      "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_campaign=rss&at_medium=RSS",
+      "summary": "The party argues smart glasses should only be sold to blind or partially sighted people.",
+      "published_at": "2026-11-30T00:11:14+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk-politics",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "c4a79d2e00603b2269e2",
+      "source_id": "bbc-uk-politics",
+      "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
+      "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_campaign=rss&at_medium=RSS",
+      "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+      "published_at": "2026-11-30T00:09:35+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk-politics",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "a35d233459dee5569949",
+      "source_id": "bbc-business",
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_campaign=rss&at_medium=RSS",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "published_at": "2026-11-30T00:02:13+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-business",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "d2ae9b265645b3fa56fb",
+      "source_id": "bbc-world",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_campaign=rss&at_medium=RSS",
+      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "published_at": "2026-11-30T00:01:40+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "a40083124a2c3b50ef20",
+      "source_id": "bbc-business",
+      "title": "What's a tax code? And why you should check yours",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_campaign=rss&at_medium=RSS",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "published_at": "2026-11-30T00:01:31+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-business",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "43ddb713c4d07ed8cec8",
+      "source_id": "guardian-uk-politics",
+      "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
+      "url": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
+      "summary": "Overhaul also gives new priority to vocational and creative subjects to create ‘parity between academic and technical education’ Children as young as five will be taught to create digital content and spot misinformation in news sources as part of the government’s plans to weave media literacy and digital skills into England’s schools. The major overhaul of the national curriculum to be announced on Monday also gives new priority to vocational and creative subjects, and will create what Andy Burnham described as “a 21st-century curriculum based on parity between academic and technical education",
+      "published_at": "2026-11-30T00:01:22+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Richard Adams Education editor",
+      "categories": [
+        "National curriculum",
+        "Schools",
+        "Vocational education",
+        "GCSEs",
+        "Secondary schools",
+        "Primary schools",
+        "Department for Education",
+        "Education policy",
+        "Education",
+        "England"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "bd208dc587ecd8046da3",
+      "source_id": "bbc-world",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_campaign=rss&at_medium=RSS",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "published_at": "2026-11-29T23:19:35+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "173e1a7ddc6f1533b8d1",
+      "source_id": "standard",
+      "title": "Standardrätsel N 11456",
+      "url": "https://www.derstandard.at/story/3000000350656/standardraetsel-n-11456?ref=rss",
+      "summary": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Quizkultur-Rätsel des STANDARD",
+      "published_at": "2026-11-29T23:01:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "5295ccbd63d71fb8899e",
+      "source_id": "standard",
+      "title": "Italien gewinnt Davis-Cup-Finale gegen Spanien auch ohne Topstar Sinner",
+      "url": "https://www.derstandard.at/story/3000000351670/italien-gewinnt-davis-cup-finale-gegen-spanien-auch-ohne-topstar-sinner?ref=rss",
+      "summary": "Die Seriensieger schlagen in Bologna zum vierten Mal in Folge zu. Das erste Einzel wurde für Spanien um Topstar Alcaraz zum Knackpunkt",
+      "published_at": "2026-11-29T22:19:50+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "34c9287fefa6b9966486",
+      "source_id": "bbc-uk-politics",
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_campaign=rss&at_medium=RSS",
+      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "published_at": "2026-11-29T22:13:56+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk-politics",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "07a84260211f3db29a7c",
+      "source_id": "standard",
+      "title": "Spanien entschied sich für die Rechtswende",
+      "url": "https://www.derstandard.at/story/3000000351668/spanien-entschied-sich-fuer-die-rechtswende?ref=rss",
+      "summary": "Eine hohe Wahlbeteiligung bringt PP und Vox eine Mehrheit von 187 Sitzen. Premier Pedro Sanchez gestand die Niederlage seiner PSOE ein",
+      "published_at": "2026-11-29T22:03:18+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "bcde0eed1cdd5613ad9c",
+      "source_id": "fox-politics",
+      "title": "Shapiro vows to put abortion rights in Pennsylvania’s Constitution as critics push back",
+      "url": "https://www.foxnews.com/politics/shapiro-vows-put-abortion-rights-pennsylvania-constitution-critics-push-back",
+      "summary": "Pennsylvania Gov. Josh Shapiro is doubling down on his pledge to put abortion rights in the state Constitution, drawing fresh pushback after Democrats flipped the state Senate. \"I refuse to live in a world where women in Pennsylvania have fewer rights today than their moms and grandmoms had in previous generations,\" Shapiro wrote on X. \"That’s why, with a Democratic trifecta, we’re going to codify the right to choose into our state Constitution — ensuring abortion remains safe, legal, and accessible for women now AND protecting reproductive health care access for future generations,\" he added.",
+      "published_at": "2026-11-29T21:57:13+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "564b8959-29cd-5c90-b6c4-95973ed0dfbd",
+        "fnc",
+        "Fox News",
+        "fox-news/politics",
+        "fox-news/politics/judiciary/abortion",
+        "fox-news/us/us-regions/northeast/pennsylvania",
+        "fox-news/politics/judiciary/state-and-local",
+        "fox-news/us/constitution",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "55b18391a78063326782",
+      "source_id": "express-uk-politics",
+      "title": "Government breaks silence over ‘migrant camp expansion’",
+      "url": "https://www.express.co.uk/news/uk/2270283/crowborough-asylum-seeker-camp-expansion-government",
+      "summary": "The Home Office has stepped in amid rumours asylum seeker numbers would rise.",
+      "published_at": "2026-11-29T21:50:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Jon King",
+      "categories": [
+        "UK",
+        "Migrant Crisis",
+        "Angela Rayner",
+        "Immigration",
+        "Crowborough Training Camp",
+        "asylum seeker accommodation",
+        "Home Office planning application"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "0bc41e7b8eae9b8430fd",
+      "source_id": "standard",
+      "title": "Schwedens Premier Kristersson sichert sich offenbar Verbleib im Amt",
+      "url": "https://www.derstandard.at/story/3000000351669/schwedens-premier-kristersson-sichert-sich-offenbar-verbleib-im-amt?ref=rss",
+      "summary": "Die Zentrumspartei wechselt das Lager und ermöglicht damit wohl eine Mitte-Rechts-Minderheitsregierung",
+      "published_at": "2026-11-29T21:48:51+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
     {
       "id": "a56eb67e31feaab46802",
       "source_id": "guardian-us",
@@ -1139,6 +1463,32 @@
       "category": "World"
     },
     {
+      "id": "a45c5611b005ff14945e",
+      "source_id": "express-uk-politics",
+      "title": "Kemi Badenoch's ECHR pledge a 'pathetic stunt' – Reform says 25 Tory MPs will bottle it",
+      "url": "https://www.express.co.uk/news/politics/2270198/kemi-badenochs-echr-pledge-pathetic",
+      "summary": "Reform UK claims 25 Tory MPs who have criticised leaving the ECHR will never sign Kemi Badenoch's new Candidates Covenant, branding it a stunt.",
+      "published_at": "2026-11-29T16:01:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Aaron Newbury",
+      "categories": [
+        "Politics",
+        "Kemi Badenoch",
+        "ECHR",
+        "leave ECHR",
+        "Candidates Covenant",
+        "Lee Anderson",
+        "Reform UK",
+        "Conservative MPs",
+        "Chris Philp",
+        "Nigel Farage"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
       "id": "eb0321542f6874f35c31",
       "source_id": "standard",
       "title": "SOS-Kinderdorf-Aufsichtsratschef Santner: „Die Aufräumarbeiten sind erledigt“",
@@ -1301,6 +1651,32 @@
       "categories": [],
       "language": "de",
       "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "2d2a651f6163feaa83b2",
+      "source_id": "express-uk-politics",
+      "title": "Lucy Powell is taking a wrecking ball to our schools – it's an act of national sabotage",
+      "url": "https://www.express.co.uk/news/politics/2270227/lucy-powell-curriculum-wrecking-ball-schools-comment",
+      "summary": "Lucy Powell's plans for more oracy and citizenship risk eroding the core knowledge that put English pupils in the world's top ten, says Laura Trott.",
+      "published_at": "2026-11-29T15:10:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Laura Trott MP",
+      "categories": [
+        "Politics",
+        "Lucy Powell",
+        "national curriculum",
+        "curriculum review",
+        "oracy",
+        "dumbing down",
+        "Laura Trott",
+        "citizenship",
+        "science",
+        "geography"
+      ],
+      "language": "en",
+      "country": "UK",
       "category": "Politics"
     },
     {
@@ -1554,6 +1930,32 @@
         "Nigel Farage",
         "Green party",
         "Liberal Democrats"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "3c3ac314be6e67a9a68f",
+      "source_id": "express-uk-politics",
+      "title": "Lucy Powell accused of dumbing down lessons – insists she's a 'tiger mum' for the nation",
+      "url": "https://www.express.co.uk/news/politics/2270197/lucy-powell-dumbing-down-curriculum-tiger-mum",
+      "summary": "Lucy Powell has been accused of dumbing down the national curriculum, but the Education Secretary insists nobody is stronger on standards than her.",
+      "published_at": "2026-11-29T14:01:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Aaron Newbury",
+      "categories": [
+        "Politics",
+        "Education",
+        "Labour Party",
+        "Lucy Powell",
+        "national curriculum",
+        "curriculum review",
+        "dumbing down",
+        "tiger mum",
+        "Chris Philp",
+        "Michael Gove"
       ],
       "language": "en",
       "country": "UK",
@@ -1908,6 +2310,30 @@
       "category": "Politics"
     },
     {
+      "id": "fa9578f7aead67d4953e",
+      "source_id": "express-uk-politics",
+      "title": "Andy Burnham betrayed state pensioners - the true cost has now been revealed",
+      "url": "https://www.express.co.uk/news/politics/2269911/andy-burnham-betrayed-state-pensioners",
+      "summary": "Working people will have to pay more thanks to the triple lock betrayal",
+      "published_at": "2026-11-29T13:00:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Jonathan Walker",
+      "categories": [
+        "Politics",
+        "State Pension",
+        "Triple lock",
+        "Andy Burnham",
+        "Politics (section)",
+        "state pension",
+        "triple lock",
+        "workplace pensions"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
       "id": "a6bffdf4b1df755ca5cc",
       "source_id": "standard",
       "title": "Die Anbiederung an die AfD wird Wagenknecht nichts nützen",
@@ -1967,6 +2393,21 @@
       ],
       "language": "de",
       "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "a692b838fbcedb99c332",
+      "source_id": "bbc-world",
+      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+      "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_campaign=rss&at_medium=RSS",
+      "summary": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
+      "published_at": "2026-11-29T12:45:33+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
       "category": "World"
     },
     {
@@ -2188,6 +2629,32 @@
       "categories": [],
       "language": "de",
       "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "dde65dcc522c3f89ad5f",
+      "source_id": "express-uk-politics",
+      "title": "Andy Burnham's North Sea ban can't be proven to cut emissions",
+      "url": "https://www.express.co.uk/news/politics/2270182/north-sea-ban-emissions-impact-assessment-burnham",
+      "summary": "The Government's own impact assessment admits officials cannot say what the North Sea ban will do to global emissions - but imports will rise.",
+      "published_at": "2026-11-29T12:01:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Aaron Newbury",
+      "categories": [
+        "Politics",
+        "North Sea oil and gas",
+        "North Sea licensing ban",
+        "Energy Independence Bill",
+        "net zero",
+        "impact assessment",
+        "Rosebank",
+        "Jackdaw",
+        "Andy Burnham",
+        "Miatta Fahnbulleh"
+      ],
+      "language": "en",
+      "country": "UK",
       "category": "Politics"
     },
     {
@@ -2463,6 +2930,32 @@
       "category": "World"
     },
     {
+      "id": "318e7d1e3438129afcb6",
+      "source_id": "express-uk-politics",
+      "title": "Nigel Farage brands Labour's licence fee plan 'extortion' as Netflix users face £180 bill",
+      "url": "https://www.express.co.uk/news/politics/2270186/nigel-farage-bbc-licence-fee-netflix",
+      "summary": "Nigel Farage has branded reported plans to make Netflix and Amazon Prime users pay the BBC licence fee 'extortion' as Reform vows to scrap the charge.",
+      "published_at": "2026-11-29T11:08:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Aaron Newbury",
+      "categories": [
+        "Politics",
+        "BBC licence fee",
+        "TV licence",
+        "licence fee Netflix",
+        "Amazon Prime licence fee",
+        "streaming licence fee",
+        "Nigel Farage",
+        "Robert Jenrick",
+        "Reform UK",
+        "BBC charter review"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
       "id": "cc80a18d1977dc757c12",
       "source_id": "standard",
       "title": "Referendum: Schweizer stimmen für Lockerung bei Rüstungsexporten",
@@ -2653,6 +3146,30 @@
       "category": "Politics"
     },
     {
+      "id": "6ffabb70f3635e20e6a0",
+      "source_id": "express-uk-politics",
+      "title": "Andy Burnham’s triple lock treachery to cost hard-working Britons £1,600 every year",
+      "url": "https://www.express.co.uk/news/politics/2270184/andy-burnhams-triple-lock",
+      "summary": "Britons finding their futures are less secure.",
+      "published_at": "2026-11-29T10:54:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Jonathan Walker",
+      "categories": [
+        "Politics",
+        "Triple lock",
+        "Pension",
+        "Andy Burnham",
+        "Retirement",
+        "triple lock",
+        "pension contributions",
+        "retirement savings"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
       "id": "7d3e4fb437ee2392625b",
       "source_id": "standard",
       "title": "Lisa Fettner verpasst zweiten Hinzenbach-Sieg bei Prevc-Triumph knapp",
@@ -2725,6 +3242,32 @@
       "categories": [],
       "language": "de",
       "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "1f29b5ad2e095c1e6bf9",
+      "source_id": "express-uk-politics",
+      "title": "Lucy Powell warns of more cyber attacks as DWP online pension services stay down",
+      "url": "https://www.express.co.uk/news/politics/2270174/lucy-powell-dwp-cyber-attack-pensions",
+      "summary": "Lucy Powell has warned cyber attacks could become more frequent as DWP online pension and benefit services remain down after a deliberate attack.",
+      "published_at": "2026-11-29T10:16:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Aaron Newbury",
+      "categories": [
+        "Politics",
+        "DWP cyber attack",
+        "DWP online services down",
+        "state pension",
+        "benefits",
+        "Lucy Powell",
+        "Pat McFadden",
+        "Department for Work and Pensions",
+        "cyber security",
+        "Cyber Security and Resilience Bill"
+      ],
+      "language": "en",
+      "country": "UK",
       "category": "Politics"
     },
     {
@@ -2973,6 +3516,28 @@
       "categories": [],
       "language": "de",
       "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "56b7f9073992fa6abd3d",
+      "source_id": "express-uk-politics",
+      "title": "Andy Burnham accused of 'bankrupting the country' as benefit bill keeps rising",
+      "url": "https://www.express.co.uk/news/politics/2270005/andy-burnham-accused-bankrupting-country",
+      "summary": "Fury as critics claim Labour's plan to cut benefits will actually push costs up",
+      "published_at": "2026-11-29T09:00:00+00:00",
+      "fetched_at": "2026-11-30T03:30:17.629222+00:00",
+      "date_estimated": false,
+      "author": "Jonathan Walker",
+      "categories": [
+        "Politics",
+        "Andy Burnham",
+        "Disabilities",
+        "Reform UK",
+        "disability payments",
+        "welfare spending"
+      ],
+      "language": "en",
+      "country": "UK",
       "category": "Politics"
     },
     {
@@ -25630,520 +26195,700 @@
       "language": "en",
       "country": "UK",
       "category": "World"
-    },
-    {
-      "id": "0ce7fc16fe8833ebec7d",
-      "source_id": "standard",
-      "title": "Kanadischer Premier Carney rief bei Gala Trump-Imitator auf Bühne, der seinen Hintern lobte",
-      "url": "https://www.derstandard.at/story/3000000350843/kanadischer-premier-carney-rief-bei-gala-trump-imitator-auf-buehne-der-seinen-hintern-lobte?ref=rss",
-      "summary": "Bei einer Pressegala hat der Regierungschef des US-Nachbarlandes mit Scherzen über seinen Washingtoner Amtskollegen nicht gespart",
-      "published_at": "2026-11-24T15:12:04+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "dfafb23e02213002564b",
-      "source_id": "standard",
-      "title": "Sofa-Maxxing als Freizeit-Aktivität: Es ist eine Kunst, gar nichts zu tun",
-      "url": "https://www.derstandard.at/story/3000000349830/sofa-maxxing-als-freizeit-aktivitaet-es-ist-eine-kunst-gar-nichts-zu-tun?ref=rss",
-      "summary": "Während sich viele Menschen beim \"Hobby-Maxxing\" aufreiben, sollte man das Beine-Hochlegen und In-die-Luft-Starren zum einzig wahren Lifestyle-Trend küren",
-      "published_at": "2026-11-24T14:58:29+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "ac86d814e3db0d73ca02",
-      "source_id": "fox-politics",
-      "title": "Sen-elect Julia Letlow announces marriage: 'We feel so blessed to have found one another'",
-      "url": "https://www.foxnews.com/politics/sen-elect-julia-letlow-announces-marriage-we-feel-so-blessed-have-found-one-another",
-      "summary": "Rep. Julia Letlow, R-La., who won the 2026 Louisiana U.S. Senate contest this month, recently announced that she had gotten married. \"Kevin [Ainsworth] and I were married over the weekend, surrounded by our families,\" the lawmaker noted in social media posts on Sunday. \"We feel so blessed to have found one another, and the kids and I are so excited to start this new chapter as a family. To everyone who has prayed for us over the years, thank you for sharing in our joy,\" she continued, adding a heart emoji. BLUE WAVE NEARLY SWALLOWED SOME OF AMERICA'S REDDEST STATES AS ELECTION DATA EXPOSES GOP",
-      "published_at": "2026-11-24T14:56:53+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "f63cb8af-e05f-5925-95f0-5ad6f7e3003b",
-        "fnc",
-        "Fox News",
-        "fox-news/politics",
-        "fox-news/politics/house-of-representatives/republicans",
-        "fox-news/politics/senate/republicans",
-        "fox-news/us/congress",
-        "fox-news/politics/elections/senate",
-        "fox-news/politics",
-        "article"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "ca97502f7f2cb193de3c",
-      "source_id": "standard",
-      "title": "Wiens Regierung soll sparen – auch bei der Vernebelungstaktik",
-      "url": "https://www.derstandard.at/story/3000000350813/wiens-regierung-soll-sparen-auch-bei-der-vernebelungstaktik?ref=rss",
-      "summary": "Im Vergleich zur bisherigen Informationspolitik der Rathauskoalition waren die Sparpakete der Bundesregierung ein Feuerwerk an Transparenz",
-      "published_at": "2026-11-24T14:54:35+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "f2316981ebb8c7db8445",
-      "source_id": "fox-politics",
-      "title": "Trump to award Giuliani Presidential Medal of Freedom",
-      "url": "https://www.foxnews.com/politics/trump-award-giuliani-presidential-medal-freedom",
-      "summary": "President Donald Trump will award former New York City Mayor Rudy Giuliani the Presidential Medal of Freedom on Tuesday during a closed-press ceremony at the White House, honoring the longtime prosecutor and \"America's Mayor\" for his lifetime of public service. The Presidential Medal of Freedom is the nation's highest civilian honor, alongside the Congressional Gold Medal, awarded to individuals who have made especially meritorious contributions to U.S. security, national interests, world peace, or significant public and private endeavors. \"I am honored and humbled to receive the Presidential ",
-      "published_at": "2026-11-24T14:47:59+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "98bf7ec1-7760-54e7-9a88-a1779d6ddb89",
-        "fnc",
-        "Fox News",
-        "fox-news/politics/executive/white-house",
-        "fox-news/person/donald-trump",
-        "fox-news/politics",
-        "fox-news/politics",
-        "article"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "4650d1835a88e493b8a7",
-      "source_id": "standard",
-      "title": "Der Billionen-Dollar-Mann: Wieso Huangs Comeback an der Nvidia-Spitze ein Kursfeuerwerk auslöste",
-      "url": "https://www.derstandard.at/story/3000000350507/der-billionen-dollar-mann-wieso-huangs-comeback-an-der-nvidia-spitze-ein-kursfeuerwerk-ausloeste?ref=rss",
-      "summary": "Die Wall Street legte nach der von US-Präsident Trump geforderten Rückkehr Jensen Huangs massiv zu. Nvidia gewann eine Billion Dollar an Wert. Ist wegen eines Mannes in der Welt der Börsen und der KI wieder alles im Lot?",
-      "published_at": "2026-11-24T14:39:41+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "55450e6060fea1a5e5b9",
-      "source_id": "standard",
-      "title": "Wer wird der neue ÖFB-Sportdirektor? Diese Namen sollen noch im Rennen sein",
-      "url": "https://www.derstandard.at/story/3000000350833/wer-wird-der-neue-oefb-sportdirektor-vier-namen-sollen-auf-der-shortlist-stehen?ref=rss",
-      "summary": "Die Entscheidung, wer Peter Schöttel nachfolgt, soll laut Medienberichten noch in dieser Woche erfolgen",
-      "published_at": "2026-11-24T14:35:51+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "b6195dd80aa688ec31ff",
-      "source_id": "standard",
-      "title": "Wer wird der neue ÖFB-Sportdirektor? Diese Namen sollen noch im Rennen sein",
-      "url": "https://www.derstandard.at/story/3000000350833/wer-wird-der-neue-oefb-sportdirektor-diese-namen-sollen-noch-im-rennen-sein?ref=rss",
-      "summary": "Die Entscheidung, wer Peter Schöttel nachfolgt, soll laut Medienberichten noch in dieser Woche erfolgen",
-      "published_at": "2026-11-24T14:35:51+00:00",
-      "fetched_at": "2026-11-25T19:24:08.071837+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "d59409d45743e905b2e6",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham blasted over 'lethal' winter threat to pensioners as energy bills soar",
-      "url": "https://www.express.co.uk/news/politics/2268931/burnham-blasted-lethal-winter-threat",
-      "summary": "Energy bills are set to soar early next year, heaping more pressure on households.",
-      "published_at": "2026-11-24T14:32:00+00:00",
-      "fetched_at": "2026-11-25T10:02:17.661077+00:00",
-      "date_estimated": false,
-      "author": "Steph Spyro",
-      "categories": [
-        "Politics",
-        "Pension",
-        "Cost of living",
-        "Energy bills",
-        "Andy Burnham",
-        "energy bills",
-        "pensioners",
-        "cost-of-living crisis"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "786d12ac6ff94cc514ca",
-      "source_id": "telegraph",
-      "title": "Welsh slogger blasts England to crushing win over Australia",
-      "url": "https://www.telegraph.co.uk/cricket/2026/11/24/australia-vs-england-live-score-latest-updates-second-t20/",
-      "summary": "Welsh slogger blasts England to crushing win over Australia",
-      "published_at": "2026-11-24T14:28:17+00:00",
-      "fetched_at": "2026-11-25T10:02:17.661077+00:00",
-      "date_estimated": false,
-      "author": "Rob Bagchi",
-      "categories": [
-        "topics:organisations/australia-cricket-team",
-        "topics:organisations/england-cricket-team",
-        "topics:people/pat-cummins",
-        "topics:people/harry-brook",
-        "topics:people/brendon-mccullum",
-        "structure:apple-news-free",
-        "structure:cricket",
-        "structure:sport",
-        "structure:live-priority"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "27a11bf001c5a59a3aa8",
-      "source_id": "express-uk-politics",
-      "title": "Kemi Badenoch has finally said the words honest shoppers are dying to hear",
-      "url": "https://www.express.co.uk/news/politics/2268929/kemi-badenoch-has-finally-said",
-      "summary": "Parts of the UK have been hit by a shoplifting epidemic",
-      "published_at": "2026-11-24T14:25:00+00:00",
-      "fetched_at": "2026-11-25T10:02:17.661077+00:00",
-      "date_estimated": false,
-      "author": "Jonathan Walker",
-      "categories": [
-        "Politics",
-        "Kemi Badenoch",
-        "Crime",
-        "Shoplifting",
-        "Prison policy",
-        "UK crime rates"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "43a429dfcff426965d19",
-      "source_id": "standard",
-      "title": "Wer der Buchkultur aufhelfen will, schreckt vor Putzarbeit nicht zurück",
-      "url": "https://www.derstandard.at/story/3000000350725/wer-der-buchkultur-aufhelfen-will-schreckt-vor-putzarbeit-nicht-zurueck?ref=rss",
-      "summary": "Mit der Eröffnung der wunderbaren „Buch Wien“ wird der unbändige Lesehunger nicht nur geweckt, sondern auch gleich zuverlässig gestillt",
-      "published_at": "2026-11-24T14:21:31+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "3734380f14ff2e9ac5f2",
-      "source_id": "guardian-us",
-      "title": "The next fight for democracy is in the states | Stacey Abrams",
-      "url": "https://www.theguardian.com/commentisfree/2026/nov/19/democracy-fight-states",
-      "summary": "Defend those being targeted, even when the threat has not reached your door Welcome back to How We Win, a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Stacey Abrams, a voting rights activist, author, and former Georgia house minority leader. On 3 November, from Arizona to Georgia to Pennsylvania to Wisconsin, where a 16-year Republican majority fell, voters flipped at least 12 legislative chambers, the strongest statehouse showing for pro-democracy candidates since 2008. This did not happen by chance. Our democracy will be measured by w",
-      "published_at": "2026-11-24T14:21:26+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "Stacey Abrams",
-      "categories": [
-        "Georgia",
-        "Stacey Abrams",
-        "US news",
-        "US politics",
-        "Race",
-        "Women",
-        "Reproductive rights",
-        "World news"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "92ce66169e8496c1310d",
-      "source_id": "standard",
-      "title": "Prozess gegen 28-Jährigen, der seinem Ex mit Sexvideo gedroht haben soll",
-      "url": "https://www.derstandard.at/story/3000000350817/prozess-gegen-28-jaehrigen-der-seinem-ex-mit-sexvideo-gedroht-haben-soll?ref=rss",
-      "summary": "Ein unbescholtener Angestellter soll das Beziehungsende nicht verkraftet und seinen früheren Partner bedroht haben. Der Angeklagte sagt, der Ton sei generell rau gewesen",
-      "published_at": "2026-11-24T14:17:50+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "6aa95d4a2e639a33add8",
-      "source_id": "standard",
-      "title": "Politik fürs eigene Depot – wie Trump von seinen Entscheidungen profitiert",
-      "url": "https://www.derstandard.at/story/3000000350797/politik-fuers-eigene-depot-wie-trump-von-seinen-entscheidungen-profitiert?ref=rss",
-      "summary": "Von der Trump-Watch bis zum eigenen Coin: US-Präsident Donald Trump scheffelt Geld. Dabei kennt er keine Grenzen, wie seine Finanzunterlagen zeigen",
-      "published_at": "2026-11-24T14:17:07+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "d5e1f0c97929e84c9047",
-      "source_id": "standard",
-      "title": "Causa Weißmann: Wollte Pius Strobl 2026 als ORF-Chef kandidieren?",
-      "url": "https://www.derstandard.at/story/3000000350593/causa-weissmann-wollte-pius-strobl-2026-als-orf-chef-kandidieren?ref=rss",
-      "summary": "Ex-ORF-Chef Roland Weißmann hält Strobl für den Drahtzieher hinter seinem Rücktritt. Die ziemlich besten Feinde eint nur der Kampf um Ansprüche gegen den ORF",
-      "published_at": "2026-11-24T14:08:56+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "92d863d60682b5a84132",
-      "source_id": "standard",
-      "title": "Seen verstärken den Eisverlust der Gebirgsgletscher",
-      "url": "https://www.derstandard.at/story/3000000350773/seen-verstaerken-den-eisverlust-der-gebirgsgletscher?ref=rss",
-      "summary": "Eine weltweite Satellitenanalyse mit Grazer Beteiligung zeigt: Gletscher, die in Seen enden, schwinden schneller als jene am Meer. In den Zentralanden setzt den Gletschern dagegen die Dürre zu",
-      "published_at": "2026-11-24T14:08:54+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "7a3390715cba54deb92c",
-      "source_id": "standard",
-      "title": "Weihnachtsmärkte: Verein fordert, Getränk nicht mehr wie afrikanischen Politiker zu nennen",
-      "url": "https://www.derstandard.at/story/3000000350685/weihnachtsmaerkte-verein-fordert-getraenk-nicht-mehr-wie-afrikanischen-politiker-zu-nennen?ref=rss",
-      "summary": "Kakao mit Rum heißt vielerorts noch \"Lumumba\". Deutsche Aktivisten kritisieren auch Abkürzungen wie \"Lumi\". Am Wiener Rathausplatz gibt es keinen Lumumba mehr",
-      "published_at": "2026-11-24T14:08:53+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "8c8029c067dbaf34515c",
-      "source_id": "bbc-uk-politics",
-      "title": "Tory plan to sell off London's Victorian jails to raise £1.4bn",
-      "url": "https://www.bbc.co.uk/news/articles/c607417kgx81o?at_campaign=rss&at_medium=RSS",
-      "summary": "The party says the move could fund the construction of modern purpose-built prisons elsewhere.",
-      "published_at": "2026-11-24T14:02:03+00:00",
-      "fetched_at": "2026-11-25T10:02:17.661077+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk-politics",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "c006bb334e7861c4132a",
-      "source_id": "standard",
-      "title": "Smartbrillen im Klassenzimmer: Wo endet die Privatsphäre?",
-      "url": "https://www.derstandard.at/story/3000000350567/smartbrillen-im-klassenzimmer-wo-endet-die-privatsphaere?ref=rss",
-      "summary": "Warum der Fall eines Wiener Schülers zeigt, dass Schulen klare Regeln für Smartbrillen brauchen und ein Schulausschluss rechtlich gut begründet sein muss",
-      "published_at": "2026-11-24T14:00:00+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "5c6597bf63563c2f4968",
-      "source_id": "standard",
-      "title": "Ferrari-Stallduell Leclerc gegen Hamilton spitzte sich erneut zu: \"Das ist absolut inakzeptabel\"",
-      "url": "https://www.derstandard.at/story/3000000350532/ferrari-stallduell-leclerc-gegen-hamilton-spitzte-sich-erneut-zu-das-ist-absolut-inakzeptabel?ref=rss",
-      "summary": "Leclercs Überholversuch gegen seinen Teamkollegen misslang in Las Vegas. Teamchef Vasseur sagt: \"Es ist eine menschliche Angelegenheit zwischen den beiden\"",
-      "published_at": "2026-11-24T14:00:00+00:00",
-      "fetched_at": "2026-11-25T09:41:49.188567+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "5d23de7fe5dc933bd5e9",
-      "source_id": "standard",
-      "title": "Weihnachtsdeko – ja und wie viel?",
-      "url": "https://www.derstandard.at/story/3000000350809/weihnachtsdeko-ja-und-wie-viel?ref=rss",
-      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
-      "published_at": "2026-11-24T13:54:39+00:00",
-      "fetched_at": "2026-11-25T10:02:17.661077+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "04a8bef15cc8bd23c487",
-      "source_id": "standard",
-      "title": "Gescheiterter WM-Investorenplan: Neue Enthüllungen setzen Infantino unter Druck",
-      "url": "https://www.derstandard.at/story/3000000350823/gescheiterter-wm-investorenplan-neue-enthuellungen-setzen-infantino-unter-druck?ref=rss",
-      "summary": "Medien berichten über millionenschwere Bonusregelungen im Investorenplan der Fifa. Auch für Präsident Gianni Infantino?",
-      "published_at": "2026-11-24T13:50:48+00:00",
-      "fetched_at": "2026-11-24T13:54:41.474275+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "ef52e63e7e75b1a35d47",
-      "source_id": "bbc-uk-politics",
-      "title": "Key takeaways from the Timms review into Pip disability benefit",
-      "url": "https://www.bbc.co.uk/news/articles/c69w9gw9wx9no?at_campaign=rss&at_medium=RSS",
-      "summary": "Disability minister Sir Stephen Timms has published his review of the personal independence payment (Pip), along with recommended changes.",
-      "published_at": "2026-11-24T13:46:07+00:00",
-      "fetched_at": "2026-11-25T10:02:17.661077+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk-politics",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "294eaee2989c58c3b8b0",
-      "source_id": "standard",
-      "title": "Vorarlberger Bibermanagement sieht \"Entnahme\" als letztes Mittel vor",
-      "url": "https://www.derstandard.at/story/3000000350826/vorarlberger-bibermanagement-sieht-entnahme-als-letztes-mittel-vor?ref=rss",
-      "summary": "Bis zu 23 Tiere dürfen pro Jahr getötet werden. Ein Leitfaden zeigt Betroffenen Möglichkeiten der Prävention auf",
-      "published_at": "2026-11-24T13:46:01+00:00",
-      "fetched_at": "2026-11-24T13:54:41.474275+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "d27c313a3612fa928e7f",
-      "source_id": "guardian-us",
-      "title": "Nvidia shares fall in premarket trading as Jensen Huang’s return sparks US political backlash – business live",
-      "url": "https://www.theguardian.com/business/live/2026/nov/24/jensen-huang-nvidia-stock-markets-ai-trade-us-political-backlash-donald-trump-latest-news-updates",
-      "summary": "Republicans and Democrats object over Trump’s role in Jensen Huang’s return as Nvidia CEO, following an affair with an alleged Chinese spy Democrats hit out at Nvidia and Trump over Huang’s return – US politics live Have you downloaded Meta’s AI assistant Muse or do you plan to? Congress to grill Jensen Huang over ties with China and Trump’s intervention Jensen Huang’s return to Nvidia, despite concerns over his conduct and the supply of AI chips to China, may show that AI – and Huang himself – are ‘too big to fail’. That phrase was on everyone’s lips almost 20 years ago when the Global Financ",
-      "published_at": "2026-11-24T13:44:03+00:00",
-      "fetched_at": "2026-11-24T13:54:41.474275+00:00",
-      "date_estimated": false,
-      "author": "Graeme Wearden",
-      "categories": [
-        "Business",
-        "Economics",
-        "Nvidia",
-        "Jensen Huang",
-        "Technology sector",
-        "US news",
-        "Technology",
-        "World news",
-        "UK news"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "60ce1dbf77349d3bf025",
-      "source_id": "standard",
-      "title": "Bayer nimmt Kassenschlager Kerendia vom deutschen Markt",
-      "url": "https://www.derstandard.at/story/3000000350825/bayer-nimmt-kassenschlager-kerendia-vom-deutschen-markt?ref=rss",
-      "summary": "Wegen eines Streits um Erstattungspreise wird das Medikament in Deutschland nicht mehr verkauft. Auswirkungen auf die Verfügbarkeit von Kerendia in anderen Ländern hat das nicht",
-      "published_at": "2026-11-24T13:38:16+00:00",
-      "fetched_at": "2026-11-24T13:54:41.474275+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "d9c8f7ab1ec55b30b0f0",
-      "source_id": "guardian-us",
-      "title": "Democrats hit out at Nvidia and Trump over Huang’s return – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/nov/24/donald-trump-nvidia-jensen-huang-republicans-democrats-china-latest-news-updates",
-      "summary": "Possible presidential hopeful Ruben Gallego warns of a ‘bad lesson for corporate America’ while Ro Khanna says ‘rules should apply to everyone’ Congress to grill Huang over ties with China and Trump’s intervention Sign up for the Breaking News US email Iran’s chief negotiator and parliament speaker Mohammad Bagher Ghalibaf reiterated on Tuesday that Tehran would not hold talks with the United States until Iran’s seven conditions are met. “Our position remains what we have previously stated: There will be no actions or negotiations until Iran’s seven conditions are met,” Iran’s chief negotiator",
-      "published_at": "2026-11-24T13:37:57+00:00",
-      "fetched_at": "2026-11-24T13:54:41.474275+00:00",
-      "date_estimated": false,
-      "author": "Lucy Campbell (now) and Tom Ambrose (earlier)",
-      "categories": [
-        "US news",
-        "Donald Trump",
-        "Jensen Huang",
-        "Nvidia",
-        "China",
-        "World news",
-        "Technology",
-        "Trump administration",
-        "Republicans",
-        "Democrats"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "d4651cc09223ac2292b4",
-      "source_id": "standard",
-      "title": "Zwei Festnahmen nach Einbruch in Landhaus von Prinz William und Kate",
-      "url": "https://www.derstandard.at/story/3000000350824/zwei-festnahmen-nach-einbruch-in-landhaus-von-prinz-william-und-kate?ref=rss",
-      "summary": "Die Polizei wurde am Montagabend wegen verdächtiger Aktivitäten auf Anmer Hall in der Grafschaft Norfolk gerufen",
-      "published_at": "2026-11-24T13:37:34+00:00",
-      "fetched_at": "2026-11-24T13:54:41.474275+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
     }
   ],
   "stories": [
+    {
+      "id": "story-e86ea64e333a0b8dbe3d",
+      "title": "Kim Jong Un to visit China, says state media",
+      "overview": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T02:41:45+00:00",
+      "updated_at": "2026-11-30T02:41:45+00:00",
+      "article_ids": [
+        "c8b690c8ec584c44eb1c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4ec2e965bd41ae99b836",
+      "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+      "overview": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T02:40:09+00:00",
+      "updated_at": "2026-11-30T02:40:09+00:00",
+      "article_ids": [
+        "eca909abd3b8f89def45"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5fdf40f0f2b436a35a16",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "overview": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T02:00:50+00:00",
+      "updated_at": "2026-11-30T02:00:50+00:00",
+      "article_ids": [
+        "839eb2680edd5af93ba0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9b32ed1cb6496f4dbd3f",
+      "title": "Shiffrin claims 100th World Cup slalom podium as Rast wins at Killington",
+      "overview": "Shiffrin first to reach 100 podiums in one discipline Rast beats Colturi by 0.09sec after strong second run Third place ends Shiffrin’s five-race slalom win streak Switzerland’s Camille Rast used a storming second run to win the women’s World Cup slalom at Killington on Sunday as Mikaela Shiffrin finished third to cap her return to Vermont. Rast, the silver medalist behind Shiffrin at this year’s Milano Cortina Olympics, was third after the opening run, 0.18sec behind the American. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T01:30:00+00:00",
+      "updated_at": "2026-11-30T01:30:00+00:00",
+      "article_ids": [
+        "aeaab5df35d938e53925"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-bd75932bfe28ece60211",
+      "title": "NFL roundup: 49ers roar back to beat Seahawks without Purdy; Cousins downs former team Atlanta",
+      "overview": "Jaguars maintain control of AFC South with win Joe Burrow’s Bengals win in Cincinnati downpour Giants stage late comeback over Colts Mac Jones threw two touchdown passes in his first start of the season and the San Francisco 49ers rallied from 14 points down at half-time to beat the Seattle Seahawks (6-5). The defending Super Bowl champions looked to be in good shape when they built a 17-3 lead and appeared to have Jones flustered after he was forced into a starting role with Brock Purdy out with an ankle injury. The win gives San Francisco (10-1) a stranglehold in the division race with a thr",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T00:49:24+00:00",
+      "updated_at": "2026-11-30T00:49:24+00:00",
+      "article_ids": [
+        "e118966830fd336c23db"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-db01763eaae7d4c2a402",
+      "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+      "overview": "The party argues smart glasses should only be sold to blind or partially sighted people.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T00:11:14+00:00",
+      "updated_at": "2026-11-30T00:11:14+00:00",
+      "article_ids": [
+        "ca5316950d27495e5552"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-3d58701024e3b84307a9",
+      "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
+      "overview": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T00:09:35+00:00",
+      "updated_at": "2026-11-30T00:09:35+00:00",
+      "article_ids": [
+        "c4a79d2e00603b2269e2"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7b037f30868f0c7fbf9c",
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "overview": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T00:02:13+00:00",
+      "updated_at": "2026-11-30T00:02:13+00:00",
+      "article_ids": [
+        "a35d233459dee5569949"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-90ffb1f7857960a19856",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "overview": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T00:01:40+00:00",
+      "updated_at": "2026-11-30T00:01:40+00:00",
+      "article_ids": [
+        "d2ae9b265645b3fa56fb"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e88825f79089b62d9f36",
+      "title": "What's a tax code? And why you should check yours",
+      "overview": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T00:01:31+00:00",
+      "updated_at": "2026-11-30T00:01:31+00:00",
+      "article_ids": [
+        "a40083124a2c3b50ef20"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c9851b0031ff6b48ba5a",
+      "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
+      "overview": "Overhaul also gives new priority to vocational and creative subjects to create ‘parity between academic and technical education’ Children as young as five will be taught to create digital content and spot misinformation in news sources as part of the government’s plans to weave media literacy and digital skills into England’s schools. The major overhaul of the national curriculum to be announced on Monday also gives new priority to vocational and creative subjects, and will create what Andy Burnham described as “a 21st-century curriculum based on parity between academic and technical education",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-30T00:01:22+00:00",
+      "updated_at": "2026-11-30T00:01:22+00:00",
+      "article_ids": [
+        "43ddb713c4d07ed8cec8"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-3e2125f159f943c1c594",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "overview": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T23:19:35+00:00",
+      "updated_at": "2026-11-29T23:19:35+00:00",
+      "article_ids": [
+        "bd208dc587ecd8046da3"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-12c3c65bf966ebbe7529",
+      "title": "Standardrätsel N 11456",
+      "overview": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Quizkultur-Rätsel des STANDARD",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T23:01:00+00:00",
+      "updated_at": "2026-11-29T23:01:00+00:00",
+      "article_ids": [
+        "173e1a7ddc6f1533b8d1"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9db9da4bf8d41e44df9d",
+      "title": "Österreich-Bezwinger Spanien folgt Italien ins Davis-Cup-Finale",
+      "overview": "Der gegen Österreich noch geschonte Alcaraz besorgte den zweiten Sieg für die Iberer und damit das Finalticket",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-28T16:30:45+00:00",
+      "updated_at": "2026-11-29T22:19:50+00:00",
+      "article_ids": [
+        "e964f9e3b17ff4e2d608",
+        "5295ccbd63d71fb8899e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 2,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "cup",
+        "davis",
+        "finale",
+        "italien",
+        "spanien"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-483b59efcf72816be779",
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "overview": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T22:13:56+00:00",
+      "updated_at": "2026-11-29T22:13:56+00:00",
+      "article_ids": [
+        "34c9287fefa6b9966486"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-594b3f7caad16d6d7792",
+      "title": "Spanien entschied sich für die Rechtswende",
+      "overview": "Eine hohe Wahlbeteiligung bringt PP und Vox eine Mehrheit von 187 Sitzen. Premier Pedro Sanchez gestand die Niederlage seiner PSOE ein",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T22:03:18+00:00",
+      "updated_at": "2026-11-29T22:03:18+00:00",
+      "article_ids": [
+        "07a84260211f3db29a7c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-6ecc9a276e02b4064520",
+      "title": "Shapiro vows to put abortion rights in Pennsylvania’s Constitution as critics push back",
+      "overview": "Pennsylvania Gov. Josh Shapiro is doubling down on his pledge to put abortion rights in the state Constitution, drawing fresh pushback after Democrats flipped the state Senate. \"I refuse to live in a world where women in Pennsylvania have fewer rights today than their moms and grandmoms had in previous generations,\" Shapiro wrote on X. \"That’s why, with a Democratic trifecta, we’re going to codify the right to choose into our state Constitution — ensuring abortion remains safe, legal, and accessible for women now AND protecting reproductive health care access for future generations,\" he added.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T21:57:13+00:00",
+      "updated_at": "2026-11-29T21:57:13+00:00",
+      "article_ids": [
+        "bcde0eed1cdd5613ad9c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c2c58a29fa033db38274",
+      "title": "Government breaks silence over ‘migrant camp expansion’",
+      "overview": "The Home Office has stepped in amid rumours asylum seeker numbers would rise.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T21:50:00+00:00",
+      "updated_at": "2026-11-29T21:50:00+00:00",
+      "article_ids": [
+        "55b18391a78063326782"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e3ac3a104f68683c6d61",
+      "title": "Schwedens Premier Kristersson sichert sich offenbar Verbleib im Amt",
+      "overview": "Die Zentrumspartei wechselt das Lager und ermöglicht damit wohl eine Mitte-Rechts-Minderheitsregierung",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T21:48:51+00:00",
+      "updated_at": "2026-11-29T21:48:51+00:00",
+      "article_ids": [
+        "0bc41e7b8eae9b8430fd"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-0503d6ebaae028c320af",
       "title": "NFL week 12: Texans edge Ravens in overtime, plus Seahawks v 49ers – live updates",
@@ -27992,6 +28737,42 @@
       "ai": null
     },
     {
+      "id": "story-8082cfc84e71c2fb7948",
+      "title": "Kemi Badenoch's ECHR pledge a 'pathetic stunt' – Reform says 25 Tory MPs will bottle it",
+      "overview": "Reform UK claims 25 Tory MPs who have criticised leaving the ECHR will never sign Kemi Badenoch's new Candidates Covenant, branding it a stunt.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T16:01:00+00:00",
+      "updated_at": "2026-11-29T16:01:00+00:00",
+      "article_ids": [
+        "a45c5611b005ff14945e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-5ad1599bd34ddade4d39",
       "title": "Auf Wiederschaun, Glücksrad: Die EU zwingt Temu zu echten Preisen",
       "overview": "Die chinesische Shopping-Plattform muss falsche Rabatte, Glücksräder und Fake-Bewertungen streichen. Bei Verstößen drohen empfindliche Umsatzstrafen",
@@ -28349,6 +29130,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-dfff83280276cbd43cba",
+      "title": "Lucy Powell is taking a wrecking ball to our schools – it's an act of national sabotage",
+      "overview": "Lucy Powell's plans for more oracy and citizenship risk eroding the core knowledge that put English pupils in the world's top ten, says Laura Trott.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T15:10:00+00:00",
+      "updated_at": "2026-11-29T15:10:00+00:00",
+      "article_ids": [
+        "2d2a651f6163feaa83b2"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -28846,6 +29663,42 @@
         "left": 1,
         "centre": 0,
         "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-13ef314af6981a28dffc",
+      "title": "Lucy Powell accused of dumbing down lessons – insists she's a 'tiger mum' for the nation",
+      "overview": "Lucy Powell has been accused of dumbing down the national curriculum, but the Education Secretary insists nobody is stronger on standards than her.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T14:01:00+00:00",
+      "updated_at": "2026-11-29T14:01:00+00:00",
+      "article_ids": [
+        "3c3ac314be6e67a9a68f"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
         "unknown": 0
       },
       "category": "Politics",
@@ -29618,6 +30471,42 @@
       "ai": null
     },
     {
+      "id": "story-c105e979ba4d3ad31e2d",
+      "title": "Andy Burnham betrayed state pensioners - the true cost has now been revealed",
+      "overview": "Working people will have to pay more thanks to the triple lock betrayal",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T13:00:00+00:00",
+      "updated_at": "2026-11-29T13:00:00+00:00",
+      "article_ids": [
+        "fa9578f7aead67d4953e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-13cee52b38315d609397",
       "title": "Die Anbiederung an die AfD wird Wagenknecht nichts nützen",
       "overview": "Der BSW-Parteitag brachte eine Klärung über den künftigen Weg. Fraglich ist, wie viele diesen bei den nächsten Wahlen noch mitgehen wollen",
@@ -29761,6 +30650,42 @@
         "koalitionsgespräche",
         "netanjahu"
       ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9f34d200bf3f5ecc9101",
+      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+      "overview": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T12:45:33+00:00",
+      "updated_at": "2026-11-29T12:45:33+00:00",
+      "article_ids": [
+        "a692b838fbcedb99c332"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -30255,6 +31180,42 @@
       "ai": null
     },
     {
+      "id": "story-972050e9eeb60dd3e004",
+      "title": "Andy Burnham's North Sea ban can't be proven to cut emissions",
+      "overview": "The Government's own impact assessment admits officials cannot say what the North Sea ban will do to global emissions - but imports will rise.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T12:01:00+00:00",
+      "updated_at": "2026-11-29T12:01:00+00:00",
+      "article_ids": [
+        "dde65dcc522c3f89ad5f"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-25db46f501a62ad55935",
       "title": "Veteran who fought to preserve America's history warns of growing fight over how it's remembered",
       "overview": "Marine veteran Scott Stump spent 16 years fighting to preserve a chapter of American history on the National Mall. Now, with his Desert Storm memorial finally complete, he's warning about threats to the nation's historical monuments and the stories they tell. \"I think it would be offensive for somebody to try to rewrite the history to serve some sort of self-serving narrative,\" Stump, president and CEO of the National Desert Storm War Memorial Association, told Fox News Digital. \"It's not necessary.\" Stump spearheaded the effort to establish the National Desert Storm War Memorial, which opened",
@@ -30713,6 +31674,42 @@
       "ai": null
     },
     {
+      "id": "story-20279d69d9a0aa2aaf89",
+      "title": "Nigel Farage brands Labour's licence fee plan 'extortion' as Netflix users face £180 bill",
+      "overview": "Nigel Farage has branded reported plans to make Netflix and Amazon Prime users pay the BBC licence fee 'extortion' as Reform vows to scrap the charge.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T11:08:00+00:00",
+      "updated_at": "2026-11-29T11:08:00+00:00",
+      "article_ids": [
+        "318e7d1e3438129afcb6"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-8b3beadbb0af7f1cff4d",
       "title": "Referendum: Schweizer stimmen für Lockerung bei Rüstungsexporten",
       "overview": "Das nun angenommene Gesetz aus dem Jahr 2025 sieht eine Lockerung bei Rüstungsexporten in 36 Partnerländer vor. Die Schweizer stimmten auch für ein weitreichendes Feuerwerksverbot",
@@ -31073,6 +32070,42 @@
       "ai": null
     },
     {
+      "id": "story-1207ff006a3056f8fff5",
+      "title": "Andy Burnham’s triple lock treachery to cost hard-working Britons £1,600 every year",
+      "overview": "Britons finding their futures are less secure.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T10:54:00+00:00",
+      "updated_at": "2026-11-29T10:54:00+00:00",
+      "article_ids": [
+        "6ffabb70f3635e20e6a0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-7b32cf1eb969dd9ec3e7",
       "title": "Lisa Fettner verpasst zweiten Hinzenbach-Sieg bei Prevc-Triumph knapp",
       "overview": "2,2 Punkte gaben den Ausschlag zugunsten der Slowenin. Dritte wurde die Deutsche Agnes Reisch",
@@ -31244,6 +32277,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-f2f2bcd95fc4433ac948",
+      "title": "Lucy Powell warns of more cyber attacks as DWP online pension services stay down",
+      "overview": "Lucy Powell has warned cyber attacks could become more frequent as DWP online pension and benefit services remain down after a deliberate attack.",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T10:16:00+00:00",
+      "updated_at": "2026-11-29T10:16:00+00:00",
+      "article_ids": [
+        "1f29b5ad2e095c1e6bf9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -31798,6 +32867,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-abb8d472002aa5bb3489",
+      "title": "Andy Burnham accused of 'bankrupting the country' as benefit bill keeps rising",
+      "overview": "Fury as critics claim Labour's plan to cut benefits will actually push costs up",
+      "title_kind": "source_headline",
+      "first_published": "2026-11-29T09:00:00+00:00",
+      "updated_at": "2026-11-29T09:00:00+00:00",
+      "article_ids": [
+        "56b7f9073992fa6abd3d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -34690,42 +35795,6 @@
         "US"
       ],
       "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-9db9da4bf8d41e44df9d",
-      "title": "Österreich-Bezwinger Spanien folgt Italien ins Davis-Cup-Finale",
-      "overview": "Der gegen Österreich noch geschonte Alcaraz besorgte den zweiten Sieg für die Iberer und damit das Finalticket",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-28T16:30:45+00:00",
-      "updated_at": "2026-11-28T16:30:45+00:00",
-      "article_ids": [
-        "e964f9e3b17ff4e2d608"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -75121,26 +76190,25 @@
     },
     {
       "id": "story-189ca7cb5529733cad09",
-      "title": "Trump to award Giuliani Presidential Medal of Freedom",
-      "overview": "President Donald Trump will award former New York City Mayor Rudy Giuliani the Presidential Medal of Freedom on Tuesday during a closed-press ceremony at the White House, honoring the longtime prosecutor and \"America's Mayor\" for his lifetime of public service. The Presidential Medal of Freedom is the nation's highest civilian honor, alongside the Congressional Gold Medal, awarded to individuals who have made especially meritorious contributions to U.S. security, national interests, world peace, or significant public and private endeavors. \"I am honored and humbled to receive the Presidential ",
+      "title": "Trump honors Rudy Giuliani with presidential medal of freedom",
+      "overview": "President’s former lawyer, disbarred over effort to overturn 2020 election result, receives top civilian honor Donald Trump awarded Rudy Giuliani, his former personal attorney who was disbarred for his efforts to help the US president overturn 2020 election results, with the presidential medal of freedom on Tuesday. “I am honored and humbled to receive the Presidential Medal of Freedom from my nation and from President Donald J Trump,” Giuliani, 82, wrote in an X post hours after the award had been presented to him. Continue reading...",
       "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:47:59+00:00",
+      "first_published": "2026-11-24T18:09:17+00:00",
       "updated_at": "2026-11-24T18:09:17+00:00",
       "article_ids": [
-        "f2316981ebb8c7db8445",
         "d6e220bc79f04275d50c"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
         "left": 1,
         "centre": 0,
-        "right": 1,
+        "right": 0,
         "unknown": 0
       },
       "publisher_counts": {
         "left": 1,
         "centre": 0,
-        "right": 1,
+        "right": 0,
         "unknown": 0
       },
       "category": "Politics",
@@ -75148,15 +76216,10 @@
         "US"
       ],
       "language": "en",
-      "common_terms": [
-        "freedom",
-        "giuliani",
-        "medal",
-        "presidential",
-        "trump"
-      ],
+      "common_terms": [],
       "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments."
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
       ],
       "exposures": [],
       "ai": null
@@ -76492,991 +77555,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-b573e5e323e0bfda458b",
-      "title": "Kanadischer Premier Carney rief bei Gala Trump-Imitator auf Bühne, der seinen Hintern lobte",
-      "overview": "Bei einer Pressegala hat der Regierungschef des US-Nachbarlandes mit Scherzen über seinen Washingtoner Amtskollegen nicht gespart",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T15:12:04+00:00",
-      "updated_at": "2026-11-24T15:12:04+00:00",
-      "article_ids": [
-        "0ce7fc16fe8833ebec7d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d16931ac7c2c2f9f4c95",
-      "title": "Sofa-Maxxing als Freizeit-Aktivität: Es ist eine Kunst, gar nichts zu tun",
-      "overview": "Während sich viele Menschen beim \"Hobby-Maxxing\" aufreiben, sollte man das Beine-Hochlegen und In-die-Luft-Starren zum einzig wahren Lifestyle-Trend küren",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:58:29+00:00",
-      "updated_at": "2026-11-24T14:58:29+00:00",
-      "article_ids": [
-        "dfafb23e02213002564b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-fef4d57540897ca8e113",
-      "title": "Sen-elect Julia Letlow announces marriage: 'We feel so blessed to have found one another'",
-      "overview": "Rep. Julia Letlow, R-La., who won the 2026 Louisiana U.S. Senate contest this month, recently announced that she had gotten married. \"Kevin [Ainsworth] and I were married over the weekend, surrounded by our families,\" the lawmaker noted in social media posts on Sunday. \"We feel so blessed to have found one another, and the kids and I are so excited to start this new chapter as a family. To everyone who has prayed for us over the years, thank you for sharing in our joy,\" she continued, adding a heart emoji. BLUE WAVE NEARLY SWALLOWED SOME OF AMERICA'S REDDEST STATES AS ELECTION DATA EXPOSES GOP",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:56:53+00:00",
-      "updated_at": "2026-11-24T14:56:53+00:00",
-      "article_ids": [
-        "ac86d814e3db0d73ca02"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d2cda58c432a5156b360",
-      "title": "Wiens Regierung soll sparen – auch bei der Vernebelungstaktik",
-      "overview": "Im Vergleich zur bisherigen Informationspolitik der Rathauskoalition waren die Sparpakete der Bundesregierung ein Feuerwerk an Transparenz",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:54:35+00:00",
-      "updated_at": "2026-11-24T14:54:35+00:00",
-      "article_ids": [
-        "ca97502f7f2cb193de3c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-da92f341d2b146e72706",
-      "title": "Der Billionen-Dollar-Mann: Wieso Huangs Comeback an der Nvidia-Spitze ein Kursfeuerwerk auslöste",
-      "overview": "Die Wall Street legte nach der von US-Präsident Trump geforderten Rückkehr Jensen Huangs massiv zu. Nvidia gewann eine Billion Dollar an Wert. Ist wegen eines Mannes in der Welt der Börsen und der KI wieder alles im Lot?",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:39:41+00:00",
-      "updated_at": "2026-11-24T14:39:41+00:00",
-      "article_ids": [
-        "4650d1835a88e493b8a7"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-89d11934123916b6f231",
-      "title": "Wer wird der neue ÖFB-Sportdirektor? Diese Namen sollen noch im Rennen sein",
-      "overview": "Die Entscheidung, wer Peter Schöttel nachfolgt, soll laut Medienberichten noch in dieser Woche erfolgen",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:35:51+00:00",
-      "updated_at": "2026-11-24T14:35:51+00:00",
-      "article_ids": [
-        "55450e6060fea1a5e5b9",
-        "b6195dd80aa688ec31ff"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 2,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "diese",
-        "namen",
-        "neue",
-        "noch",
-        "rennen",
-        "sein",
-        "sollen",
-        "sportdirektor",
-        "wer",
-        "wird",
-        "öfb"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-69b3a457b1c9f2d88a6a",
-      "title": "Andy Burnham blasted over 'lethal' winter threat to pensioners as energy bills soar",
-      "overview": "Energy bills are set to soar early next year, heaping more pressure on households.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:32:00+00:00",
-      "updated_at": "2026-11-24T14:32:00+00:00",
-      "article_ids": [
-        "d59409d45743e905b2e6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-f40071ee4ad12ee3b681",
-      "title": "Welsh slogger blasts England to crushing win over Australia",
-      "overview": "Welsh slogger blasts England to crushing win over Australia",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:28:17+00:00",
-      "updated_at": "2026-11-24T14:28:17+00:00",
-      "article_ids": [
-        "786d12ac6ff94cc514ca"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-575691887d2cd6a26133",
-      "title": "Kemi Badenoch has finally said the words honest shoppers are dying to hear",
-      "overview": "Parts of the UK have been hit by a shoplifting epidemic",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:25:00+00:00",
-      "updated_at": "2026-11-24T14:25:00+00:00",
-      "article_ids": [
-        "27a11bf001c5a59a3aa8"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0ccec2e9b30956b951b3",
-      "title": "Wer der Buchkultur aufhelfen will, schreckt vor Putzarbeit nicht zurück",
-      "overview": "Mit der Eröffnung der wunderbaren „Buch Wien“ wird der unbändige Lesehunger nicht nur geweckt, sondern auch gleich zuverlässig gestillt",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:21:31+00:00",
-      "updated_at": "2026-11-24T14:21:31+00:00",
-      "article_ids": [
-        "43a429dfcff426965d19"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-6f0e0b55cd43e2a514b4",
-      "title": "The next fight for democracy is in the states | Stacey Abrams",
-      "overview": "Defend those being targeted, even when the threat has not reached your door Welcome back to How We Win, a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Stacey Abrams, a voting rights activist, author, and former Georgia house minority leader. On 3 November, from Arizona to Georgia to Pennsylvania to Wisconsin, where a 16-year Republican majority fell, voters flipped at least 12 legislative chambers, the strongest statehouse showing for pro-democracy candidates since 2008. This did not happen by chance. Our democracy will be measured by w",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:21:26+00:00",
-      "updated_at": "2026-11-24T14:21:26+00:00",
-      "article_ids": [
-        "3734380f14ff2e9ac5f2"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d1dafb34b31d0d544315",
-      "title": "Prozess gegen 28-Jährigen, der seinem Ex mit Sexvideo gedroht haben soll",
-      "overview": "Ein unbescholtener Angestellter soll das Beziehungsende nicht verkraftet und seinen früheren Partner bedroht haben. Der Angeklagte sagt, der Ton sei generell rau gewesen",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:17:50+00:00",
-      "updated_at": "2026-11-24T14:17:50+00:00",
-      "article_ids": [
-        "92ce66169e8496c1310d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-4cdf0a36ec3f34bd225a",
-      "title": "Politik fürs eigene Depot – wie Trump von seinen Entscheidungen profitiert",
-      "overview": "Von der Trump-Watch bis zum eigenen Coin: US-Präsident Donald Trump scheffelt Geld. Dabei kennt er keine Grenzen, wie seine Finanzunterlagen zeigen",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:17:07+00:00",
-      "updated_at": "2026-11-24T14:17:07+00:00",
-      "article_ids": [
-        "6aa95d4a2e639a33add8"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-893b5027a0da27455ed7",
-      "title": "Causa Weißmann: Wollte Pius Strobl 2026 als ORF-Chef kandidieren?",
-      "overview": "Ex-ORF-Chef Roland Weißmann hält Strobl für den Drahtzieher hinter seinem Rücktritt. Die ziemlich besten Feinde eint nur der Kampf um Ansprüche gegen den ORF",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:08:56+00:00",
-      "updated_at": "2026-11-24T14:08:56+00:00",
-      "article_ids": [
-        "d5e1f0c97929e84c9047"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-c5e29c81095c65e40ce1",
-      "title": "Seen verstärken den Eisverlust der Gebirgsgletscher",
-      "overview": "Eine weltweite Satellitenanalyse mit Grazer Beteiligung zeigt: Gletscher, die in Seen enden, schwinden schneller als jene am Meer. In den Zentralanden setzt den Gletschern dagegen die Dürre zu",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:08:54+00:00",
-      "updated_at": "2026-11-24T14:08:54+00:00",
-      "article_ids": [
-        "92d863d60682b5a84132"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d7e25e0117a14c8701ba",
-      "title": "Weihnachtsmärkte: Verein fordert, Getränk nicht mehr wie afrikanischen Politiker zu nennen",
-      "overview": "Kakao mit Rum heißt vielerorts noch \"Lumumba\". Deutsche Aktivisten kritisieren auch Abkürzungen wie \"Lumi\". Am Wiener Rathausplatz gibt es keinen Lumumba mehr",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:08:53+00:00",
-      "updated_at": "2026-11-24T14:08:53+00:00",
-      "article_ids": [
-        "7a3390715cba54deb92c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0253ee17b34092fedb06",
-      "title": "Tory plan to sell off London's Victorian jails to raise £1.4bn",
-      "overview": "The party says the move could fund the construction of modern purpose-built prisons elsewhere.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:02:03+00:00",
-      "updated_at": "2026-11-24T14:02:03+00:00",
-      "article_ids": [
-        "8c8029c067dbaf34515c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0125180d5b174cd7bca4",
-      "title": "Ferrari-Stallduell Leclerc gegen Hamilton spitzte sich erneut zu: \"Das ist absolut inakzeptabel\"",
-      "overview": "Leclercs Überholversuch gegen seinen Teamkollegen misslang in Las Vegas. Teamchef Vasseur sagt: \"Es ist eine menschliche Angelegenheit zwischen den beiden\"",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:00:00+00:00",
-      "updated_at": "2026-11-24T14:00:00+00:00",
-      "article_ids": [
-        "5c6597bf63563c2f4968"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-610996225b79b1d6e4eb",
-      "title": "Smartbrillen im Klassenzimmer: Wo endet die Privatsphäre?",
-      "overview": "Warum der Fall eines Wiener Schülers zeigt, dass Schulen klare Regeln für Smartbrillen brauchen und ein Schulausschluss rechtlich gut begründet sein muss",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T14:00:00+00:00",
-      "updated_at": "2026-11-24T14:00:00+00:00",
-      "article_ids": [
-        "c006bb334e7861c4132a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-eb24225ca3882c6aeaaa",
-      "title": "Weihnachtsdeko – ja und wie viel?",
-      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T13:54:39+00:00",
-      "updated_at": "2026-11-24T13:54:39+00:00",
-      "article_ids": [
-        "5d23de7fe5dc933bd5e9"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-9010b130f3711643efe4",
-      "title": "Gescheiterter WM-Investorenplan: Neue Enthüllungen setzen Infantino unter Druck",
-      "overview": "Medien berichten über millionenschwere Bonusregelungen im Investorenplan der Fifa. Auch für Präsident Gianni Infantino?",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T13:50:48+00:00",
-      "updated_at": "2026-11-24T13:50:48+00:00",
-      "article_ids": [
-        "04a8bef15cc8bd23c487"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-66972967d61b475915fb",
-      "title": "Key takeaways from the Timms review into Pip disability benefit",
-      "overview": "Disability minister Sir Stephen Timms has published his review of the personal independence payment (Pip), along with recommended changes.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T13:46:07+00:00",
-      "updated_at": "2026-11-24T13:46:07+00:00",
-      "article_ids": [
-        "ef52e63e7e75b1a35d47"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-607843afcb2b027a9343",
-      "title": "Vorarlberger Bibermanagement sieht \"Entnahme\" als letztes Mittel vor",
-      "overview": "Bis zu 23 Tiere dürfen pro Jahr getötet werden. Ein Leitfaden zeigt Betroffenen Möglichkeiten der Prävention auf",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T13:46:01+00:00",
-      "updated_at": "2026-11-24T13:46:01+00:00",
-      "article_ids": [
-        "294eaee2989c58c3b8b0"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-fbc50eb8aaa5ad906e79",
-      "title": "Nvidia shares fall in premarket trading as Jensen Huang’s return sparks US political backlash – business live",
-      "overview": "Republicans and Democrats object over Trump’s role in Jensen Huang’s return as Nvidia CEO, following an affair with an alleged Chinese spy Democrats hit out at Nvidia and Trump over Huang’s return – US politics live Have you downloaded Meta’s AI assistant Muse or do you plan to? Congress to grill Jensen Huang over ties with China and Trump’s intervention Jensen Huang’s return to Nvidia, despite concerns over his conduct and the supply of AI chips to China, may show that AI – and Huang himself – are ‘too big to fail’. That phrase was on everyone’s lips almost 20 years ago when the Global Financ",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T13:44:03+00:00",
-      "updated_at": "2026-11-24T13:44:03+00:00",
-      "article_ids": [
-        "d27c313a3612fa928e7f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-c4decaabf0c961cc3c1a",
-      "title": "Bayer nimmt Kassenschlager Kerendia vom deutschen Markt",
-      "overview": "Wegen eines Streits um Erstattungspreise wird das Medikament in Deutschland nicht mehr verkauft. Auswirkungen auf die Verfügbarkeit von Kerendia in anderen Ländern hat das nicht",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T13:38:16+00:00",
-      "updated_at": "2026-11-24T13:38:16+00:00",
-      "article_ids": [
-        "60ce1dbf77349d3bf025"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-dc7361a45b9ef8d1801f",
-      "title": "Democrats hit out at Nvidia and Trump over Huang’s return – US politics live",
-      "overview": "Possible presidential hopeful Ruben Gallego warns of a ‘bad lesson for corporate America’ while Ro Khanna says ‘rules should apply to everyone’ Congress to grill Huang over ties with China and Trump’s intervention Sign up for the Breaking News US email Iran’s chief negotiator and parliament speaker Mohammad Bagher Ghalibaf reiterated on Tuesday that Tehran would not hold talks with the United States until Iran’s seven conditions are met. “Our position remains what we have previously stated: There will be no actions or negotiations until Iran’s seven conditions are met,” Iran’s chief negotiator",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T13:37:57+00:00",
-      "updated_at": "2026-11-24T13:37:57+00:00",
-      "article_ids": [
-        "d9c8f7ab1ec55b30b0f0"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-15cb6b6dc1f8474542e7",
-      "title": "Zwei Festnahmen nach Einbruch in Landhaus von Prinz William und Kate",
-      "overview": "Die Polizei wurde am Montagabend wegen verdächtiger Aktivitäten auf Anmer Hall in der Grafschaft Norfolk gerufen",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-24T13:37:34+00:00",
-      "updated_at": "2026-11-24T13:37:34+00:00",
-      "article_ids": [
-        "d4651cc09223ac2292b4"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -77600,24 +77678,22 @@
   ],
   "markets": [],
   "status": {
-    "state": "partial",
-    "attempted_at": "2026-11-29T21:48:49.963260+00:00",
-    "last_success_at": "2026-11-28T22:50:06.182192+00:00",
-    "errors": [
-      "express-uk-politics: HTTPStatusError; previous articles retained"
-    ],
+    "state": "ok",
+    "attempted_at": "2026-11-30T03:30:17.629222+00:00",
+    "last_success_at": "2026-11-30T03:30:17.629222+00:00",
+    "errors": [],
     "source_results": {
-      "bbc-world": "27 entries",
+      "bbc-world": "31 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
-      "bbc-business": "34 entries",
-      "orf": "21 entries",
-      "standard": "155 entries",
+      "bbc-business": "24 entries",
+      "orf": "20 entries",
+      "standard": "154 entries",
       "bbc-uk-politics": "41 entries",
-      "sky-uk-politics": "3 entries",
+      "sky-uk-politics": "not modified",
       "guardian-uk-politics": "21 entries",
       "telegraph": "37 entries",
-      "express-uk-politics": "failed",
+      "express-uk-politics": "10 entries",
       "telegraph-uk-politics": "not modified"
     },
     "market_status": "Market price data not configured",
