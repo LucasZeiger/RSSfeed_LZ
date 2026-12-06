@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-05T22:21:33.427464+00:00",
+  "generated_at": "2026-12-06T04:00:19.528543+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -178,6 +178,233 @@
     }
   ],
   "articles": [
+    {
+      "id": "e57736c4b2a4c042c0c0",
+      "source_id": "fox-politics",
+      "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+      "url": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california",
+      "summary": "Transportation Secretary Sean Duffy announced Friday that the Federal Aviation Administration will keep John Wayne Airport’s name on federal aviation charts and designate three Orange County navigation waypoints—JOHNW, WAYNN and TDUKE—after county supervisors voted to rename the facility. The announcement came the same day President Donald Trump signed an executive order in Simi Valley, California, renaming the San Bernardino National Forest as \"John Wayne National Forest\" and directing the interior secretary to rename Orange County’s highest point, Santiago Peak, as \"John Wayne Peak.\" In a po",
+      "published_at": "2026-12-06T01:52:45+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "9255ae92-64c2-5cdc-872f-c7ef81c44ec4",
+        "fnc",
+        "Fox News",
+        "fox-news/us/us-regions/west/california",
+        "fox-news/politics",
+        "fox-news/travel/general/airports",
+        "fox-news/person/donald-trump",
+        "fox-news/controversies",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "f31fed8870520630ff05",
+      "source_id": "fox-politics",
+      "title": "National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests",
+      "url": "https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests",
+      "summary": "National Guard troops serving in the nation's capital took on a special Christmas mission Saturday, marching through Washington, D.C., to bring a little holiday magic to children who cannot spend the season at home. Service members, law enforcement officers and community volunteers loaded their rucksacks with Christmas presents for young patients at Children's National Hospital, embarking on a five-mile march for the fifth annual National Guard Holiday Toy Ruck. The Christmas tradition comes as President Donald Trump's Safe and Beautiful Task Force has surpassed 20,000 arrests, seized thousand",
+      "published_at": "2026-12-06T01:28:16+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "ba7ccddc-d743-569f-9665-a37be6d77ffd",
+        "fnc",
+        "Fox News",
+        "fox-news/us/washington-dc",
+        "fox-news/us/military/national-guard",
+        "fox-news/us/crime/police-and-law-enforcement",
+        "fox-news/lifestyle/occasions/christmas",
+        "fox-news/us/military",
+        "fox-news/person/donald-trump",
+        "fox-news/politics"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "f9cac79483582ae8bdea",
+      "source_id": "bbc-business",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_campaign=rss&at_medium=RSS",
+      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "published_at": "2026-12-06T00:57:49+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "bbc-business",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "0cd5d01f53cdc698e66d",
+      "source_id": "sky-uk-politics",
+      "title": "BBC boss warns of 'moment of genuine jeopardy' - as backlash grows over potential 'Netflix tax'",
+      "url": "https://news.sky.com/story/bbc-boss-says-funding-question-is-moment-of-genuine-jeopardy-as-backlash-grows-over-potential-licence-fee-expansion-13620639",
+      "summary": "The BBC's director-general has said the funding question is \"a moment of genuine jeopardy\" for the broadcaster and the UK's creative industries.",
+      "published_at": "2026-12-06T00:53:00+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "sky-uk-politics",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "76c1dea0b413cd89e248",
+      "source_id": "guardian-us",
+      "title": "New York City activists rally against plan to raze and rebuild public housing",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+      "summary": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housing Dozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, on Saturday, decrying the city’s plan to raze and rebuild a Manhattan public housing development. Private developers are set to construct mixed-income units on a parcel where the Fulton and Elliott-Chelsea houses currently stand in Chelsea. Tenants have been promised apartments in the new building. Continue reading...",
+      "published_at": "2026-12-06T00:43:28+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "Uwa Ede-Osifo",
+      "categories": [
+        "New York",
+        "Housing",
+        "US politics",
+        "Zohran Mamdani",
+        "US news",
+        "Society"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "13127682118e419e101e",
+      "source_id": "bbc-business",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_campaign=rss&at_medium=RSS",
+      "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "published_at": "2026-12-06T00:04:01+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "bbc-business",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "9bb6beb555fd220fefce",
+      "source_id": "bbc-world",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_campaign=rss&at_medium=RSS",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "published_at": "2026-12-05T22:59:01+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "c52f8b066506c91397ca",
+      "source_id": "orf",
+      "title": "Kaulitz-Brüder moderieren „Wetten, dass..?“ nicht wieder",
+      "url": "https://orf.at/stories/3450226/",
+      "summary": "",
+      "published_at": "2026-12-05T22:57:15+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Medien"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "3e3cee5193b0b3926123",
+      "source_id": "orf",
+      "title": "Gemälde von TV-Maler Bob Ross versteigert",
+      "url": "https://orf.at/stories/3450225/",
+      "summary": "",
+      "published_at": "2026-12-05T22:49:00+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Kultur"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "644d065a005bd5eee645",
+      "source_id": "guardian-us",
+      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+      "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. “His life was not cheap. Our lives are not cheap,” Susan Zhuang, a New York City council member, who organized the rally and march, said in a statement. Noting that she, like Liang, is a Chinese immigrant, Zhuang said the city failed him, and cal",
+      "published_at": "2026-12-05T22:36:01+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "Associated Press",
+      "categories": [
+        "New York",
+        "US crime",
+        "US news",
+        "Race"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "35475fc1f79df17858d1",
+      "source_id": "guardian-us",
+      "title": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+      "url": "https://www.theguardian.com/football/2026/dec/05/uswnt-mexico-concacaf-w-championship-third-place-evelyn-shores",
+      "summary": "Shores breaks 1-1 deadlock in the 73rd minute Ashley Sanchez adds third in 3-1 win over Mexico US finish with 10 after Claire Hutton injury Evelyn Shores scored the go-ahead goal in the 73rd minute as the United States beat Mexico 3-1 to finish third at the Concacaf W Championship on Saturday. Rose Lavelle and Ashley Sanchez also scored for the US, who have won the tournament nine times. The Americans fell into the third-place match after a surprise 1-0 defeat by Jamaica in the semi-finals. Continue reading...",
+      "published_at": "2026-12-05T22:28:32+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "Agencies",
+      "categories": [
+        "USA women's football team",
+        "Mexico women's football team",
+        "Football",
+        "US sports",
+        "Women's football",
+        "Sport"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "29109e100d432472bd89",
+      "source_id": "orf",
+      "title": "Mord an Manager: Mangione-Anwälte für maximal 25 Jahre Haft",
+      "url": "https://orf.at/stories/3450224/",
+      "summary": "",
+      "published_at": "2026-12-05T22:21:24+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Chronik"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
     {
       "id": "fb5092f600fd95957cf2",
       "source_id": "orf",
@@ -1109,6 +1336,28 @@
       "categories": [],
       "language": "de",
       "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "8d38f6f42740b660c002",
+      "source_id": "guardian-us",
+      "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
+      "summary": "Secretary of state issued decision day after a ruling affirmed he could determine Ericka Lomick’s eligibility A Texas Democrat elected to the state’s house of representatives has been declared ineligible to serve by the top state elections official due to past felony convictions. Texas’s secretary of state, Robert S Howden, issued the decision one day after the state supreme court ruled that he had the authority to determine whether Ericka Lomick was eligible to serve after winning during the 3 November midterm elections. Continue reading...",
+      "published_at": "2026-12-05T16:22:27+00:00",
+      "fetched_at": "2026-12-06T04:00:19.528543+00:00",
+      "date_estimated": false,
+      "author": "Anna Betts",
+      "categories": [
+        "Texas",
+        "US midterm elections 2026",
+        "Democrats",
+        "US crime",
+        "US politics",
+        "US news"
+      ],
+      "language": "en",
+      "country": "US",
       "category": "Politics"
     },
     {
@@ -26579,241 +26828,455 @@
       "language": "de",
       "country": "AT",
       "category": "Politics"
-    },
-    {
-      "id": "7ca04b1e2e9328bbe360",
-      "source_id": "standard",
-      "title": "Kinder im Transportrad: Unverantwortlich oder sicher?",
-      "url": "https://www.derstandard.at/story/3000000350923/kinder-im-transportrad-unverantwortlich-oder-sicher?ref=rss",
-      "summary": "Nicht das Transportrad ist das Problem, sondern die Verkehrsinfrastruktur",
-      "published_at": "2026-11-30T14:00:00+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "7e6185681c2e779f3df3",
-      "source_id": "standard",
-      "title": "Prozess gegen drei junge Brüder, die Vater als Prügler verleumdeten",
-      "url": "https://www.derstandard.at/story/3000000351732/prozess-gegen-drei-junge-brueder-die-vater-als-pruegler-verleumdeten?ref=rss",
-      "summary": "Um abends länger fortbleiben zu können, riefen amtsbekannte Jugendliche den Polizeinotruf und schwärzten den Vater zu Unrecht an",
-      "published_at": "2026-11-30T13:59:35+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "05a34b2f280599e19881",
-      "source_id": "guardian-uk-politics",
-      "title": "UK ministers rule out ban on bosses having sex with staff aged 16 and 17",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff",
-      "summary": "Exclusive: Ministry of Justice rejects call to extend ‘positions of trust’ rules to employers and managers UK politics live – latest updates A call for a ban on employers and managers having sex with staff aged 16 or 17 has been rejected by the government. Darren Jones, who served as Keir Starmer’s chief secretary, wants ministers to use secondary legislation to protect young staff from exploitation at work. Continue reading...",
-      "published_at": "2026-11-30T13:59:16+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "Aletha Adu Political correspondent",
-      "categories": [
-        "UK news",
-        "Darren Jones",
-        "Law",
-        "Violence against women and girls",
-        "Young people",
-        "Business",
-        "Politics"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "93276222454a3dd3a50e",
-      "source_id": "standard",
-      "title": "Sternekoch Juan Amador – ein Nachruf in drei Gängen",
-      "url": "https://www.derstandard.at/story/3000000351817/sternekoch-juan-amador-ein-nachruf-in-drei-gaengen?ref=rss",
-      "summary": "Am Sonntag ist der deutsche Spitzenkoch überraschend gestorben. Vor allem über seine Signature Dishes wird er vielen noch lange im Gedächtnis bleiben",
-      "published_at": "2026-11-30T13:52:27+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "bffc84715f8b6a93aa4e",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham breaks silence as Lee Anderson calls Huw Edwards 'deranged pervert'",
-      "url": "https://www.express.co.uk/news/politics/2270488/burnham-huw-edwards-documentary-lee-anderson-pervert",
-      "summary": "Andy Burnham has urged Channel 4 to reflect on its Huw Edwards documentary, as Lee Anderson branded the disgraced newsreader a 'deranged pervert'.",
-      "published_at": "2026-11-30T13:38:00+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "Aaron Newbury",
-      "categories": [
-        "Politics",
-        "Huw Edwards",
-        "Huw Edwards documentary",
-        "Channel 4",
-        "Andy Burnham",
-        "Lee Anderson",
-        "Reform UK",
-        "BBC",
-        "BBC scandal",
-        "Huw Edwards salary"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "0fb9ccdd9cb1e583a98d",
-      "source_id": "standard",
-      "title": "\"Vermehrte Beschwerden\": Wettbewerbshüter warnen Punschstandler vor Preisabsprachen",
-      "url": "https://www.derstandard.at/story/3000000351810/vermehrte-beschwerden-wettbewerbshueter-warnen-punschstandler-vor-preisabsprachen?ref=rss",
-      "summary": "Es seien Hinweise eingegangen, sagt die Wettbewerbsbehörde – und warnt, dass dies illegal sei. Auch Mindestpreisvorgaben durch Marktbetreiber dürften ein Problem sein",
-      "published_at": "2026-11-30T13:31:52+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "86b84df6a507b5402299",
-      "source_id": "orf",
-      "title": "Pariser Berufungsgericht spricht Ex-Präsident Sarkozy schuldig",
-      "url": "https://orf.at/stories/3449695/",
-      "summary": "",
-      "published_at": "2026-11-30T13:30:52+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "61b08c7d17e44f53b345",
-      "source_id": "standard",
-      "title": "Sinkende Ölpreise und Tankrabatt: Deutsche Inflationsrate sinkt auf 2,6 Prozent",
-      "url": "https://www.derstandard.at/story/3000000351828/sinkende-oelpreise-und-tankrabatt-deutsche-inflationsrate-sinkt-auf-26-prozent?ref=rss",
-      "summary": "Waren und Dienstleistungen verteuerten sich im Vergleich zum Vorjahresmonat um 2,6 Prozent. Energie bleibt der größte Preistreiber",
-      "published_at": "2026-11-30T13:23:48+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "4e25c5576db16a18c24b",
-      "source_id": "standard",
-      "title": "Nach umstrittenem Schwenk: Konservativer Kristersson als Schwedens Premier wiedergewählt",
-      "url": "https://www.derstandard.at/story/3000000351785/nach-umstrittenem-schwenk-konservativer-kristersson-als-schwedens-premier-wiedergewaehlt?ref=rss",
-      "summary": "Die liberale Zentrumspartei hatte zuletzt das Lager gewechselt und damit eine Mitte-rechts-Regierung ermöglicht. Diese bleibt aber von den rechten Schwedendemokraten abhängig",
-      "published_at": "2026-11-30T13:15:11+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "4c20711529c68d4b26df",
-      "source_id": "guardian-uk-politics",
-      "title": "British army given another £2.2bn for troubled Ajax programme",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/30/british-army-handed-billions-defence-ajax-programme",
-      "summary": "Extra cash will help bring long-delayed armoured vehicle into service after report finds noise concerns went unheeded Britain’s troubled Ajax armoured vehicle programme has been handed an extra £2.2bn after a Ministry of Defence review concluded that soldiers’ concerns about noise levels went unheeded. The manufacturing programme, initially budgeted at £6.3bn, is nine years late but still necessary, according to Luke Pollard, a junior defence minister. However, he told MPs that extra funding was needed to bring Ajax into service. Continue reading...",
-      "published_at": "2026-11-30T13:11:29+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "Dan Sabbagh Defence and security editor",
-      "categories": [
-        "British army",
-        "Ministry of Defence",
-        "Defence policy",
-        "Politics",
-        "John Healey",
-        "UK news",
-        "Military"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "9a37cdcafad16c0e8d9e",
-      "source_id": "standard",
-      "title": "Neos wollen bei Scheitern von Kopftuchverbot alle religiösen Kopfbedeckungen verbieten",
-      "url": "https://www.derstandard.at/story/3000000351826/kopftuchverbot-neos-w252rden-alle-religi246sen-kopfbedeckungen-verbieten?ref=rss",
-      "summary": "Die Neos schlagen ein Verbot für alle unter 14-Jährigen vor, falls der Verfassungsgerichtshof die aktuelle Regelung aufhebt. Die ÖVP reagiert ablehnend",
-      "published_at": "2026-11-30T13:10:08+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "02c611fd6dbbbc10e0ce",
-      "source_id": "standard",
-      "title": "RTL-Deutschland-Chef schließt weiteren Stellenabbau nicht aus, aber \"kein Kahlschlag\"",
-      "url": "https://www.derstandard.at/story/3000000351827/rtl-deutschland-chef-schliesst-weiteren-stellenabbau-nicht-aus-aber-kein-kahlschlag?ref=rss",
-      "summary": "Schmitter: \"Wir müssen uns in den nächsten Jahren weiter permanent verändern\"",
-      "published_at": "2026-11-30T13:07:44+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "511b589c8b66aefee185",
-      "source_id": "guardian-us",
-      "title": "Los Angeles’s divisive plan to return a historic landmark to an urban jewel",
-      "url": "https://www.theguardian.com/us-news/2026/nov/30/macarthur-park-los-angeles-fence",
-      "summary": "Project to curb crime and safety concerns with 8ft metal fence around MacArthur Park has spurred mixed opinions An 8ft metal fence is being constructed around Los Angeles’s beleaguered MacArthur Park, the latest effort from city officials to reel in substance use and violent crime at the historic site, even as the plan divides residents. In MacArthur Park’s heyday, a period that spanned the late 19th century through the mid-20th century, the space was thought of as an urban jewel, boasting a scenic lake with a fountain, in Westlake, a neighbourhood west of the city’s downtown. Continue reading",
-      "published_at": "2026-11-30T13:00:54+00:00",
-      "fetched_at": "2026-11-30T15:40:09.114775+00:00",
-      "date_estimated": false,
-      "author": "Uwa Ede-Osifo",
-      "categories": [
-        "Los Angeles",
-        "California",
-        "US crime",
-        "US news",
-        "West Coast",
-        "Housing",
-        "Society"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
     }
   ],
   "stories": [
+    {
+      "id": "story-0ea4afe6f0df159deba4",
+      "title": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+      "overview": "Transportation Secretary Sean Duffy announced Friday that the Federal Aviation Administration will keep John Wayne Airport’s name on federal aviation charts and designate three Orange County navigation waypoints—JOHNW, WAYNN and TDUKE—after county supervisors voted to rename the facility. The announcement came the same day President Donald Trump signed an executive order in Simi Valley, California, renaming the San Bernardino National Forest as \"John Wayne National Forest\" and directing the interior secretary to rename Orange County’s highest point, Santiago Peak, as \"John Wayne Peak.\" In a po",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T01:52:45+00:00",
+      "updated_at": "2026-12-06T01:52:45+00:00",
+      "article_ids": [
+        "e57736c4b2a4c042c0c0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5c9fd2913e4d8a0602cf",
+      "title": "National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests",
+      "overview": "National Guard troops serving in the nation's capital took on a special Christmas mission Saturday, marching through Washington, D.C., to bring a little holiday magic to children who cannot spend the season at home. Service members, law enforcement officers and community volunteers loaded their rucksacks with Christmas presents for young patients at Children's National Hospital, embarking on a five-mile march for the fifth annual National Guard Holiday Toy Ruck. The Christmas tradition comes as President Donald Trump's Safe and Beautiful Task Force has surpassed 20,000 arrests, seized thousand",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T01:28:16+00:00",
+      "updated_at": "2026-12-06T01:28:16+00:00",
+      "article_ids": [
+        "f31fed8870520630ff05"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4fecaca1e65ace481eef",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "overview": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T00:57:49+00:00",
+      "updated_at": "2026-12-06T00:57:49+00:00",
+      "article_ids": [
+        "f9cac79483582ae8bdea"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a05b476655174834a11e",
+      "title": "BBC boss warns of 'moment of genuine jeopardy' - as backlash grows over potential 'Netflix tax'",
+      "overview": "The BBC's director-general has said the funding question is \"a moment of genuine jeopardy\" for the broadcaster and the UK's creative industries.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T00:53:00+00:00",
+      "updated_at": "2026-12-06T00:53:00+00:00",
+      "article_ids": [
+        "0cd5d01f53cdc698e66d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b193a5431b65c6065e03",
+      "title": "New York City activists rally against plan to raze and rebuild public housing",
+      "overview": "Protesters include victims of deadly building collapse in Flatbush, who still need permanent housing Dozens of community activists rallied outside Gracie Mansion, the New York City mayoral residence, on Saturday, decrying the city’s plan to raze and rebuild a Manhattan public housing development. Private developers are set to construct mixed-income units on a parcel where the Fulton and Elliott-Chelsea houses currently stand in Chelsea. Tenants have been promised apartments in the new building. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T00:43:28+00:00",
+      "updated_at": "2026-12-06T00:43:28+00:00",
+      "article_ids": [
+        "76c1dea0b413cd89e248"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-6a36b6cf5b65439dce49",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "overview": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T00:04:01+00:00",
+      "updated_at": "2026-12-06T00:04:01+00:00",
+      "article_ids": [
+        "13127682118e419e101e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4845a0e45710bf4c2a50",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "overview": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-05T22:59:01+00:00",
+      "updated_at": "2026-12-05T22:59:01+00:00",
+      "article_ids": [
+        "9bb6beb555fd220fefce"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b33e7cf8c8b71bdb001d",
+      "title": "Wozu \"Wetten, dass..?\"? Warum wir am Samstag die Kaulitz-Brüder anschauen – oder nicht",
+      "overview": "Zwischen Kindheitserinnerung, Fremdscham und Kaulitz-Vorfreude: Warum die Rückkehr der großen Samstagabendshow in der Redaktion sehr unterschiedliche Gefühle auslöst",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-04T06:30:18+00:00",
+      "updated_at": "2026-12-05T22:57:15+00:00",
+      "article_ids": [
+        "0202bab281f689638c1e",
+        "c52f8b066506c91397ca"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "brüder",
+        "dass",
+        "kaulitz",
+        "nicht",
+        "wetten"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c39450692c065ca1a021",
+      "title": "Gemälde von TV-Maler Bob Ross für 413.000 Euro in München versteigert",
+      "overview": "Das Bild „Mountain Splendor“ zeigt eine idealisierte Landschaft in sanften Farben – für viele gilt Ross, der 1995 starb, als Ikone der Popkultur",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-05T18:40:08+00:00",
+      "updated_at": "2026-12-05T22:49:00+00:00",
+      "article_ids": [
+        "f465903f9e708bd25881",
+        "3e3cee5193b0b3926123"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "bob",
+        "gemälde",
+        "maler",
+        "ross",
+        "versteigert"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e460bffcc627e8c3c76f",
+      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "overview": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely beaten in a subway train on his way home from work. “His life was not cheap. Our lives are not cheap,” Susan Zhuang, a New York City council member, who organized the rally and march, said in a statement. Noting that she, like Liang, is a Chinese immigrant, Zhuang said the city failed him, and cal",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-05T22:36:01+00:00",
+      "updated_at": "2026-12-05T22:36:01+00:00",
+      "article_ids": [
+        "644d065a005bd5eee645"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-81ae44ea59d6dd359439",
+      "title": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+      "overview": "Shores breaks 1-1 deadlock in the 73rd minute Ashley Sanchez adds third in 3-1 win over Mexico US finish with 10 after Claire Hutton injury Evelyn Shores scored the go-ahead goal in the 73rd minute as the United States beat Mexico 3-1 to finish third at the Concacaf W Championship on Saturday. Rose Lavelle and Ashley Sanchez also scored for the US, who have won the tournament nine times. The Americans fell into the third-place match after a surprise 1-0 defeat by Jamaica in the semi-finals. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-05T22:28:32+00:00",
+      "updated_at": "2026-12-05T22:28:32+00:00",
+      "article_ids": [
+        "35475fc1f79df17858d1"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-2f759a72dab7105ad44b",
+      "title": "Mord an Manager: Mangione-Anwälte für maximal 25 Jahre Haft",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-05T22:21:24+00:00",
+      "updated_at": "2026-12-05T22:21:24+00:00",
+      "article_ids": [
+        "29109e100d432472bd89"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-d61821e2ac1925577661",
       "title": "Kritik an russischen Angriffen auf zivile Ziele",
@@ -27734,42 +28197,6 @@
       "ai": null
     },
     {
-      "id": "story-c39450692c065ca1a021",
-      "title": "Gemälde von TV-Maler Bob Ross für 413.000 Euro in München versteigert",
-      "overview": "Das Bild „Mountain Splendor“ zeigt eine idealisierte Landschaft in sanften Farben – für viele gilt Ross, der 1995 starb, als Ikone der Popkultur",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-05T18:40:08+00:00",
-      "updated_at": "2026-12-05T18:40:08+00:00",
-      "article_ids": [
-        "f465903f9e708bd25881"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
       "id": "story-b58572e2aa17a866512f",
       "title": "Eingebürgerte Potapova trat in Moskau an, ÖTV muss sich für Aussprache offenbar gedulden",
       "overview": "Verbandschef Grasl sieht Moskau-Match nicht als weiteren Affront, Potapovas Manager mahnte den ÖTV laut einem Presse-Bericht zu Geduld",
@@ -28675,6 +29102,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-1fa87bff69ff2436014a",
+      "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
+      "overview": "Secretary of state issued decision day after a ruling affirmed he could determine Ericka Lomick’s eligibility A Texas Democrat elected to the state’s house of representatives has been declared ineligible to serve by the top state elections official due to past felony convictions. Texas’s secretary of state, Robert S Howden, issued the decision one day after the state supreme court ruled that he had the authority to determine whether Ericka Lomick was eligible to serve after winning during the 3 November midterm elections. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-05T16:22:27+00:00",
+      "updated_at": "2026-12-05T16:22:27+00:00",
+      "article_ids": [
+        "8d38f6f42740b660c002"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -44869,42 +45332,6 @@
       "updated_at": "2026-12-04T06:55:59+00:00",
       "article_ids": [
         "8c36b3252a42afd4767c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b33e7cf8c8b71bdb001d",
-      "title": "Wozu \"Wetten, dass..?\"? Warum wir am Samstag die Kaulitz-Brüder anschauen – oder nicht",
-      "overview": "Zwischen Kindheitserinnerung, Fremdscham und Kaulitz-Vorfreude: Warum die Rückkehr der großen Samstagabendshow in der Redaktion sehr unterschiedliche Gefühle auslöst",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-04T06:30:18+00:00",
-      "updated_at": "2026-12-04T06:30:18+00:00",
-      "article_ids": [
-        "0202bab281f689638c1e"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -77918,474 +78345,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-98b287a995aed6b37d63",
-      "title": "Kinder im Transportrad: Unverantwortlich oder sicher?",
-      "overview": "Nicht das Transportrad ist das Problem, sondern die Verkehrsinfrastruktur",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T14:00:00+00:00",
-      "updated_at": "2026-11-30T14:00:00+00:00",
-      "article_ids": [
-        "7ca04b1e2e9328bbe360"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ed237be521524da535f9",
-      "title": "Prozess gegen drei junge Brüder, die Vater als Prügler verleumdeten",
-      "overview": "Um abends länger fortbleiben zu können, riefen amtsbekannte Jugendliche den Polizeinotruf und schwärzten den Vater zu Unrecht an",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:59:35+00:00",
-      "updated_at": "2026-11-30T13:59:35+00:00",
-      "article_ids": [
-        "7e6185681c2e779f3df3"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-2d6143dbd5423eef592f",
-      "title": "UK ministers rule out ban on bosses having sex with staff aged 16 and 17",
-      "overview": "Exclusive: Ministry of Justice rejects call to extend ‘positions of trust’ rules to employers and managers UK politics live – latest updates A call for a ban on employers and managers having sex with staff aged 16 or 17 has been rejected by the government. Darren Jones, who served as Keir Starmer’s chief secretary, wants ministers to use secondary legislation to protect young staff from exploitation at work. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:59:16+00:00",
-      "updated_at": "2026-11-30T13:59:16+00:00",
-      "article_ids": [
-        "05a34b2f280599e19881"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-43b4b762a2c2608e9790",
-      "title": "Sternekoch Juan Amador – ein Nachruf in drei Gängen",
-      "overview": "Am Sonntag ist der deutsche Spitzenkoch überraschend gestorben. Vor allem über seine Signature Dishes wird er vielen noch lange im Gedächtnis bleiben",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:52:27+00:00",
-      "updated_at": "2026-11-30T13:52:27+00:00",
-      "article_ids": [
-        "93276222454a3dd3a50e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b1c65787a479840e09ef",
-      "title": "Andy Burnham breaks silence as Lee Anderson calls Huw Edwards 'deranged pervert'",
-      "overview": "Andy Burnham has urged Channel 4 to reflect on its Huw Edwards documentary, as Lee Anderson branded the disgraced newsreader a 'deranged pervert'.",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:38:00+00:00",
-      "updated_at": "2026-11-30T13:38:00+00:00",
-      "article_ids": [
-        "bffc84715f8b6a93aa4e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-04d035ce6530f5b88dfe",
-      "title": "\"Vermehrte Beschwerden\": Wettbewerbshüter warnen Punschstandler vor Preisabsprachen",
-      "overview": "Es seien Hinweise eingegangen, sagt die Wettbewerbsbehörde – und warnt, dass dies illegal sei. Auch Mindestpreisvorgaben durch Marktbetreiber dürften ein Problem sein",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:31:52+00:00",
-      "updated_at": "2026-11-30T13:31:52+00:00",
-      "article_ids": [
-        "0fb9ccdd9cb1e583a98d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-f94be4081ac494a51bd2",
-      "title": "Pariser Berufungsgericht spricht Ex-Präsident Sarkozy schuldig",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:30:52+00:00",
-      "updated_at": "2026-11-30T13:30:52+00:00",
-      "article_ids": [
-        "86b84df6a507b5402299"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-eb9f418804fe2b2d6f2f",
-      "title": "Sinkende Ölpreise und Tankrabatt: Deutsche Inflationsrate sinkt auf 2,6 Prozent",
-      "overview": "Waren und Dienstleistungen verteuerten sich im Vergleich zum Vorjahresmonat um 2,6 Prozent. Energie bleibt der größte Preistreiber",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:23:48+00:00",
-      "updated_at": "2026-11-30T13:23:48+00:00",
-      "article_ids": [
-        "61b08c7d17e44f53b345"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-799870f6b1fa0b9cb0b5",
-      "title": "Nach umstrittenem Schwenk: Konservativer Kristersson als Schwedens Premier wiedergewählt",
-      "overview": "Die liberale Zentrumspartei hatte zuletzt das Lager gewechselt und damit eine Mitte-rechts-Regierung ermöglicht. Diese bleibt aber von den rechten Schwedendemokraten abhängig",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:15:11+00:00",
-      "updated_at": "2026-11-30T13:15:11+00:00",
-      "article_ids": [
-        "4e25c5576db16a18c24b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a6a1ddda7fa5f549c0c7",
-      "title": "British army given another £2.2bn for troubled Ajax programme",
-      "overview": "Extra cash will help bring long-delayed armoured vehicle into service after report finds noise concerns went unheeded Britain’s troubled Ajax armoured vehicle programme has been handed an extra £2.2bn after a Ministry of Defence review concluded that soldiers’ concerns about noise levels went unheeded. The manufacturing programme, initially budgeted at £6.3bn, is nine years late but still necessary, according to Luke Pollard, a junior defence minister. However, he told MPs that extra funding was needed to bring Ajax into service. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:11:29+00:00",
-      "updated_at": "2026-11-30T13:11:29+00:00",
-      "article_ids": [
-        "4c20711529c68d4b26df"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b2e72d4b8665006f3bd3",
-      "title": "Neos wollen bei Scheitern von Kopftuchverbot alle religiösen Kopfbedeckungen verbieten",
-      "overview": "Die Neos schlagen ein Verbot für alle unter 14-Jährigen vor, falls der Verfassungsgerichtshof die aktuelle Regelung aufhebt. Die ÖVP reagiert ablehnend",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:10:08+00:00",
-      "updated_at": "2026-11-30T13:10:08+00:00",
-      "article_ids": [
-        "9a37cdcafad16c0e8d9e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a8b42215d8a5be048fc3",
-      "title": "RTL-Deutschland-Chef schließt weiteren Stellenabbau nicht aus, aber \"kein Kahlschlag\"",
-      "overview": "Schmitter: \"Wir müssen uns in den nächsten Jahren weiter permanent verändern\"",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:07:44+00:00",
-      "updated_at": "2026-11-30T13:07:44+00:00",
-      "article_ids": [
-        "02c611fd6dbbbc10e0ce"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-5659b7f5aacf5ee18d30",
-      "title": "Los Angeles’s divisive plan to return a historic landmark to an urban jewel",
-      "overview": "Project to curb crime and safety concerns with 8ft metal fence around MacArthur Park has spurred mixed opinions An 8ft metal fence is being constructed around Los Angeles’s beleaguered MacArthur Park, the latest effort from city officials to reel in substance use and violent crime at the historic site, even as the plan divides residents. In MacArthur Park’s heyday, a period that spanned the late 19th century through the mid-20th century, the space was thought of as an urban jewel, boasting a scenic lake with a fountain, in Westlake, a neighbourhood west of the city’s downtown. Continue reading",
-      "title_kind": "source_headline",
-      "first_published": "2026-11-30T13:00:54+00:00",
-      "updated_at": "2026-11-30T13:00:54+00:00",
-      "article_ids": [
-        "511b589c8b66aefee185"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -78510,20 +78469,20 @@
   "markets": [],
   "status": {
     "state": "ok",
-    "attempted_at": "2026-12-05T22:21:33.427464+00:00",
-    "last_success_at": "2026-12-05T22:21:33.427464+00:00",
+    "attempted_at": "2026-12-06T04:00:19.528543+00:00",
+    "last_success_at": "2026-12-06T04:00:19.528543+00:00",
     "errors": [],
     "source_results": {
-      "bbc-world": "24 entries",
+      "bbc-world": "23 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
       "bbc-business": "40 entries",
-      "orf": "20 entries",
-      "standard": "157 entries",
+      "orf": "22 entries",
+      "standard": "154 entries",
       "bbc-uk-politics": "36 entries",
-      "sky-uk-politics": "not modified",
+      "sky-uk-politics": "9 entries",
       "guardian-uk-politics": "19 entries",
-      "telegraph": "29 entries",
+      "telegraph": "not modified",
       "express-uk-politics": "10 entries",
       "telegraph-uk-politics": "not modified"
     },
