@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-06T21:56:37.645740+00:00",
+  "generated_at": "2026-12-07T03:34:44.282886+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -179,6 +179,441 @@
   ],
   "articles": [
     {
+      "id": "c35d7c9b1b8e432c86a3",
+      "source_id": "bbc-world",
+      "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_campaign=rss&at_medium=RSS",
+      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "published_at": "2026-12-07T03:29:55+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "4d0b31fe7bbc4587ce92",
+      "source_id": "guardian-uk-politics",
+      "title": "French out, AI in? What to teach kids in 2026 – podcast",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/07/french-out-ai-in-what-to-teach-kids-in-2026-podcast",
+      "summary": "Education editor, Richard Adams, reports on the government’s proposed changes to the national curriculum in England Rarely can proposed changes to a school curriculum have prompted so much rage. “I choose my words very, very carefully,” said the opposition leader, Kemi Badenoch, at prime minister’s questions on Wednesday, “this isn’t just malign, this is evil.” The Guardian’s education editor, Richard Adams, explains how the Labour government has laid out plans to overhaul what children learn at schools in England, with a heavier emphasis on vocational training. The aim is to tackle the record",
+      "published_at": "2026-12-07T03:00:12+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "Presented by Annie Kelly with Richard Adams; produced by Ruth Abrahams, Ivor Manley, May Robson and Ross Burns; executive producer Sami Kent",
+      "categories": [
+        "Schools",
+        "Education",
+        "AI (artificial intelligence)",
+        "School attendance and absence",
+        "Curriculums",
+        "Vocational education",
+        "Unemployment",
+        "Teaching",
+        "Education policy",
+        "Politics"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "b895efc5a088c8309f41",
+      "source_id": "orf",
+      "title": "Opposition gewinnt Wahl in Nordzypern",
+      "url": "https://orf.at/stories/3450302/",
+      "summary": "",
+      "published_at": "2026-12-07T02:14:49+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "b12f70ea4e7480b68b65",
+      "source_id": "bbc-world",
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_campaign=rss&at_medium=RSS",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "published_at": "2026-12-07T01:35:32+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "0c8f9901c1507a54e6d7",
+      "source_id": "bbc-world",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_campaign=rss&at_medium=RSS",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "published_at": "2026-12-07T01:32:32+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "4278c3695bcb69699fc7",
+      "source_id": "bbc-world",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_campaign=rss&at_medium=RSS",
+      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "published_at": "2026-12-07T01:20:04+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "988d787a8d4e489f5543",
+      "source_id": "fox-politics",
+      "title": "Trump offers immediate federal intervention in NYC following 42-year-old chef's fatal subway beating",
+      "url": "https://www.foxnews.com/politics/trump-offers-immediate-federal-intervention-nyc-following-42-year-old-chefs-fatal-subway-beating",
+      "summary": "President Donald Trump said the federal government is prepared to intervene to reduce crime in New York City, following the death of a 42-year-old Chinese immigrant chef who was fatally beaten on a Brooklyn subway platform. In a post on Truth Social Sunday evening, Trump addressed New York City Mayor Zohran Mamdani, offering immediate federal assistance if requested by the city's leadership. \"The United States Government stands ready, willing, and able to help New York City, its once vaunted Subway System, and every other aspect of Culture in that Great Metropolis, GET RID OF CRIME!\" Trump wro",
+      "published_at": "2026-12-07T01:15:32+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "6e0e0598-c571-59d5-ae63-c58a2630deb0",
+        "fnc",
+        "Fox News",
+        "fox-news/person/donald-trump",
+        "fox-news/person/zohran-mamdani",
+        "fox-news/crime",
+        "fox-news/us/new-york-city",
+        "fox-news/us/crime/homicide",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "710608dedbd33a0b6306",
+      "source_id": "bbc-world",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_campaign=rss&at_medium=RSS",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "published_at": "2026-12-07T00:45:21+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "ad18710cb1f63218ddc0",
+      "source_id": "bbc-world",
+      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_campaign=rss&at_medium=RSS",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "published_at": "2026-12-07T00:28:13+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "d494854f6d2f86e783f3",
+      "source_id": "bbc-world",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_campaign=rss&at_medium=RSS",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "published_at": "2026-12-07T00:05:38+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "e4c281a099ef21ce5e14",
+      "source_id": "bbc-business",
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_campaign=rss&at_medium=RSS",
+      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "published_at": "2026-12-07T00:05:33+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-business",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "40b33ab17791291be96c",
+      "source_id": "guardian-us",
+      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+      "summary": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America. The latest attack on Saturday brings the number of people who have been killed in such boat strikes to at least 248 since the Trump administration began targeting those it calls “narcoterrorists” in September 2025. Continue reading...",
+      "published_at": "2026-12-06T23:24:58+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "Associated Press",
+      "categories": [
+        "US news",
+        "US military",
+        "Caribbean",
+        "Donald Trump",
+        "US foreign policy",
+        "Trump administration"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "f9c8c9fcfd16c2ca1497",
+      "source_id": "guardian-us",
+      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an ",
+      "published_at": "2026-12-06T23:12:36+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "Coral Murphy Marcos and agencies",
+      "categories": [
+        "US news",
+        "US military",
+        "US-Israel war on Iran",
+        "Iran",
+        "Strait of Hormuz",
+        "Middle East and north Africa"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "bf3ca0e206957d7b5284",
+      "source_id": "standard",
+      "title": "Standardrätsel K 11462",
+      "url": "https://www.derstandard.at/story/3000000352415/standardraetsel-k-11462?ref=rss",
+      "summary": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Quizkultur-Rätsel des STANDARD",
+      "published_at": "2026-12-06T23:01:00+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "605d3f675cb1963802aa",
+      "source_id": "bbc-world",
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_campaign=rss&at_medium=RSS",
+      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "published_at": "2026-12-06T22:51:59+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "df51475673b816cdc546",
+      "source_id": "orf",
+      "title": "Le Pen und Meloni suchen Schulterschluss",
+      "url": "https://orf.at/stories/3450272/",
+      "summary": "Die italienische Ministerpräsidentin Giorgia Meloni und die französische rechtspopulistische Politikerin Marine Le Pen haben nach Angaben beider Seiten am Sonntag bei einem Treffen in Rom eine engere Zusammenarbeit ausgelotet. Mit Blick auf die in beiden Ländern für das Jahr 2027 geplanten Wahlen bemühen sich beide nach jahrelangen Spannungen um eine Annäherung, die das politische Kräfteverhältnis in Europa verändern könnte.",
+      "published_at": "2026-12-06T22:51:38+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "a79e1af1c17354b9ad62",
+      "source_id": "fox-politics",
+      "title": "Singham-tied socialist groups protest Schumer as Dem announces retirement",
+      "url": "https://www.foxnews.com/politics/singham-tied-socialist-groups-protest-schumer-dem-announces-retirement",
+      "summary": "Pro-communist groups backed by Neville Roy Singham protested alongside members of the Democratic Socialists of America at Senate Minority Leader Chuck Schumer’s New York office, blasting the longtime Democratic party leader the day before he announced plans to retire. Members of CodePink, The People’s Forum, the Party for Socialism and Liberation, the Democratic Socialists of America and other nonprofit groups rallied in at Schumer's midtown offices, demanding \"HANDS OFF IRAN\" and to \"defund the illegal Iran war.\" The groups are part of a network tied to Singham, a Shanghai-based tech tycoon m",
+      "published_at": "2026-12-06T22:41:15+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "e8a35b61-04d9-5246-a207-e00039ab407a",
+        "fnc",
+        "Fox News",
+        "fox-news/politics",
+        "fox-news/person/chuck-schumer",
+        "fox-news/media/rise-of-socialism",
+        "fox-news/us/congress",
+        "fox-news/world/world-regions/china",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "da08b56ed8b28701cef7",
+      "source_id": "guardian-uk-politics",
+      "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+      "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
+      "summary": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sack Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian analysis reveals more than 100,000 patients are being left in overflow areas every month. Corridor care will be included as a key measure of performance for the first time in the history of the health service, alongside traditional targets such as A&E and cancer-care waits, as part of a series of measu",
+      "published_at": "2026-12-06T22:30:06+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "Andrew Gregory Health editor",
+      "categories": [
+        "NHS",
+        "Hospitals",
+        "Health",
+        "UK news",
+        "Yvette Cooper",
+        "Politics",
+        "Health policy",
+        "Society"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "d3dc20e4811004a29348",
+      "source_id": "express-uk-politics",
+      "title": "NHS bosses given one-month deadline to end ‘degrading’ crisis",
+      "url": "https://www.express.co.uk/news/politics/2272095/nhs-bosses-given-one-month-deadline",
+      "summary": "Yvette Cooper has unveiled a new plan to end the crisis harming families across England",
+      "published_at": "2026-12-06T22:30:00+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "Steph Spyro",
+      "categories": [
+        "Politics",
+        "NHS",
+        "Flu",
+        "Hospital",
+        "Yvette Cooper",
+        "NHS corridor care",
+        "emergency departments",
+        "flu surge"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "b155c98bfcf747bdd9c2",
+      "source_id": "standard",
+      "title": "Real patzt gegen Bilbao, Atletico verliert Elf-Tore-Spektakel in der 99. Minute",
+      "url": "https://www.derstandard.at/story/3000000352904/real-patzt-gegen-bilbao-atletico-verliert-elf-tore-spektakel-in-der-99-minute?ref=rss",
+      "summary": "Betis Sevilla stellte von 0:2 auf 4:2 und drehte dann im Finish einen 4:5-Rückstand",
+      "published_at": "2026-12-06T22:20:07+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "14b858142fd96bb2e100",
+      "source_id": "orf",
+      "title": "Kallas kritisiert Trump und Kushner wegen Putin",
+      "url": "https://orf.at/stories/3450300/",
+      "summary": "",
+      "published_at": "2026-12-06T22:12:13+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "e809073b8bab3ac08ebf",
+      "source_id": "guardian-uk-politics",
+      "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
+      "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
+      "summary": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say on Monday, as Labour and the Conservatives draw battle lines over the issue. The Tory leader’s proposal risks “throwing a hand grenade” into the UK’s relationship with the EU, Hamish Falconer will tell MPs, as the Conservatives attempt to block the government’s recent deal with Brussels. Continue reading...",
+      "published_at": "2026-12-06T22:00:06+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "Kiran Stacey Policy editor",
+      "categories": [
+        "European Union",
+        "Kemi Badenoch",
+        "Good Friday agreement",
+        "Conservatives",
+        "Labour",
+        "Politics",
+        "Northern Ireland",
+        "Europe",
+        "UK news",
+        "World news"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "742542ee625737adf52f",
+      "source_id": "express-uk-politics",
+      "title": "Andy Burnham faces Commons fury over 'surrender' to EU after Brexit betrayal",
+      "url": "https://www.express.co.uk/news/politics/2272046/andy-burnham-faces-commons-fury",
+      "summary": "Andy Burnham will unleash the latest part of his Brexit betrayal in the Commons on Monday",
+      "published_at": "2026-12-06T22:00:00+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "Steph Spyro",
+      "categories": [
+        "Politics",
+        "Brexit News",
+        "European Union",
+        "Andy Burnham",
+        "EU relations",
+        "British sovereignty",
+        "Brexit"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
       "id": "ccdcce633a99b813287a",
       "source_id": "standard",
       "title": "Israel unter Eisenkot: Was sich im Nahen Osten ändern könnte",
@@ -191,6 +626,32 @@
       "categories": [],
       "language": "de",
       "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "4b2e371b226d92a89b70",
+      "source_id": "fox-politics",
+      "title": "The Hitchhiker’s Guide to how Schumer’s retirement is really about Ocasio-Cortez",
+      "url": "https://www.foxnews.com/politics/hitchhikers-guide-how-schumers-retirement-really-about-ocasio-cortez",
+      "summary": "It was said for years that the most dangerous place in Washington was between a television camera and Senate Minority Leader Chuck Schumer, D-N.Y. With the announcement of Schumer’s retirement in 2029, the most dangerous place is now trying to get in the way of a reporter and Rep. Alexandria Ocasio-Cortez, D-N.Y., asking if she’s running for President or Senate. The decision on Sunday was Schumer’s. But the impact is about Ocasio-Cortez. This forces her to make a decision. Does she run to succeed Schumer in the Senate in 2028? Or does she seek the White House? And if Ocasio-Cortez doesn’t run ",
+      "published_at": "2026-12-06T21:50:49+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "d4554969-e667-54e2-88e2-b4c447e2a513",
+        "fnc",
+        "Fox News",
+        "fox-news/us/congress",
+        "fox-news/politics/senate",
+        "fox-news/us/us-regions/northeast/new-york",
+        "fox-news/person/chuck-schumer",
+        "fox-news/person/alexandria-ocasio-cortez",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
       "category": "Politics"
     },
     {
@@ -726,6 +1187,21 @@
       "language": "de",
       "country": "AT",
       "category": "Politics"
+    },
+    {
+      "id": "ca132372b2baa50f0046",
+      "source_id": "bbc-business",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_campaign=rss&at_medium=RSS",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "published_at": "2026-12-06T18:46:09+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-business",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
     },
     {
       "id": "42d02743c062021491dd",
@@ -2331,6 +2807,21 @@
       "category": "World"
     },
     {
+      "id": "c12722e0d45511b3cddf",
+      "source_id": "bbc-world",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_campaign=rss&at_medium=RSS",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet.",
+      "published_at": "2026-12-06T12:09:25+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
       "id": "87cecbf503dfcf1e4852",
       "source_id": "standard",
       "title": "Österreichs Frauenfußball verdient mehr Aufmerksamkeit",
@@ -3522,6 +4013,21 @@
       "category": "Politics"
     },
     {
+      "id": "41e23ba4cd06e92fa6f9",
+      "source_id": "standard",
+      "title": "Proteste in New York nach Tötung von chinesischem Migranten in U-Bahn",
+      "url": "https://www.derstandard.at/story/3000000352805/proteste-in-new-york-nach-t246tung-von-chinesischem-migranten-in-u-bahn?ref=rss",
+      "summary": "Tausende Menschen gingen in New York City auf die Straße, um auf die Diskriminierung von Menschen asiatischer Herkunft aufmerksam zu machen",
+      "published_at": "2026-12-06T07:04:36+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
       "id": "e7465ccf6fc821438e72",
       "source_id": "fox-politics",
       "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
@@ -4132,6 +4638,21 @@
       "language": "en",
       "country": "US",
       "category": "Politics"
+    },
+    {
+      "id": "8308532297f19c5d2cf8",
+      "source_id": "bbc-world",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_campaign=rss&at_medium=RSS",
+      "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+      "published_at": "2026-12-06T00:28:18+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
     },
     {
       "id": "13127682118e419e101e",
@@ -12879,6 +13400,21 @@
       ],
       "language": "en",
       "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "ae041fab04cab1663fb3",
+      "source_id": "standard",
+      "title": "Umgang mit spürbaren Extrasystolen im Alltag – eure Erfahrungen?",
+      "url": "https://www.derstandard.at/story/3000000352220/umgang-mit-spuerbaren-extrasystolen-im-alltag-eure-erfahrungen?ref=rss",
+      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "published_at": "2026-12-04T10:00:00+00:00",
+      "fetched_at": "2026-12-07T03:34:44.282886+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
       "category": "Politics"
     },
     {
@@ -26322,474 +26858,844 @@
       "language": "de",
       "country": "AT",
       "category": "Politics"
-    },
-    {
-      "id": "15947c9bea48fc012ade",
-      "source_id": "standard",
-      "title": "Penis als Ausdruck der Nation: Italien hat den \"David\", Österreich Zumpferl",
-      "url": "https://www.derstandard.at/story/3000000351956/penis-als-ausdruck-der-nation-italien-hat-den-david-oesterreich-zumpferl?ref=rss",
-      "summary": "Netflix muss wegen \"Verletzung der italienischen Identität\" nach einem Penis-Witz Strafe zahlen. Hierzulande ist man da gelassener",
-      "published_at": "2026-12-01T12:32:18+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "a24d18bfd2c3c8192d85",
-      "source_id": "standard",
-      "title": "Extremer November: Heftigster Schneefall seit 40 Jahren in Wien, minus 16,2 Grad in Galtür",
-      "url": "https://www.derstandard.at/story/3000000352002/extremer-november-heftigster-schneefall-seit-40-jahren-in-wien-minus-162-grad-in-galtuer?ref=rss",
-      "summary": "In Österreich war der vergangene November überdurchschnittlich kalt und schneereich, aber das Niederschlagsdefizit bleibt",
-      "published_at": "2026-12-01T12:30:55+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "98d694cf2b2e6325f83b",
-      "source_id": "guardian-us",
-      "title": "It’s time for Democrats to fight dirty | Mehdi Hasan",
-      "url": "https://www.theguardian.com/global/2026/nov/30/its-time-to-fight-dirty",
-      "summary": "Democrats need to prepare an ambitious plan to dismantle the Republicans’ entrenched minority rule Welcome back to How We Win, a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Mehdi Hasan, Guardian US columnist and editor-in-chief of Zeteo. Fresh from a historic victory in the midterms, Democrats have to decide what to do with their whopping gains in both chambers of Congress. Democrats cannot afford to think only about how to confront Trump over the next two years. They should also think about what comes after him. Continue reading...",
-      "published_at": "2026-12-01T12:00:52+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "Mehdi Hasan",
-      "categories": [
-        "Democrats",
-        "US politics",
-        "US news",
-        "US Congress",
-        "Donald Trump",
-        "Trump administration"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "7454af521e60a89c7786",
-      "source_id": "standard",
-      "title": "Was man bei einer Scheidung von Business-Deals lernen kann",
-      "url": "https://www.derstandard.at/story/3000000351717/was-man-bei-einer-scheidung-von-business-deals-lernen-kann?ref=rss",
-      "summary": "Wer bei der Trennung von Wut und Kränkung geleitet wird, riskiert schlechte Entscheidungen, gerade wenn es um Geld, Immobilien und Kinder geht",
-      "published_at": "2026-12-01T12:00:00+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "1190f3279dcb4d0e1858",
-      "source_id": "bbc-uk-politics",
-      "title": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
-      "url": "https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_campaign=rss&at_medium=RSS",
-      "summary": "Channel 4 has defended the film, which follows the ex-BBC newsreader after his conviction, in the wake of criticism from victims' charities.",
-      "published_at": "2026-12-01T11:49:06+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk-politics",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "6f5e9d8707e90fc134aa",
-      "source_id": "standard",
-      "title": "Bon Jovi gastieren im Juni 2027 im Ernst-Happel-Stadion in Wien",
-      "url": "https://www.derstandard.at/story/3000000352007/bon-jovi-gastieren-im-juni-2027-im-ernst-happel-stadion-in-wien?ref=rss",
-      "summary": "Mit der \"The Forever Tour\" kehrt die US-Gruppe zurück nach Österreich",
-      "published_at": "2026-12-01T11:43:36+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "1f8d95c92f7bc764ff09",
-      "source_id": "standard",
-      "title": "Vorwurf der üblen Nachrede: Stadt Leipzig zeigt Bill Kaulitz an",
-      "url": "https://www.derstandard.at/story/3000000352010/vorwurf-der-252blen-nachrede-stadt-leipzig-zeigt-bill-kaulitz-an?ref=rss",
-      "summary": "Der Sänger hatte bei einem Auftritt Mitte November einen Sachbearbeiter des Ordnungsamts namentlich genannt. Zuvor war bei einem Konzert die Pyrotechnik teilweise untersagt worden",
-      "published_at": "2026-12-01T11:42:10+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "dcf4db9577517af5f66a",
-      "source_id": "standard",
-      "title": "Kultur-Kürzungen – Wiener Klein- und Mittelbühnen protestieren",
-      "url": "https://www.derstandard.at/story/3000000351997/kultur-k252rzungen-wiener-klein-und-mittelb252hnen-protestieren?ref=rss",
-      "summary": "In der Plattform PAKT Wien vertretene 17 Häuser beklagen Förderkürzungen von bis zu 10,2 Prozent – \"Der Spielbetrieb muss ab 2027 eingeschränkt stattfinden\"",
-      "published_at": "2026-12-01T11:33:29+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "16ab343ee248fc50c92f",
-      "source_id": "standard",
-      "title": "Kein Kopftuch: 22-Jähriger bedrohte Mutter in Wien mit dem Umbringen",
-      "url": "https://www.derstandard.at/story/3000000352005/kein-kopftuch-afghane-bedrohte-mutter-mit-dem-umbringen?ref=rss",
-      "summary": "Der Mann soll seine 40-jährige Mutter mit dem Umbringen gedroht haben, sollte sie \"noch einmal ohne Kopftuch aus dem Haus gehen\"",
-      "published_at": "2026-12-01T11:31:48+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "2e41fdb6fc4425fdea04",
-      "source_id": "standard",
-      "title": "Rechnungshof kritisiert Sanierungskosten des Theaters an der Wien",
-      "url": "https://www.derstandard.at/story/3000000351990/rechnungshof-kritisiert-sanierungskosten-des-theaters-an-der-wien?ref=rss",
-      "summary": "Rohbericht ortet laut \"Kurier\" Defizite in Vorbereitung und Planung, die Kosten seien von 55,55 Millionen Euro auf fast 100 Millionen Euro gestiegen",
-      "published_at": "2026-12-01T11:23:43+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "5c032f152208e85c57bd",
-      "source_id": "bbc-world",
-      "title": "French mother sentenced to 16 years for role as IS propagandist",
-      "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_campaign=rss&at_medium=RSS",
-      "summary": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
-      "published_at": "2026-12-01T11:16:35+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "6cbdbbc429b0f2a2b09b",
-      "source_id": "standard",
-      "title": "Shoppen oder Sparen: Wofür Beschäftigte ihr Weihnachtsgeld ausgeben",
-      "url": "https://www.derstandard.at/story/3000000351977/shoppen-oder-sparen-wofuer-beschaeftigte-ihr-weihnachtsgeld-ausgeben?ref=rss",
-      "summary": "Laut einer neuen Umfrage wollen mehr als die Hälfte die zusätzliche Summe am Konto sparen. Männer investieren das Geld deutlich häufiger als Frauen",
-      "published_at": "2026-12-01T11:08:17+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "f81e096879d9bf1852ac",
-      "source_id": "guardian-us",
-      "title": "Israel attacked the hospital in Gaza where I volunteered. I mourn my dead colleague | Christos Georgalas",
-      "url": "https://www.theguardian.com/world/commentisfree/2026/dec/01/israel-gaza-hospital-attack-mourn-dead-colleague",
-      "summary": "One day before my deployment, I was denied entry. Did that denial save my life? A buzz on my phone at 12.30am Gaza/Athens time on 12 November. I wake up and look at the screen. Two photos, side by side on my WhatsApp. In the first, Dr Rizk Abu Shaaira and I stand outside the operating room in our surgical scrubs, smiling, his hand resting warmly on my shoulder. In the second, three healthcare workers are dragging his body across the floor. The front of the face is unmistakably him, frozen in an unfathomable expression. The back of his head is gone. I cannot process that this is the same person",
-      "published_at": "2026-12-01T11:00:52+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "Christos Georgalas",
-      "categories": [
-        "Israel",
-        "Gaza",
-        "Middle East and north Africa",
-        "Palestine",
-        "World news",
-        "Books",
-        "Israel-Gaza war"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "e46eb76d33ddd3e58c81",
-      "source_id": "standard",
-      "title": "Festgenommener kündigte Selbstmordattentat in Trier an",
-      "url": "https://www.derstandard.at/story/3000000351994/terrorverdacht-steht-nach-gef228hrdungslage-in-trier-im-raum?ref=rss",
-      "summary": "Im Zentrum der Ermittlungen steht ein 22 Jahre alter Jordanier. Während der Gefährdungslage war der Weihnachtsmarkt vorübergehend geschlossen worden",
-      "published_at": "2026-12-01T11:00:10+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "113b63226f6c2c0c7bd7",
-      "source_id": "standard",
-      "title": "Sanierungskredit: So wird die Bank für Senioren nicht zum Hindernis",
-      "url": "https://www.derstandard.at/story/3000000351832/sanierungskredit-so-wird-die-bank-fuer-senioren-nicht-zum-hindernis?ref=rss",
-      "summary": "Der Bund gewährt wieder Förderungen. Wer zusätzlich einen Kredit braucht, bekommt es aber oft mit Altersdiskriminierung zu tun, weiß ein Experte",
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "22c596584caac81453d4",
-      "source_id": "standard",
-      "title": "\"Tschikweiber\": Aus der Fabrik raus, heim und \"wieder oarbeiten, oarbeiten\"",
-      "url": "https://www.derstandard.at/story/3000000350772/tschikweiber-aus-der-fabrik-raus-heim-und-wieder-oarbeiten-oarbeiten?ref=rss",
-      "summary": "Bis 1940 arbeiten in Hallein hunderte Frauen in der Tabakfabrik. Mit ihrem Einkommen sichern sie ihren Familien das Überleben",
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "5e3e14c67e86e2328e38",
-      "source_id": "standard",
-      "title": "Wie gehen Sie heute mit dem Thema HIV um?",
-      "url": "https://www.derstandard.at/story/3000000351933/wie-gehen-sie-heute-mit-dem-thema-hiv-um?ref=rss",
-      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
-      "published_at": "2026-12-01T11:00:00+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "57e2ed6c30aeccf82b75",
-      "source_id": "standard",
-      "title": "Eisenkot kommt Regierungsbildung näher",
-      "url": "https://www.derstandard.at/story/3000000351991/eisenkot-sprach-mit-trump-ueber-sicherheit-im-nahen-osten?ref=rss",
-      "summary": "Eisenkots Mitte-Rechts-Partei Yashar schloss am Dienstag ein Koalitionsabkommen mit der zentristischen Partei \"Together\". Zudem telefonierte er mit US-Präsident Donald Trump",
-      "published_at": "2026-12-01T10:56:32+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "dd7f1990a9d877b7dbc5",
-      "source_id": "bbc-uk-politics",
-      "title": "Emergency alerts to mobiles should be sent in English first, PM indicates",
-      "url": "https://www.bbc.co.uk/news/articles/c6jeqkq7jxx7o?at_campaign=rss&at_medium=RSS",
-      "summary": "Andy Burnham will \"look again\" at which language should be prioritised in Wales during a UK emergency.",
-      "published_at": "2026-12-01T10:52:51+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk-politics",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "6d84e233242168c6860f",
-      "source_id": "standard",
-      "title": "Wie Österreichs neuer Supercomputer die Forschung beschleunigt",
-      "url": "https://www.derstandard.at/story/3000000351448/wie-oesterreichs-neuer-supercomputer-die-forschung-beschleunigt?ref=rss",
-      "summary": "Musica, Österreichs neuer Supercomputer für wissenschaftliche Anwendungen ist vielseitig, resilient und energieeffizient. Seit Montag ist ein Quantencomputer angedockt",
-      "published_at": "2026-12-01T10:51:47+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "d99272e8432fce1419b0",
-      "source_id": "guardian-uk-politics",
-      "title": "Your Party polls members on rebrand as The Alternative",
-      "url": "https://www.theguardian.com/politics/2026/dec/01/your-party-members-vote-rebrand-the-alternative",
-      "summary": "Members asked to vote on potential changes including new name and move from collective leadership to elected leader Your Party, the troubled leftwing group set up by Jeremy Corbyn and Zarah Sultana, is consulting members on a potential organisational overhaul and relaunch, including the idea of renaming it as The Alternative. Members are being asked to vote on a series of potential changes under the banner of “a new chapter”, including the possibility of moving from a collective leadership to a single elected leader and an executive, described as “a changed structure for maximum impact”. Conti",
-      "published_at": "2026-12-01T10:50:59+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "Peter Walker Senior political correspondent",
-      "categories": [
-        "Your Party",
-        "Jeremy Corbyn",
-        "Zarah Sultana",
-        "Politics",
-        "UK news"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "c402b64afaafceb0f098",
-      "source_id": "standard",
-      "title": "Rechtes Portal \"Exxpress\" schrieb 2025 knapp 2,6 Millionen Euro Verlust",
-      "url": "https://www.derstandard.at/story/3000000351962/rechtes-portal-exxpress-schrieb-2025-knapp-26-millionen-euro-verlust?ref=rss",
-      "summary": "In der Bilanz haben sich nach fünf Jahren mittlerweile 9,5 Millionen Euro Verlust angehäuft",
-      "published_at": "2026-12-01T10:50:30+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "4716451af38a2f9bada9",
-      "source_id": "bbc-business",
-      "title": "Thames Water's lenders submit last ditch rescue plan",
-      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_campaign=rss&at_medium=RSS",
-      "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-      "published_at": "2026-12-01T10:46:08+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "bbc-business",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "e569c820dfc94ad0736d",
-      "source_id": "standard",
-      "title": "Klirrende Kälte in kommenden Tagen erwartet",
-      "url": "https://www.derstandard.at/story/3000000351976/klirrende-kaelte-in-kommenden-tagen-erwartet?ref=rss",
-      "summary": "Die Tiefstwerte werden in mehreren Landeshauptstädten unter minus zehn Grad fallen. Die Kälte sorgt auch für eine Zunahme an Frostschäden bei Wasserleitungen",
-      "published_at": "2026-12-01T10:36:19+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "65bc9e1abceaa76463a4",
-      "source_id": "standard",
-      "title": "Viel Aufregung um reichlich wenig: KI findet theoretische Schwächen bei Verschlüsselung",
-      "url": "https://www.derstandard.at/story/3000000351972/viel-aufregung-um-reichlich-wenig-ki-findet-theoretische-schwaechen-bei-verschluesselung?ref=rss",
-      "summary": "Nach ausführlichen Spekulationen im Vorfeld stellt sich eine aktuelle Entdeckung von Anthropic zu Post-Quanten-Verschlüsselung als kein Anlass zur Sorge heraus.",
-      "published_at": "2026-12-01T10:35:56+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "1eec6c3b772affc4e313",
-      "source_id": "guardian-uk-politics",
-      "title": "I doubt Labour’s immigration crackdown sits easily with Andy Burnham. There’s still time for him to see sense | Nicola Sturgeon",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/01/labour-immigration-refugees-asylum-andy-burnham-nicola-sturgeon",
-      "summary": "The PM must abandon these plans and build a system driven by humanitarian principles, rather than the toxic rhetoric of Nigel Farage Nicola Sturgeon is the chair of the board of trustees for Safe Passage International and the former first minister of Scotland As the former first minister of Scotland, I understand the competing demands that ministers face, and how difficult it can be to strike the right policy balance – particularly on issues that have become publicly contentious. However, I firmly believe that the UK government’s approach on earned settlement – the length of time someone must ",
-      "published_at": "2026-12-01T10:22:48+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "Nicola Sturgeon",
-      "categories": [
-        "Immigration and asylum",
-        "Refugees",
-        "Andy Burnham",
-        "Nicola Sturgeon",
-        "Politics",
-        "Labour",
-        "UK news",
-        "Shabana Mahmood"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "c340fa0fa7aba4650643",
-      "source_id": "standard",
-      "title": "So sieht Österreich 2026 fern: Die TV-Marktanteile bis Ende November",
-      "url": "https://www.derstandard.at/story/3000000351958/so-sieht-oesterreich-2026-fern-die-tv-marktanteile-bis-ende-november?ref=rss",
-      "summary": "Gesamtmarkt im Überblick: Etat hat den Stand der ersten elf Monate vor \"Wetten, dass...? mit den Kaulitz-Brüdern und dem Weihnachtsprogramm",
-      "published_at": "2026-12-01T10:19:10+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "e6e427376b919696ee3e",
-      "source_id": "standard",
-      "title": "EU-Kommission schlägt neue Regeln für Influencer vor – worum geht's?",
-      "url": "https://www.derstandard.at/story/3000000351698/eu-kommission-schlaegt-neue-regeln-fuer-influencer-vor-worum-gehts?ref=rss",
-      "summary": "Influencer prägen Kaufentscheidungen und Meinungen. Die EU-Kommission will nun die Regeln für Werbung verschärfen. Gleichzeitig verlangen Gerichte bei großer Reichweite immer öfter journalistische Standards",
-      "published_at": "2026-12-01T10:00:00+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "5ffeb1910529a1d0c745",
-      "source_id": "standard",
-      "title": "Uno-Menschenrechtsbüro wirft Israel im Libanon Kriegsverbrechen vor",
-      "url": "https://www.derstandard.at/story/3000000351961/uno-menschenrechtsb252ro-wirft-israel-im-libanon-kriegsverbrechen-vor?ref=rss",
-      "summary": "Experten sehen Verbrechen gegen die Menschlichkeit. Uno-Hochkommissar Volker Türk beklagt mangelnde Rechenschaft",
-      "published_at": "2026-12-01T09:52:34+00:00",
-      "fetched_at": "2026-12-02T04:37:27.449036+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
     }
   ],
   "stories": [
+    {
+      "id": "story-33910c6110c3c71a698e",
+      "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+      "overview": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T03:29:55+00:00",
+      "updated_at": "2026-12-07T03:29:55+00:00",
+      "article_ids": [
+        "c35d7c9b1b8e432c86a3"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-bba69606ca36530bb001",
+      "title": "French out, AI in? What to teach kids in 2026 – podcast",
+      "overview": "Education editor, Richard Adams, reports on the government’s proposed changes to the national curriculum in England Rarely can proposed changes to a school curriculum have prompted so much rage. “I choose my words very, very carefully,” said the opposition leader, Kemi Badenoch, at prime minister’s questions on Wednesday, “this isn’t just malign, this is evil.” The Guardian’s education editor, Richard Adams, explains how the Labour government has laid out plans to overhaul what children learn at schools in England, with a heavier emphasis on vocational training. The aim is to tackle the record",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T03:00:12+00:00",
+      "updated_at": "2026-12-07T03:00:12+00:00",
+      "article_ids": [
+        "4d0b31fe7bbc4587ce92"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5ffd207e69600ca8232a",
+      "title": "Opposition gewinnt Wahl in Nordzypern",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T02:14:49+00:00",
+      "updated_at": "2026-12-07T02:14:49+00:00",
+      "article_ids": [
+        "b895efc5a088c8309f41"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-727d757678fa1c3afc01",
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "overview": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T01:35:32+00:00",
+      "updated_at": "2026-12-07T01:35:32+00:00",
+      "article_ids": [
+        "b12f70ea4e7480b68b65"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-aa1f91ddf5cec04ba5dc",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "overview": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T01:32:32+00:00",
+      "updated_at": "2026-12-07T01:32:32+00:00",
+      "article_ids": [
+        "0c8f9901c1507a54e6d7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5ed1a1d1825dcb90ca2e",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "overview": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T01:20:04+00:00",
+      "updated_at": "2026-12-07T01:20:04+00:00",
+      "article_ids": [
+        "4278c3695bcb69699fc7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-3d019ec4e0e2d07ca220",
+      "title": "Trump offers immediate federal intervention in NYC following 42-year-old chef's fatal subway beating",
+      "overview": "President Donald Trump said the federal government is prepared to intervene to reduce crime in New York City, following the death of a 42-year-old Chinese immigrant chef who was fatally beaten on a Brooklyn subway platform. In a post on Truth Social Sunday evening, Trump addressed New York City Mayor Zohran Mamdani, offering immediate federal assistance if requested by the city's leadership. \"The United States Government stands ready, willing, and able to help New York City, its once vaunted Subway System, and every other aspect of Culture in that Great Metropolis, GET RID OF CRIME!\" Trump wro",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T01:15:32+00:00",
+      "updated_at": "2026-12-07T01:15:32+00:00",
+      "article_ids": [
+        "988d787a8d4e489f5543"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-261b0a8a4f51502a98e6",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "overview": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T00:45:21+00:00",
+      "updated_at": "2026-12-07T00:45:21+00:00",
+      "article_ids": [
+        "710608dedbd33a0b6306"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5db4e2dc8f9eb7743dc0",
+      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "overview": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T00:28:13+00:00",
+      "updated_at": "2026-12-07T00:28:13+00:00",
+      "article_ids": [
+        "ad18710cb1f63218ddc0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-807aecc28802cb2aab66",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "overview": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T00:05:38+00:00",
+      "updated_at": "2026-12-07T00:05:38+00:00",
+      "article_ids": [
+        "d494854f6d2f86e783f3"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5afe61401689d47e6c4b",
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "overview": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-07T00:05:33+00:00",
+      "updated_at": "2026-12-07T00:05:33+00:00",
+      "article_ids": [
+        "e4c281a099ef21ce5e14"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-641ece647bef449ae500",
+      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+      "overview": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America. The latest attack on Saturday brings the number of people who have been killed in such boat strikes to at least 248 since the Trump administration began targeting those it calls “narcoterrorists” in September 2025. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T23:24:58+00:00",
+      "updated_at": "2026-12-06T23:24:58+00:00",
+      "article_ids": [
+        "40b33ab17791291be96c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-bb481e660b0b57dd1d13",
+      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+      "overview": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom) said on social media on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an ",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T23:12:36+00:00",
+      "updated_at": "2026-12-06T23:12:36+00:00",
+      "article_ids": [
+        "f9c8c9fcfd16c2ca1497"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-6e14bc1454ebb68e4b1b",
+      "title": "Standardrätsel K 11462",
+      "overview": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Quizkultur-Rätsel des STANDARD",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T23:01:00+00:00",
+      "updated_at": "2026-12-06T23:01:00+00:00",
+      "article_ids": [
+        "bf3ca0e206957d7b5284"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7af16479627432af3086",
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "overview": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T22:51:59+00:00",
+      "updated_at": "2026-12-06T22:51:59+00:00",
+      "article_ids": [
+        "605d3f675cb1963802aa"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4981e96ef2c631695bde",
+      "title": "Le Pen und Meloni suchen Schulterschluss",
+      "overview": "Die italienische Ministerpräsidentin Giorgia Meloni und die französische rechtspopulistische Politikerin Marine Le Pen haben nach Angaben beider Seiten am Sonntag bei einem Treffen in Rom eine engere Zusammenarbeit ausgelotet. Mit Blick auf die in beiden Ländern für das Jahr 2027 geplanten Wahlen bemühen sich beide nach jahrelangen Spannungen um eine Annäherung, die das politische Kräfteverhältnis in Europa verändern könnte.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T22:51:38+00:00",
+      "updated_at": "2026-12-06T22:51:38+00:00",
+      "article_ids": [
+        "df51475673b816cdc546"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-8203b9187c0b83be916e",
+      "title": "Singham-tied socialist groups protest Schumer as Dem announces retirement",
+      "overview": "Pro-communist groups backed by Neville Roy Singham protested alongside members of the Democratic Socialists of America at Senate Minority Leader Chuck Schumer’s New York office, blasting the longtime Democratic party leader the day before he announced plans to retire. Members of CodePink, The People’s Forum, the Party for Socialism and Liberation, the Democratic Socialists of America and other nonprofit groups rallied in at Schumer's midtown offices, demanding \"HANDS OFF IRAN\" and to \"defund the illegal Iran war.\" The groups are part of a network tied to Singham, a Shanghai-based tech tycoon m",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T22:41:15+00:00",
+      "updated_at": "2026-12-06T22:41:15+00:00",
+      "article_ids": [
+        "a79e1af1c17354b9ad62"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-88483031d6129702ba29",
+      "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+      "overview": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sack Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian analysis reveals more than 100,000 patients are being left in overflow areas every month. Corridor care will be included as a key measure of performance for the first time in the history of the health service, alongside traditional targets such as A&E and cancer-care waits, as part of a series of measu",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T22:30:06+00:00",
+      "updated_at": "2026-12-06T22:30:06+00:00",
+      "article_ids": [
+        "da08b56ed8b28701cef7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4e46fc6c1fa59d987c54",
+      "title": "NHS bosses given one-month deadline to end ‘degrading’ crisis",
+      "overview": "Yvette Cooper has unveiled a new plan to end the crisis harming families across England",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T22:30:00+00:00",
+      "updated_at": "2026-12-06T22:30:00+00:00",
+      "article_ids": [
+        "d3dc20e4811004a29348"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-f3bf9f5b5972667580f5",
+      "title": "Real patzt gegen Bilbao, Atletico verliert Elf-Tore-Spektakel in der 99. Minute",
+      "overview": "Betis Sevilla stellte von 0:2 auf 4:2 und drehte dann im Finish einen 4:5-Rückstand",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T22:20:07+00:00",
+      "updated_at": "2026-12-06T22:20:07+00:00",
+      "article_ids": [
+        "b155c98bfcf747bdd9c2"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9b1424315b1254c15ec6",
+      "title": "Kallas kritisiert Trump und Kushner wegen Putin",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T22:12:13+00:00",
+      "updated_at": "2026-12-06T22:12:13+00:00",
+      "article_ids": [
+        "14b858142fd96bb2e100"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-79feb7fc762593ead902",
+      "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
+      "overview": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say on Monday, as Labour and the Conservatives draw battle lines over the issue. The Tory leader’s proposal risks “throwing a hand grenade” into the UK’s relationship with the EU, Hamish Falconer will tell MPs, as the Conservatives attempt to block the government’s recent deal with Brussels. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T22:00:06+00:00",
+      "updated_at": "2026-12-06T22:00:06+00:00",
+      "article_ids": [
+        "e809073b8bab3ac08ebf"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-10b94887260fe505f8b1",
+      "title": "Andy Burnham faces 'firestorm of public outrage' after Brexit 'betrayal'",
+      "overview": "Britons will soon get their chance to vent their anger at Andy Burnham's attempt to force the country to abide by EU rules again",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T07:00:00+00:00",
+      "updated_at": "2026-12-06T22:00:00+00:00",
+      "article_ids": [
+        "fb8994ae4c6035d011a7",
+        "742542ee625737adf52f"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 2,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [
+        "andy",
+        "betrayal",
+        "brexit",
+        "burnham",
+        "faces"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-07662a3cb4b335876b0c",
       "title": "Israel unter Eisenkot: Was sich im Nahen Osten ändern könnte",
@@ -26818,6 +27724,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-bf837c38e6908895ca52",
+      "title": "The Hitchhiker’s Guide to how Schumer’s retirement is really about Ocasio-Cortez",
+      "overview": "It was said for years that the most dangerous place in Washington was between a television camera and Senate Minority Leader Chuck Schumer, D-N.Y. With the announcement of Schumer’s retirement in 2029, the most dangerous place is now trying to get in the way of a reporter and Rep. Alexandria Ocasio-Cortez, D-N.Y., asking if she’s running for President or Senate. The decision on Sunday was Schumer’s. But the impact is about Ocasio-Cortez. This forces her to make a decision. Does she run to succeed Schumer in the Senate in 2028? Or does she seek the White House? And if Ocasio-Cortez doesn’t run ",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T21:50:49+00:00",
+      "updated_at": "2026-12-06T21:50:49+00:00",
+      "article_ids": [
+        "4b2e371b226d92a89b70"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -27905,6 +28847,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4337d6869fd17de65045",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "overview": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T18:46:09+00:00",
+      "updated_at": "2026-12-06T18:46:09+00:00",
+      "article_ids": [
+        "ca132372b2baa50f0046"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -31043,12 +32021,13 @@
     },
     {
       "id": "story-afcd10475ef24fc26a4f",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "overview": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "overview": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet.",
       "title_kind": "source_headline",
-      "first_published": "2026-12-06T12:17:02+00:00",
+      "first_published": "2026-12-06T12:09:25+00:00",
       "updated_at": "2026-12-06T12:17:02+00:00",
       "article_ids": [
+        "c12722e0d45511b3cddf",
         "f1b4169e263e133b26b7"
       ],
       "publisher_count": 1,
@@ -31056,7 +32035,7 @@
         "left": 0,
         "centre": 0,
         "right": 0,
-        "unknown": 1
+        "unknown": 2
       },
       "publisher_counts": {
         "left": 0,
@@ -31069,7 +32048,15 @@
         "UK"
       ],
       "language": "en",
-      "common_terms": [],
+      "common_terms": [
+        "chief",
+        "gaza",
+        "hamas",
+        "killed",
+        "military",
+        "overnight",
+        "strike"
+      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -33537,6 +34524,42 @@
       "ai": null
     },
     {
+      "id": "story-54ca7e32946baca135c6",
+      "title": "Proteste in New York nach Tötung von chinesischem Migranten in U-Bahn",
+      "overview": "Tausende Menschen gingen in New York City auf die Straße, um auf die Diskriminierung von Menschen asiatischer Herkunft aufmerksam zu machen",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T07:04:36+00:00",
+      "updated_at": "2026-12-06T07:04:36+00:00",
+      "article_ids": [
+        "41e23ba4cd06e92fa6f9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-874bbaf134c54fc6f961",
       "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
       "overview": "CIA Director John Ratcliffe revealed Saturday that he delivered a warning to Cuban officials during a visit to Havana in May, cautioning them against suffering the same fate as former Venezuelan leader Nicolás Maduro. Speaking with Fox News chief political anchor Bret Baier at the Reagan National Defense Forum in Simi Valley, California, Ratcliffe said that President Donald Trump would no longer tolerate U.S. adversaries operating with impunity on the island. When asked what message he delivered to Cuban officials, Ratcliffe said he invoked Maduro, the ousted Venezuelan president who was captu",
@@ -33708,42 +34731,6 @@
         "AT"
       ],
       "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-10b94887260fe505f8b1",
-      "title": "Andy Burnham faces 'firestorm of public outrage' after Brexit 'betrayal'",
-      "overview": "Britons will soon get their chance to vent their anger at Andy Burnham's attempt to force the country to abide by EU rules again",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-06T07:00:00+00:00",
-      "updated_at": "2026-12-06T07:00:00+00:00",
-      "article_ids": [
-        "fb8994ae4c6035d011a7"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -34596,6 +35583,42 @@
       "category": "Politics",
       "countries": [
         "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-d4776e86f4c79e7a366a",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "overview": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-06T00:28:18+00:00",
+      "updated_at": "2026-12-06T00:28:18+00:00",
+      "article_ids": [
+        "8308532297f19c5d2cf8"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
       ],
       "language": "en",
       "common_terms": [],
@@ -51467,6 +52490,42 @@
         "US"
       ],
       "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-44a9cd6d033eb3775b0e",
+      "title": "Umgang mit spürbaren Extrasystolen im Alltag – eure Erfahrungen?",
+      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-04T10:00:00+00:00",
+      "updated_at": "2026-12-04T10:00:00+00:00",
+      "article_ids": [
+        "ae041fab04cab1663fb3"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -76656,39 +77715,33 @@
     },
     {
       "id": "story-30693384a33171c9abeb",
-      "title": "Festgenommener kündigte Selbstmordattentat in Trier an",
-      "overview": "Im Zentrum der Ermittlungen steht ein 22 Jahre alter Jordanier. Während der Gefährdungslage war der Weihnachtsmarkt vorübergehend geschlossen worden",
+      "title": "Trier: Festgenommener kündigte Selbstmordattentat an",
+      "overview": "",
       "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:00:10+00:00",
+      "first_published": "2026-12-01T13:47:18+00:00",
       "updated_at": "2026-12-01T13:47:18+00:00",
       "article_ids": [
-        "e46eb76d33ddd3e58c81",
         "edb88f0036b25d3f5675"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
-        "left": 1,
+        "left": 0,
         "centre": 0,
         "right": 0,
         "unknown": 1
       },
       "publisher_counts": {
-        "left": 1,
+        "left": 0,
         "centre": 0,
         "right": 0,
         "unknown": 1
       },
-      "category": "Politics",
+      "category": "World",
       "countries": [
         "AT"
       ],
       "language": "de",
-      "common_terms": [
-        "festgenommener",
-        "kündigte",
-        "selbstmordattentat",
-        "trier"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -77163,1014 +78216,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-cb1d9b83ee25acc92bba",
-      "title": "Penis als Ausdruck der Nation: Italien hat den \"David\", Österreich Zumpferl",
-      "overview": "Netflix muss wegen \"Verletzung der italienischen Identität\" nach einem Penis-Witz Strafe zahlen. Hierzulande ist man da gelassener",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T12:32:18+00:00",
-      "updated_at": "2026-12-01T12:32:18+00:00",
-      "article_ids": [
-        "15947c9bea48fc012ade"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a239502e17a404c9114b",
-      "title": "Extremer November: Heftigster Schneefall seit 40 Jahren in Wien, minus 16,2 Grad in Galtür",
-      "overview": "In Österreich war der vergangene November überdurchschnittlich kalt und schneereich, aber das Niederschlagsdefizit bleibt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T12:30:55+00:00",
-      "updated_at": "2026-12-01T12:30:55+00:00",
-      "article_ids": [
-        "a24d18bfd2c3c8192d85"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-296d168c8a851de19820",
-      "title": "It’s time for Democrats to fight dirty | Mehdi Hasan",
-      "overview": "Democrats need to prepare an ambitious plan to dismantle the Republicans’ entrenched minority rule Welcome back to How We Win, a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Mehdi Hasan, Guardian US columnist and editor-in-chief of Zeteo. Fresh from a historic victory in the midterms, Democrats have to decide what to do with their whopping gains in both chambers of Congress. Democrats cannot afford to think only about how to confront Trump over the next two years. They should also think about what comes after him. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T12:00:52+00:00",
-      "updated_at": "2026-12-01T12:00:52+00:00",
-      "article_ids": [
-        "98d694cf2b2e6325f83b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e73ca7176d427ffb1565",
-      "title": "Was man bei einer Scheidung von Business-Deals lernen kann",
-      "overview": "Wer bei der Trennung von Wut und Kränkung geleitet wird, riskiert schlechte Entscheidungen, gerade wenn es um Geld, Immobilien und Kinder geht",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T12:00:00+00:00",
-      "updated_at": "2026-12-01T12:00:00+00:00",
-      "article_ids": [
-        "7454af521e60a89c7786"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-2aa5340c565cbb085996",
-      "title": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
-      "overview": "Channel 4 has defended the film, which follows the ex-BBC newsreader after his conviction, in the wake of criticism from victims' charities.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:49:06+00:00",
-      "updated_at": "2026-12-01T11:49:06+00:00",
-      "article_ids": [
-        "1190f3279dcb4d0e1858"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d8853cd577585e37613f",
-      "title": "Bon Jovi gastieren im Juni 2027 im Ernst-Happel-Stadion in Wien",
-      "overview": "Mit der \"The Forever Tour\" kehrt die US-Gruppe zurück nach Österreich",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:43:36+00:00",
-      "updated_at": "2026-12-01T11:43:36+00:00",
-      "article_ids": [
-        "6f5e9d8707e90fc134aa"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-4bfe75c8f631e03c5120",
-      "title": "Vorwurf der üblen Nachrede: Stadt Leipzig zeigt Bill Kaulitz an",
-      "overview": "Der Sänger hatte bei einem Auftritt Mitte November einen Sachbearbeiter des Ordnungsamts namentlich genannt. Zuvor war bei einem Konzert die Pyrotechnik teilweise untersagt worden",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:42:10+00:00",
-      "updated_at": "2026-12-01T11:42:10+00:00",
-      "article_ids": [
-        "1f8d95c92f7bc764ff09"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-5b98996a5346b87adea7",
-      "title": "Kultur-Kürzungen – Wiener Klein- und Mittelbühnen protestieren",
-      "overview": "In der Plattform PAKT Wien vertretene 17 Häuser beklagen Förderkürzungen von bis zu 10,2 Prozent – \"Der Spielbetrieb muss ab 2027 eingeschränkt stattfinden\"",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:33:29+00:00",
-      "updated_at": "2026-12-01T11:33:29+00:00",
-      "article_ids": [
-        "dcf4db9577517af5f66a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7e9187e83c4067040f68",
-      "title": "Kein Kopftuch: 22-Jähriger bedrohte Mutter in Wien mit dem Umbringen",
-      "overview": "Der Mann soll seine 40-jährige Mutter mit dem Umbringen gedroht haben, sollte sie \"noch einmal ohne Kopftuch aus dem Haus gehen\"",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:31:48+00:00",
-      "updated_at": "2026-12-01T11:31:48+00:00",
-      "article_ids": [
-        "16ab343ee248fc50c92f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7ad00c8fca7225b49143",
-      "title": "Rechnungshof kritisiert Sanierungskosten des Theaters an der Wien",
-      "overview": "Rohbericht ortet laut \"Kurier\" Defizite in Vorbereitung und Planung, die Kosten seien von 55,55 Millionen Euro auf fast 100 Millionen Euro gestiegen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:23:43+00:00",
-      "updated_at": "2026-12-01T11:23:43+00:00",
-      "article_ids": [
-        "2e41fdb6fc4425fdea04"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a15e2ca7387670867dc5",
-      "title": "French mother sentenced to 16 years for role as IS propagandist",
-      "overview": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:16:35+00:00",
-      "updated_at": "2026-12-01T11:16:35+00:00",
-      "article_ids": [
-        "5c032f152208e85c57bd"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3967e55822f32d05bd18",
-      "title": "Shoppen oder Sparen: Wofür Beschäftigte ihr Weihnachtsgeld ausgeben",
-      "overview": "Laut einer neuen Umfrage wollen mehr als die Hälfte die zusätzliche Summe am Konto sparen. Männer investieren das Geld deutlich häufiger als Frauen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:08:17+00:00",
-      "updated_at": "2026-12-01T11:08:17+00:00",
-      "article_ids": [
-        "6cbdbbc429b0f2a2b09b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ebb8be3fbc1cdddb0a34",
-      "title": "Israel attacked the hospital in Gaza where I volunteered. I mourn my dead colleague | Christos Georgalas",
-      "overview": "One day before my deployment, I was denied entry. Did that denial save my life? A buzz on my phone at 12.30am Gaza/Athens time on 12 November. I wake up and look at the screen. Two photos, side by side on my WhatsApp. In the first, Dr Rizk Abu Shaaira and I stand outside the operating room in our surgical scrubs, smiling, his hand resting warmly on my shoulder. In the second, three healthcare workers are dragging his body across the floor. The front of the face is unmistakably him, frozen in an unfathomable expression. The back of his head is gone. I cannot process that this is the same person",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:00:52+00:00",
-      "updated_at": "2026-12-01T11:00:52+00:00",
-      "article_ids": [
-        "f81e096879d9bf1852ac"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a2f447468aa790428e71",
-      "title": "Sanierungskredit: So wird die Bank für Senioren nicht zum Hindernis",
-      "overview": "Der Bund gewährt wieder Förderungen. Wer zusätzlich einen Kredit braucht, bekommt es aber oft mit Altersdiskriminierung zu tun, weiß ein Experte",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:00:00+00:00",
-      "updated_at": "2026-12-01T11:00:00+00:00",
-      "article_ids": [
-        "113b63226f6c2c0c7bd7"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e74e076bb046cac64bcd",
-      "title": "\"Tschikweiber\": Aus der Fabrik raus, heim und \"wieder oarbeiten, oarbeiten\"",
-      "overview": "Bis 1940 arbeiten in Hallein hunderte Frauen in der Tabakfabrik. Mit ihrem Einkommen sichern sie ihren Familien das Überleben",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:00:00+00:00",
-      "updated_at": "2026-12-01T11:00:00+00:00",
-      "article_ids": [
-        "22c596584caac81453d4"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7d7477c03fcb67460228",
-      "title": "Wie gehen Sie heute mit dem Thema HIV um?",
-      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T11:00:00+00:00",
-      "updated_at": "2026-12-01T11:00:00+00:00",
-      "article_ids": [
-        "5e3e14c67e86e2328e38"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0cdea3b8e029b07cd746",
-      "title": "Eisenkot kommt Regierungsbildung näher",
-      "overview": "Eisenkots Mitte-Rechts-Partei Yashar schloss am Dienstag ein Koalitionsabkommen mit der zentristischen Partei \"Together\". Zudem telefonierte er mit US-Präsident Donald Trump",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:56:32+00:00",
-      "updated_at": "2026-12-01T10:56:32+00:00",
-      "article_ids": [
-        "57e2ed6c30aeccf82b75"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-54f69d2e62c64455c9af",
-      "title": "Emergency alerts to mobiles should be sent in English first, PM indicates",
-      "overview": "Andy Burnham will \"look again\" at which language should be prioritised in Wales during a UK emergency.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:52:51+00:00",
-      "updated_at": "2026-12-01T10:52:51+00:00",
-      "article_ids": [
-        "dd7f1990a9d877b7dbc5"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0c197a9ff5f7be5a47ce",
-      "title": "Wie Österreichs neuer Supercomputer die Forschung beschleunigt",
-      "overview": "Musica, Österreichs neuer Supercomputer für wissenschaftliche Anwendungen ist vielseitig, resilient und energieeffizient. Seit Montag ist ein Quantencomputer angedockt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:51:47+00:00",
-      "updated_at": "2026-12-01T10:51:47+00:00",
-      "article_ids": [
-        "6d84e233242168c6860f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-f81c99a20abd9bb884c3",
-      "title": "Your Party polls members on rebrand as The Alternative",
-      "overview": "Members asked to vote on potential changes including new name and move from collective leadership to elected leader Your Party, the troubled leftwing group set up by Jeremy Corbyn and Zarah Sultana, is consulting members on a potential organisational overhaul and relaunch, including the idea of renaming it as The Alternative. Members are being asked to vote on a series of potential changes under the banner of “a new chapter”, including the possibility of moving from a collective leadership to a single elected leader and an executive, described as “a changed structure for maximum impact”. Conti",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:50:59+00:00",
-      "updated_at": "2026-12-01T10:50:59+00:00",
-      "article_ids": [
-        "d99272e8432fce1419b0"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e454c3af3958be73d58e",
-      "title": "Rechtes Portal \"Exxpress\" schrieb 2025 knapp 2,6 Millionen Euro Verlust",
-      "overview": "In der Bilanz haben sich nach fünf Jahren mittlerweile 9,5 Millionen Euro Verlust angehäuft",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:50:30+00:00",
-      "updated_at": "2026-12-01T10:50:30+00:00",
-      "article_ids": [
-        "c402b64afaafceb0f098"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-06bc6dd2cb6fdbbc7bed",
-      "title": "Thames Water's lenders submit last ditch rescue plan",
-      "overview": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:46:08+00:00",
-      "updated_at": "2026-12-01T10:46:08+00:00",
-      "article_ids": [
-        "4716451af38a2f9bada9"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-cdce15a1b71a516bf1fe",
-      "title": "Klirrende Kälte in kommenden Tagen erwartet",
-      "overview": "Die Tiefstwerte werden in mehreren Landeshauptstädten unter minus zehn Grad fallen. Die Kälte sorgt auch für eine Zunahme an Frostschäden bei Wasserleitungen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:36:19+00:00",
-      "updated_at": "2026-12-01T10:36:19+00:00",
-      "article_ids": [
-        "e569c820dfc94ad0736d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d1d15d1581264f7ada6e",
-      "title": "Viel Aufregung um reichlich wenig: KI findet theoretische Schwächen bei Verschlüsselung",
-      "overview": "Nach ausführlichen Spekulationen im Vorfeld stellt sich eine aktuelle Entdeckung von Anthropic zu Post-Quanten-Verschlüsselung als kein Anlass zur Sorge heraus.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:35:56+00:00",
-      "updated_at": "2026-12-01T10:35:56+00:00",
-      "article_ids": [
-        "65bc9e1abceaa76463a4"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3ba2f8dab6cef8b953d9",
-      "title": "I doubt Labour’s immigration crackdown sits easily with Andy Burnham. There’s still time for him to see sense | Nicola Sturgeon",
-      "overview": "The PM must abandon these plans and build a system driven by humanitarian principles, rather than the toxic rhetoric of Nigel Farage Nicola Sturgeon is the chair of the board of trustees for Safe Passage International and the former first minister of Scotland As the former first minister of Scotland, I understand the competing demands that ministers face, and how difficult it can be to strike the right policy balance – particularly on issues that have become publicly contentious. However, I firmly believe that the UK government’s approach on earned settlement – the length of time someone must ",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:22:48+00:00",
-      "updated_at": "2026-12-01T10:22:48+00:00",
-      "article_ids": [
-        "1eec6c3b772affc4e313"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-8fa5adacbdf0918b52d5",
-      "title": "So sieht Österreich 2026 fern: Die TV-Marktanteile bis Ende November",
-      "overview": "Gesamtmarkt im Überblick: Etat hat den Stand der ersten elf Monate vor \"Wetten, dass...? mit den Kaulitz-Brüdern und dem Weihnachtsprogramm",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:19:10+00:00",
-      "updated_at": "2026-12-01T10:19:10+00:00",
-      "article_ids": [
-        "c340fa0fa7aba4650643"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-bc6ce82a2557f471b537",
-      "title": "EU-Kommission schlägt neue Regeln für Influencer vor – worum geht's?",
-      "overview": "Influencer prägen Kaufentscheidungen und Meinungen. Die EU-Kommission will nun die Regeln für Werbung verschärfen. Gleichzeitig verlangen Gerichte bei großer Reichweite immer öfter journalistische Standards",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T10:00:00+00:00",
-      "updated_at": "2026-12-01T10:00:00+00:00",
-      "article_ids": [
-        "e6e427376b919696ee3e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b1044d7542a306c6da5f",
-      "title": "Uno-Menschenrechtsbüro wirft Israel im Libanon Kriegsverbrechen vor",
-      "overview": "Experten sehen Verbrechen gegen die Menschlichkeit. Uno-Hochkommissar Volker Türk beklagt mangelnde Rechenschaft",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-01T09:52:34+00:00",
-      "updated_at": "2026-12-01T09:52:34+00:00",
-      "article_ids": [
-        "5ffeb1910529a1d0c745"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -78295,16 +78340,16 @@
   "markets": [],
   "status": {
     "state": "ok",
-    "attempted_at": "2026-12-06T21:56:37.645740+00:00",
-    "last_success_at": "2026-12-06T21:56:37.645740+00:00",
+    "attempted_at": "2026-12-07T03:34:44.282886+00:00",
+    "last_success_at": "2026-12-07T03:34:44.282886+00:00",
     "errors": [],
     "source_results": {
-      "bbc-world": "34 entries",
+      "bbc-world": "36 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
       "bbc-business": "40 entries",
-      "orf": "18 entries",
-      "standard": "155 entries",
+      "orf": "20 entries",
+      "standard": "156 entries",
       "bbc-uk-politics": "36 entries",
       "sky-uk-politics": "not modified",
       "guardian-uk-politics": "18 entries",
