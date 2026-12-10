@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-10T10:38:40.990023+00:00",
+  "generated_at": "2026-12-10T10:46:48.877814+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -214,6 +214,87 @@
     }
   ],
   "articles": [
+    {
+      "id": "fbeec1daecb73d4a3b1c",
+      "source_id": "standard",
+      "title": "Regen, Wind und Schnee: Wetter in Österreich wird wechselhaft",
+      "url": "https://www.derstandard.at/story/3000000353497/regen-schneefall-und-wind-wetter-in-214sterreich-wird-wechselhaft?ref=rss",
+      "summary": "An der Alpennordseite kündigen sich ergiebige Niederschläge an, im Süden zeigt sich auch immer wieder die Sonne",
+      "published_at": "2026-12-10T10:45:36+00:00",
+      "fetched_at": "2026-12-10T10:46:48.877814+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "d5f96664ff8c6f26b562",
+      "source_id": "standard",
+      "title": "Diesen Lebewesen gilt 2027 ganz besondere Aufmerksamkeit",
+      "url": "https://www.derstandard.at/story/3000000353448/diesen-lebewesen-gilt-2027-ganz-besondere-aufmerksamkeit?ref=rss",
+      "summary": "Die Zwergmaus wurde per Onlineabstimmung zum Tier des Jahres 2027 gekürt – daneben gibt es weitere in den Fokus gerückte Lebewesen, bis hin zum Alien des Jahres",
+      "published_at": "2026-12-10T10:41:05+00:00",
+      "fetched_at": "2026-12-10T10:46:48.877814+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "11e26c9426ed6eb3cb39",
+      "source_id": "independent-uk-politics",
+      "title": "Councils to be given £37.5m tax rebate in new government crackdown on illegal waste sites",
+      "url": "https://www.independent.co.uk/news/uk/home-news/government-illegal-waste-sites-council-b3100248.html",
+      "summary": "Landfill tax can account for up to half the total cost faced by councils",
+      "published_at": "2026-12-10T10:40:35+00:00",
+      "fetched_at": "2026-12-10T10:46:48.877814+00:00",
+      "date_estimated": false,
+      "author": "Mike Taylor",
+      "categories": [
+        "Home News",
+        "UK"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "432b0fb0b7e9ca7107cb",
+      "source_id": "independent-uk-politics",
+      "title": "All Eritreans banned from entering UK over asylum seeker row",
+      "url": "https://www.independent.co.uk/news/uk/politics/uk-eritrea-visa-ban-b3100260.html",
+      "summary": "Eritrean nationals have been barred from visiting the UK over their government’s refusal to take back criminals and failed asylum seekers, the Home Office says.",
+      "published_at": "2026-12-10T10:40:28+00:00",
+      "fetched_at": "2026-12-10T10:46:48.877814+00:00",
+      "date_estimated": false,
+      "author": "Anna Loren",
+      "categories": [
+        "UK Politics",
+        "UK"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "d29ecf7b5f4fd3c27c3b",
+      "source_id": "standard",
+      "title": "Neos legen Kompromissvorschlag zur Bundesstaatsanwaltschaft vor",
+      "url": "https://www.derstandard.at/story/3000000353495/bundesstaatsanwaltschaft-neos-mit-kompromissvorschlag?ref=rss",
+      "summary": "Auch in anderen Punkten zeigen sich die Neos verhandlungsbereit. Für die Umsetzung ist eine Zwei-Drittel-Mehrheit im Nationalrat nötig",
+      "published_at": "2026-12-10T10:37:50+00:00",
+      "fetched_at": "2026-12-10T10:46:48.877814+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
     {
       "id": "f9e07caa7d3a8afbfcf0",
       "source_id": "standard",
@@ -26731,117 +26812,194 @@
       "language": "de",
       "country": "AT",
       "category": "Politics"
-    },
-    {
-      "id": "d17d5b6e5c9b75ca98b4",
-      "source_id": "guardian-uk-politics",
-      "title": "FT journalists escalate row over order to return to office four days a week",
-      "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
-      "summary": "Exclusive: Union members vote to take dispute to Acas with NUJ saying management have not ‘presented a business case’ for move Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week. Members of the FT’s union have overwhelmingly voted to take the dispute to Acas, the government-backed workplace conciliation service, the final stage under the FT and National Union of Journalists house agreement. Continue reading...",
-      "published_at": "2026-12-05T07:00:20+00:00",
-      "fetched_at": "2026-12-05T14:28:22.626964+00:00",
-      "date_estimated": false,
-      "author": "Mark Sweney",
-      "categories": [
-        "Financial Times",
-        "Working from home",
-        "National Union of Journalists",
-        "Business",
-        "Media",
-        "Newspapers",
-        "Newspapers & magazines",
-        "Trade unions",
-        "Industrial action",
-        "London"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "5a0ca7742041b5d2a0cd",
-      "source_id": "guardian-us",
-      "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
-      "summary": "Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so “Slopaganda” is, according to the publishers of the Oxford English Dictionary, officially its word of 2026. If it doesn’t ring any bells, you’ll know it when you see it: crude, emotionally provocative AI-generated content that drives a political agenda. Think of those tacky memes of Donald Trump as Jesus, or more seriously of what Radosław Sikorski, Poland’s foreign minister, calls “cognitive war” – the Russian strategy of industrial disinform",
-      "published_at": "2026-12-05T07:00:19+00:00",
-      "fetched_at": "2026-12-05T14:28:22.626964+00:00",
-      "date_estimated": false,
-      "author": "Gaby Hinsliff",
-      "categories": [
-        "BBC",
-        "Television industry",
-        "News websites",
-        "Media",
-        "Lisa Nandy",
-        "Politics",
-        "Donald Trump",
-        "AI (artificial intelligence)",
-        "Computing",
-        "Technology"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "a60b60edf3b1d33b02ed",
-      "source_id": "guardian-uk-politics",
-      "title": "‘Where truth and justice matter’: Manchester council acknowledges how enslavement shaped city",
-      "url": "https://www.theguardian.com/news/2026/dec/05/manchester-council-colonialism-slavery-reparation",
-      "summary": "Landmark motion passed to formally recognise impact of enslavement and colonialism and commit to supporting reparatory justice Manchester city council has formally acknowledged the role enslavement and colonialism played in the city’s development and committed to supporting reparatory justice after passing a landmark motion proposed by a Moss Side councillor. The local authority has committed to back a national commission of inquiry for truth and reparatory justice (CITARJ), while recognising “Manchester’s historical economic connections to enslavement and colonialism and the importance of add",
-      "published_at": "2026-12-05T07:00:19+00:00",
-      "fetched_at": "2026-12-05T14:28:22.626964+00:00",
-      "date_estimated": false,
-      "author": "Chris Osuh Community affairs correspondent",
-      "categories": [
-        "Manchester",
-        "Slavery",
-        "World news",
-        "UK news",
-        "Andy Burnham",
-        "Politics",
-        "Green party",
-        "Local government",
-        "Society",
-        "Abraham Lincoln"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "4150456f55aa9648bb17",
-      "source_id": "standard",
-      "title": "Zwei Opfer: Ukraine und Gaza",
-      "url": "https://www.derstandard.at/story/3000000352545/zwei-opfer-ukraine-und-gaza?ref=rss",
-      "summary": "Exzesse der Grausamkeit, gegen die etwas unternommen werden muss",
-      "published_at": "2026-12-05T07:00:00+00:00",
-      "fetched_at": "2026-12-05T14:28:22.626964+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "3906ab6c3c56d1571a91",
-      "source_id": "standard",
-      "title": "Tag des Ehrenamts: Nicht jede Arbeit steht auf einem Lohnzettel",
-      "url": "https://www.derstandard.at/story/3000000352653/tag-des-ehrenamts-nicht-jede-arbeit-steht-auf-einem-lohnzettel?ref=rss",
-      "summary": "In der Debatte darüber, wie viel wir in Österreich arbeiten, bleibt eine wesentliche gesellschaftliche Leistung oft unberücksichtigt. Es ist an der Zeit, auch politisch die richtigen Schlüsse daraus zu ziehen",
-      "published_at": "2026-12-05T07:00:00+00:00",
-      "fetched_at": "2026-12-05T14:28:22.626964+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
     }
   ],
   "stories": [
+    {
+      "id": "story-fd9840340cb714e767e8",
+      "title": "Regen, Wind und Schnee: Wetter in Österreich wird wechselhaft",
+      "overview": "An der Alpennordseite kündigen sich ergiebige Niederschläge an, im Süden zeigt sich auch immer wieder die Sonne",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-10T10:45:36+00:00",
+      "updated_at": "2026-12-10T10:45:36+00:00",
+      "article_ids": [
+        "fbeec1daecb73d4a3b1c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-703de9da9d1c719da276",
+      "title": "Diesen Lebewesen gilt 2027 ganz besondere Aufmerksamkeit",
+      "overview": "Die Zwergmaus wurde per Onlineabstimmung zum Tier des Jahres 2027 gekürt – daneben gibt es weitere in den Fokus gerückte Lebewesen, bis hin zum Alien des Jahres",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-10T10:41:05+00:00",
+      "updated_at": "2026-12-10T10:41:05+00:00",
+      "article_ids": [
+        "d5f96664ff8c6f26b562"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-863e0ce03aab270801c0",
+      "title": "Councils to be given £37.5m tax rebate in new government crackdown on illegal waste sites",
+      "overview": "Landfill tax can account for up to half the total cost faced by councils",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-10T10:40:35+00:00",
+      "updated_at": "2026-12-10T10:40:35+00:00",
+      "article_ids": [
+        "11e26c9426ed6eb3cb39"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-8e56c4187086773f8ee7",
+      "title": "All Eritreans banned from entering UK over asylum seeker row",
+      "overview": "Eritrean nationals have been barred from visiting the UK over their government’s refusal to take back criminals and failed asylum seekers, the Home Office says.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-10T10:40:28+00:00",
+      "updated_at": "2026-12-10T10:40:28+00:00",
+      "article_ids": [
+        "432b0fb0b7e9ca7107cb"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-58fce504991dc9ef861d",
+      "title": "Bundesstaatsanwaltschaft: NEOS mit Kompromissvorschlag",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-10T10:29:16+00:00",
+      "updated_at": "2026-12-10T10:37:50+00:00",
+      "article_ids": [
+        "1d44fdc3848a0da99974",
+        "d29ecf7b5f4fd3c27c3b"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "bundesstaatsanwaltschaft",
+        "kompromissvorschlag",
+        "neos"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-c11554ea9db3ef59058d",
       "title": "Austro-\"Tatort\"-Duo nimmt \"ohne Tohuwabohu\" Abschied",
@@ -26902,42 +27060,6 @@
         "unknown": 0
       },
       "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-58fce504991dc9ef861d",
-      "title": "Bundesstaatsanwaltschaft: NEOS mit Kompromissvorschlag",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-10T10:29:16+00:00",
-      "updated_at": "2026-12-10T10:29:16+00:00",
-      "article_ids": [
-        "1d44fdc3848a0da99974"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
       "countries": [
         "AT"
       ],
@@ -31957,26 +32079,27 @@
       "ai": null
     },
     {
-      "id": "story-247706eeb26f43ca4981",
-      "title": "Labour investigating after ‘cyber incident’ hits party systems",
-      "overview": "Spokesperson says some member systems and campaigning tools taken offline while party finds out if personal information affected The Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools. A spokesperson for the party confirmed on Wednesday that it was investigating a “cyber incident affecting some of our systems and have taken steps to contain it”. Continue reading...",
+      "id": "story-56597fe0b5d4a01bc03e",
+      "title": "Labour Party hit by cyber incident day after minister announces 'attack action plan'",
+      "overview": "The party said it was investigating if members' personal information has been taken in the incident which is thought to have targeted its campaigning tools",
       "title_kind": "source_headline",
-      "first_published": "2026-12-10T01:10:36+00:00",
+      "first_published": "2026-12-09T23:39:00+00:00",
       "updated_at": "2026-12-10T01:10:36+00:00",
       "article_ids": [
+        "d91d8ab0ce20b2b2bc0e",
         "bd07a4e72ff44e9d4947"
       ],
-      "publisher_count": 1,
+      "publisher_count": 2,
       "article_counts": {
         "left": 1,
         "centre": 0,
-        "right": 0,
+        "right": 1,
         "unknown": 0
       },
       "publisher_counts": {
         "left": 1,
         "centre": 0,
-        "right": 0,
+        "right": 1,
         "unknown": 0
       },
       "category": "Politics",
@@ -31984,10 +32107,14 @@
         "UK"
       ],
       "language": "en",
-      "common_terms": [],
+      "common_terms": [
+        "cyber",
+        "incident",
+        "labour",
+        "party"
+      ],
       "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments."
       ],
       "exposures": [],
       "ai": null
@@ -32589,42 +32716,6 @@
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-56597fe0b5d4a01bc03e",
-      "title": "Labour Party hit by cyber incident day after minister announces 'attack action plan'",
-      "overview": "The party said it was investigating if members' personal information has been taken in the incident which is thought to have targeted its campaigning tools",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-09T23:39:00+00:00",
-      "updated_at": "2026-12-09T23:39:00+00:00",
-      "article_ids": [
-        "d91d8ab0ce20b2b2bc0e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
         "unknown": 0
       },
       "category": "Politics",
@@ -44135,13 +44226,12 @@
     },
     {
       "id": "story-775513130780ed334a55",
-      "title": "What we know about Burnham's meetings with Man City",
-      "overview": "The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear.",
+      "title": "Burnham's Man City disclosures held up by fears of missing meetings",
+      "overview": "Concerns that some of the PM's dealings with the club were still missing has delayed publication.",
       "title_kind": "source_headline",
-      "first_published": "2026-12-08T17:30:38+00:00",
+      "first_published": "2026-12-08T23:49:11+00:00",
       "updated_at": "2026-12-08T23:49:11+00:00",
       "article_ids": [
-        "c27a9029ee34cdafbe62",
         "0c8e0d7804b0ecb95556"
       ],
       "publisher_count": 1,
@@ -44149,7 +44239,7 @@
         "left": 0,
         "centre": 0,
         "right": 0,
-        "unknown": 2
+        "unknown": 1
       },
       "publisher_counts": {
         "left": 0,
@@ -44162,12 +44252,7 @@
         "UK"
       ],
       "language": "en",
-      "common_terms": [
-        "burnham",
-        "city",
-        "man",
-        "meetings"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -46727,6 +46812,48 @@
       ],
       "language": "de",
       "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-6e777ef99044d414a1fb",
+      "title": "Andy Burnham under mounting pressure over bombshell claims of 14 Man City meetings",
+      "overview": "OPINION - JONATHAN SAXTY: PM's undisclosed meetings with club bosses leave him facing some tricky questions",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-08T08:48:00+00:00",
+      "updated_at": "2026-12-08T17:30:38+00:00",
+      "article_ids": [
+        "868f43262ee697314f0a",
+        "c27a9029ee34cdafbe62"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [
+        "burnham",
+        "city",
+        "man",
+        "meetings"
+      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -52367,42 +52494,6 @@
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-6e777ef99044d414a1fb",
-      "title": "Andy Burnham under mounting pressure over bombshell claims of 14 Man City meetings",
-      "overview": "OPINION - JONATHAN SAXTY: PM's undisclosed meetings with club bosses leave him facing some tricky questions",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-08T08:48:00+00:00",
-      "updated_at": "2026-12-08T08:48:00+00:00",
-      "article_ids": [
-        "868f43262ee697314f0a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
         "unknown": 0
       },
       "category": "Politics",
@@ -63353,24 +63444,25 @@
       "ai": null
     },
     {
-      "id": "story-d90da88c4b7b3acfeb8f",
-      "title": "Hospitals to be 'named and shamed' for high rates of corridor care",
-      "overview": "Hospitals will be named and shamed for high occurrences of corridor care as the government strives to end the practice within two years.",
+      "id": "story-88483031d6129702ba29",
+      "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+      "overview": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sack Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian analysis reveals more than 100,000 patients are being left in overflow areas every month. Corridor care will be included as a key measure of performance for the first time in the history of the health service, alongside traditional targets such as A&E and cancer-care waits, as part of a series of measu",
       "title_kind": "source_headline",
-      "first_published": "2026-12-07T02:26:00+00:00",
+      "first_published": "2026-12-06T22:30:06+00:00",
       "updated_at": "2026-12-07T02:26:00+00:00",
       "article_ids": [
+        "da08b56ed8b28701cef7",
         "d52d30a5b0c163f9c4d2"
       ],
-      "publisher_count": 1,
+      "publisher_count": 2,
       "article_counts": {
-        "left": 0,
+        "left": 1,
         "centre": 0,
         "right": 0,
         "unknown": 1
       },
       "publisher_counts": {
-        "left": 0,
+        "left": 1,
         "centre": 0,
         "right": 0,
         "unknown": 1
@@ -63380,7 +63472,12 @@
         "UK"
       ],
       "language": "en",
-      "common_terms": [],
+      "common_terms": [
+        "care",
+        "corridor",
+        "named",
+        "shamed"
+      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -63810,42 +63907,6 @@
       "category": "Politics",
       "countries": [
         "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-88483031d6129702ba29",
-      "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
-      "overview": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sack Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian analysis reveals more than 100,000 patients are being left in overflow areas every month. Corridor care will be included as a key measure of performance for the first time in the history of the health service, alongside traditional targets such as A&E and cancer-care waits, as part of a series of measu",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-06T22:30:06+00:00",
-      "updated_at": "2026-12-06T22:30:06+00:00",
-      "article_ids": [
-        "da08b56ed8b28701cef7"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
       ],
       "language": "en",
       "common_terms": [],
@@ -78345,186 +78406,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-efa4da3764594488725c",
-      "title": "FT journalists escalate row over order to return to office four days a week",
-      "overview": "Exclusive: Union members vote to take dispute to Acas with NUJ saying management have not ‘presented a business case’ for move Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week. Members of the FT’s union have overwhelmingly voted to take the dispute to Acas, the government-backed workplace conciliation service, the final stage under the FT and National Union of Journalists house agreement. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-05T07:00:20+00:00",
-      "updated_at": "2026-12-05T07:00:20+00:00",
-      "article_ids": [
-        "d17d5b6e5c9b75ca98b4"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-100436e7cb677ff4e414",
-      "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
-      "overview": "Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so “Slopaganda” is, according to the publishers of the Oxford English Dictionary, officially its word of 2026. If it doesn’t ring any bells, you’ll know it when you see it: crude, emotionally provocative AI-generated content that drives a political agenda. Think of those tacky memes of Donald Trump as Jesus, or more seriously of what Radosław Sikorski, Poland’s foreign minister, calls “cognitive war” – the Russian strategy of industrial disinform",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-05T07:00:19+00:00",
-      "updated_at": "2026-12-05T07:00:19+00:00",
-      "article_ids": [
-        "5a0ca7742041b5d2a0cd"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3578c6221ab8da1cbef0",
-      "title": "‘Where truth and justice matter’: Manchester council acknowledges how enslavement shaped city",
-      "overview": "Landmark motion passed to formally recognise impact of enslavement and colonialism and commit to supporting reparatory justice Manchester city council has formally acknowledged the role enslavement and colonialism played in the city’s development and committed to supporting reparatory justice after passing a landmark motion proposed by a Moss Side councillor. The local authority has committed to back a national commission of inquiry for truth and reparatory justice (CITARJ), while recognising “Manchester’s historical economic connections to enslavement and colonialism and the importance of add",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-05T07:00:19+00:00",
-      "updated_at": "2026-12-05T07:00:19+00:00",
-      "article_ids": [
-        "a60b60edf3b1d33b02ed"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b698e0d1253b5d5cecdd",
-      "title": "Tag des Ehrenamts: Nicht jede Arbeit steht auf einem Lohnzettel",
-      "overview": "In der Debatte darüber, wie viel wir in Österreich arbeiten, bleibt eine wesentliche gesellschaftliche Leistung oft unberücksichtigt. Es ist an der Zeit, auch politisch die richtigen Schlüsse daraus zu ziehen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-05T07:00:00+00:00",
-      "updated_at": "2026-12-05T07:00:00+00:00",
-      "article_ids": [
-        "3906ab6c3c56d1571a91"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-579016e8821ae05e4eb8",
-      "title": "Zwei Opfer: Ukraine und Gaza",
-      "overview": "Exzesse der Grausamkeit, gegen die etwas unternommen werden muss",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-05T07:00:00+00:00",
-      "updated_at": "2026-12-05T07:00:00+00:00",
-      "article_ids": [
-        "4150456f55aa9648bb17"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -78649,25 +78530,25 @@
   "markets": [],
   "status": {
     "state": "ok",
-    "attempted_at": "2026-12-10T10:38:40.990023+00:00",
-    "last_success_at": "2026-12-10T10:38:40.990023+00:00",
+    "attempted_at": "2026-12-10T10:46:48.877814+00:00",
+    "last_success_at": "2026-12-10T10:46:48.877814+00:00",
     "errors": [],
     "source_results": {
       "bbc-world": "37 entries",
       "guardian-us": "32 entries",
-      "fox-politics": "25 entries",
+      "fox-politics": "not modified",
       "bbc-business": "37 entries",
-      "orf": "26 entries",
+      "orf": "25 entries",
       "standard": "152 entries",
       "bbc-uk-politics": "37 entries",
-      "sky-uk-politics": "6 entries",
+      "sky-uk-politics": "not modified",
       "guardian-uk-politics": "19 entries",
-      "telegraph": "28 entries",
+      "telegraph": "not modified",
       "express-uk-politics": "10 entries",
       "telegraph-uk-politics": "not modified",
       "bbc-uk": "36 entries",
-      "independent-uk-politics": "20 entries",
-      "financial-times": "11 entries"
+      "independent-uk-politics": "22 entries",
+      "financial-times": "not modified"
     },
     "market_status": "Market price data not configured",
     "ai_status": "AI enrichment not configured"
