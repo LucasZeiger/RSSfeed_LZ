@@ -1,5 +1,8 @@
 name: Deploy website (optional)
 on:
+  push:
+    branches: [main]
+    paths: ['web/src/**', 'web/index.html', 'web/package*.json', 'web/vite.config.ts']
   workflow_dispatch:
   workflow_run:
     workflows: ['Update news']
@@ -11,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    if: vars.ENABLE_PAGES == 'true' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    if: vars.ENABLE_PAGES == 'true' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

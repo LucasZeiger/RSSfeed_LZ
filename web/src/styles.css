@@ -1769,3 +1769,8 @@ footer {
 .holdings input {max-width:100%; width:10rem; padding:.4rem}
 .holdings article {border-top:1px solid var(--border, #555); margin-top:1rem; padding-top:.75rem}
 .holdings a {text-decoration:underline}
+
+.source-coverage {margin: .75rem 0; font-size: .9rem}
+.source-coverage summary {cursor: pointer; font-weight: 600}
+.source-coverage ul {padding-inline-start: 1.4rem}
+.source-coverage li {margin-block: .65rem; overflow-wrap: anywhere}

@@ -1,3 +1,4 @@
+import SourceCoverage from './SourceCoverage'
 import { safeLink } from './links'
 import Holdings from "./Holdings"
 import Ajv2020 from 'ajv/dist/2020'
@@ -966,6 +967,7 @@ export default function App() {
               </button>
             )}
           </div>
+          {data && <SourceCoverage data={data} region={region} status={runStatus || data.status} />}
           {data ? (
             <div className="content-grid">
               <div className="news-column">
