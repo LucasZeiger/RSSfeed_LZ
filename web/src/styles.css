@@ -1762,3 +1762,10 @@ footer {
     font-size: 13px;
   }
 }
+
+.holdings { padding: 1rem; border: 1px solid var(--border, #555); border-radius: 12px; margin-bottom: 1rem }
+.holdings form {display:flex; flex-wrap:wrap; align-items:end; gap:.75rem}
+.holdings label {display:grid; gap:.25rem}
+.holdings input {max-width:100%; width:10rem; padding:.4rem}
+.holdings article {border-top:1px solid var(--border, #555); margin-top:1rem; padding-top:.75rem}
+.holdings a {text-decoration:underline}

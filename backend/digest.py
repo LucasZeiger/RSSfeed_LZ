@@ -31,7 +31,7 @@ class Brief(BaseModel):
     stories: list[BriefItem]
 
 
-def select_articles(dataset, now):
+def select_articles(dataset, now, *, allow_empty=False):
     cutoff = now - timedelta(hours=24)
     if dataset.mode != "live" or not cutoff <= datetime.fromisoformat(dataset.generated_at) <= now:
         raise ValueError("A live dataset refreshed in the past 24 hours is required")
@@ -55,7 +55,7 @@ def select_articles(dataset, now):
                 del publishers[publisher]
             if len(selected) == MAX_ARTICLES:
                 break
-    if not selected:
+    if not selected and not allow_empty:
         raise ValueError("No UK articles are available from the past 24 hours")
     return selected
 

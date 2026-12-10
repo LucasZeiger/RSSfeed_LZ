@@ -1,3 +1,5 @@
+import { safeLink } from './links'
+import Holdings from "./Holdings"
 import Ajv2020 from 'ajv/dist/2020'
 import schema from './dataset.schema.json'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -61,14 +63,6 @@ function ago(value: string, reference = Date.now()) {
 }
 function priceStale(market: Market, reference = Date.now()) {
   return reference - Date.parse(market.prices.at(-1)!.date) > 5 * 86400000
-}
-function safeLink(url: string) {
-  try {
-    const parsed = new URL(url)
-    return ['http:', 'https:'].includes(parsed.protocol) ? url : undefined
-  } catch {
-    return undefined
-  }
 }
 function readPrefs() {
   try {
@@ -975,6 +969,7 @@ export default function App() {
           {data ? (
             <div className="content-grid">
               <div className="news-column">
+                {nav === "Watchlist" && <Holdings data={data} />}
                 {marketView && (
                   <section className="markets-grid">
                     {data.instruments.map((i) => {

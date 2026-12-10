@@ -42,11 +42,13 @@ jobs:
           NEWSLENS_AI_BASE_URL: ${{ vars.NEWSLENS_AI_BASE_URL }}
         run: uv run newslens collect
       - run: uv run python -m backend.cli validate
+      - name: Export compact UK briefing feed
+        run: uv run python -m backend.brief_feed
       - name: Persist bounded output and state
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for path in data/state.json data/markets-cache.json web/public/data/latest.json web/public/data/status.json; do
+          for path in data/state.json data/markets-cache.json web/public/data/latest.json web/public/data/status.json web/public/data/uk-brief.json; do
             if [ -f "$path" ]; then git add -f "$path"; fi
           done
           if ! git diff --cached --quiet; then

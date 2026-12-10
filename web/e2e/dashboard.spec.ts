@@ -98,3 +98,28 @@ test('UK perspective filter keeps stories with both left and right coverage', as
   await page.getByLabel('Political leaning').selectOption('both')
   await expect(page.locator('.story-card')).toHaveCount(2)
 })
+
+test('custom holdings persist locally and show linked article mentions', async ({ page }) => {
+  await page.route('**/data/demo.json', (route) =>
+    route.fulfill({
+      json: {
+        ...demo,
+        articles: demo.articles.map((a: { title: string }, index: number) =>
+          index === 0 ? { ...a, title: 'Example Industries reports quarterly earnings' } : a,
+        ),
+      },
+    }),
+  )
+  await page.goto('/?data=demo')
+  await page.getByRole('button', { name: 'Watchlist', exact: true }).click()
+  await page.getByLabel('Ticker', { exact: true }).fill('CUSTOM')
+  await page.getByLabel('Company or fund name').fill('Example Industries')
+  await page.getByLabel('Shares', { exact: true }).fill('2.5')
+  await page.getByRole('button', { name: 'Save holding' }).click()
+  await expect(page.locator('.holdings a').first()).toHaveAttribute('href', demo.articles[0].url)
+  await page.reload()
+  await expect(page.locator('.holdings h3')).toContainText('2.5 shares')
+  await page.getByRole('button', { name: 'Remove CUSTOM' }).click()
+  await page.reload()
+  await expect(page.locator('.holdings h3')).toHaveCount(0)
+})

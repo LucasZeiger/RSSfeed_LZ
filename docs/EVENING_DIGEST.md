@@ -33,3 +33,10 @@ The job writes only generic status messages to Actions logs. Headlines and
 excerpts go to OpenAI, and the rendered digest goes to the configured chat.
 Generated text is checked against the supplied citation IDs. The workflow has
 read-only repository access and saves no digest or delivery credentials to Git.
+
+## ChatGPT briefing input
+
+The Pages site publishes [a compact UK feed](https://lucaszeiger.github.io/RSSfeed_LZ/data/uk-brief.json)
+on each successful collection. It contains up to 24 source-linked articles across UK publisher
+editions. In a ChatGPT Task, ask for a 7 pm Europe/London brief, display the feed's
+`collected_at` time, flag data older than six hours, and cite each original article.
