@@ -442,3 +442,29 @@ def test_long_retry_after_defers_to_next_run(monkeypatch, source, settings):
     with pytest.raises(httpx.HTTPStatusError) as error:
         fetch(source, {}, settings)
     assert error.value.response.status_code == 429
+
+
+def test_uk_excerpt_fallback_requires_event_evidence(source, settings):
+    left = article("Labour investigating after cyber incident hits party systems")
+    right = article(
+        "Labour Party hit by cyber incident day after minister announces attack action plan",
+        "other",
+    )
+    unrelated = article("Nestlé hit by cyber attack", "other")
+    for item in (left, right, unrelated):
+        item.country = "UK"
+    # A small background corpus represents other headlines in the rolling dataset.
+    background = [article(f"Investigating overseas transport systems {n}") for n in range(20)]
+    sources = [source, source.model_copy(update={"id": "other"})]
+
+    def together():
+        groups = cluster([left, right, unrelated, *background], sources, settings)
+        return next(g.article_ids for g in groups if left.id in g.article_ids)
+
+    assert together() == [left.id]
+    right.summary = (
+        "The party said it was investigating if members' personal information was taken."
+    )
+    assert set(together()) == {left.id, right.id}
+    right.country = "US"
+    assert together() == [left.id]

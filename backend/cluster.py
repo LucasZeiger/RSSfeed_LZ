@@ -1,25 +1,31 @@
 from collections import Counter
 from datetime import datetime
+from math import log
 
 from backend.models import Story
 from backend.normalize import identifier, tokens
 
 
-def similarity(a, b):
-    left, right = tokens(a.title), tokens(b.title)
+def title_overlap(left, right):
     shared = left & right
-    # A lone company or politician is insufficient evidence of the same event.
     if len(shared) < 3:
         return 0.0
-    return len(shared) / max(1, len(left | right))
+    return len(shared) / len(left | right)
 
 
 def cluster(articles, sources, settings, previous=None, candidate_groups=None):
     previous = previous or {}
+    titles = {a.id: tokens(a.title) for a in articles}
+    excerpts = {a.id: tokens(a.summary) for a in articles}
+    frequency = Counter(word for title in titles.values() for word in title)
+    weights = {word: log((1 + len(articles)) / (1 + count)) for word, count in frequency.items()}
+    totals = {aid: sum(weights[w] for w in title) for aid, title in titles.items()}
+    publisher = {s.id: s.publisher_id or s.id for s in sources}
     groups = []
     used_ids = set()
     for article in sorted(articles, key=lambda a: (a.published_at, a.id)):
         best, score = None, settings["similarity_threshold"]
+        fallback, fallback_score = None, 0.0
         for group in groups:
             anchor = group[0]
             hours = (
@@ -33,9 +39,34 @@ def cluster(articles, sources, settings, previous=None, candidate_groups=None):
             )
             if article.language != anchor.language or hours > settings["cluster_hours"]:
                 continue
-            value = similarity(article, anchor)
+            left, right = titles[article.id], titles[anchor.id]
+            value = title_overlap(left, right)
+            # For UK coverage with different wording, require distinctive headline
+            # terms and confirmation in the other publisher's excerpt.
+            if (
+                0.19 <= value < settings["similarity_threshold"]
+                and article.country == anchor.country == "UK"
+                and not any(item.title.startswith("The Papers:") for item in (article, anchor))
+                and hours <= 24
+                and publisher[article.source_id] != publisher[anchor.source_id]
+            ):
+                denominator = min(totals[article.id], totals[anchor.id])
+                distinctive = sum(weights[w] for w in left & right)
+                if (
+                    denominator
+                    and distinctive / denominator >= 0.52
+                    and (
+                        len(left & excerpts[anchor.id]) >= 2
+                        or len(right & excerpts[article.id]) >= 2
+                    )
+                ):
+                    strength = distinctive / denominator
+                    if strength > fallback_score:
+                        fallback, fallback_score = group, strength
             if value >= score:
                 best, score = group, value
+        if best is None:
+            best = fallback
         if best is None:
             groups.append([article])
         else:
