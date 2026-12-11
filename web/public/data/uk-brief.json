@@ -1,46 +1,134 @@
 {
-  "collected_at": "2026-12-10T10:46:48.877814+00:00",
+  "collected_at": "2026-12-11T00:18:55.570710+00:00",
   "scope": "UK publisher editions, articles from the 24 hours before collection",
   "articles": [
     {
-      "title": "Councils to be given £37.5m tax rebate in new government crackdown on illegal waste sites",
-      "excerpt": "Landfill tax can account for up to half the total cost faced by councils",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-10T10:40:35+00:00",
-      "url": "https://www.independent.co.uk/news/uk/home-news/government-illegal-waste-sites-council-b3100248.html"
-    },
-    {
-      "title": "Nigel Farage reveals plan to sabotage Labour's BBC poll tax in furious tirade",
-      "excerpt": "The Reform UK leader has vowed to sabotage plans for a new TV tax",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-10T10:23:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2273075/nigel-farage-reveals-plan-sabotage"
-    },
-    {
-      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-      "excerpt": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "excerpt": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
       "publisher": "BBC World",
       "editorial_label": "unknown",
-      "published_at": "2026-12-10T10:18:59+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-11T00:11:25+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_campaign=rss&at_medium=RSS"
     },
     {
-      "title": "Hospital flu cases in England jump 50% in a week, NHS figures show – UK politics live",
-      "excerpt": "An average of 5,793 flu patients were in beds in England each day last week, including 212 in critical care Hundreds of prison officers from overseas in England and Wales hoping to find out of they will be given permission to continue working beyond the end of this month are to be told that the government will step in to help, Rajeev Syal reports. The number of people in hospital in England with f",
+      "title": "Cost of Palantir’s NHS data contract triples to £570m",
+      "excerpt": "National Audit Office also finds contract with AI data firm has produced £245m of benefits from a £241m cost The cost of Palantir’s controversial NHS medical data contract has soared to more than triple the original sum, taking its price to more than half a billion pounds. The £570m bill was approved by HM Treasury last month as the government decided to extend the US data company’s deal to operat",
       "publisher": "The Guardian UK Politics",
       "editorial_label": "left",
-      "published_at": "2026-12-10T10:16:42+00:00",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives"
+      "published_at": "2026-12-11T00:01:41+00:00",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office"
     },
     {
-      "title": "Nestlé hit by cyber attack",
-      "excerpt": "Hackers have accessed some employee and customer data, says Swiss food group",
+      "title": "UK faces £80bn debt hit unless Burnham fixes finances, experts warn",
+      "excerpt": "PM to unveil his decade-long strategy next week – but is urged to ‘act now’ instead of ‘waiting for growth to turn up’",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-11T00:01:00+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/ten-year-plan-national-debt-andy-burnham-b3100414.html"
+    },
+    {
+      "title": "US regulators to scale back systemic risk designations for non-banks",
+      "excerpt": "Trump administration to shift focus from individual institutions to risky practices across markets",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-10T10:14:26+00:00",
-      "url": "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1"
+      "published_at": "2026-12-10T23:29:57+00:00",
+      "url": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Milan ease to victory over sloppy Sunderland",
+      "excerpt": "Milan ease to victory over sloppy Sunderland",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-10T22:08:11+00:00",
+      "url": "https://www.telegraph.co.uk/football/2026/12/10/ac-milan-vs-sunderland-live-score-updates-europa-league/"
+    },
+    {
+      "title": "BBC accused of being 'very anti-Brexit' in fiery Question Time licence fee debate",
+      "excerpt": "A member of the audience said the Beeb showed bias over Brexit.",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-10T21:43:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2273282/question-time-bbc-licence-fee-brexit"
+    },
+    {
+      "title": "Why packaging is becoming collectable",
+      "excerpt": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "publisher": "BBC Business",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-11T00:02:31+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
+      "excerpt": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments John Healey has refused to guarantee that the government can afford pay rises for millions of public sector workers in line with inflation next year, saying departments will have to make tough choices about what to prioritise. The chancellor said he was confident of beating growth ",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-10T23:21:48+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year"
+    },
+    {
+      "title": "Burnham says it’s time for ‘new phase in UK-Israel relations’ after Eisenkot replaces Netanyahu",
+      "excerpt": "Eisenkot was voted in as Israel’s new prime minister after a tense vote on Thursday",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-10T21:50:34+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/gadi-eisenkot-netanyahu-israel-andy-burnham-b3100743.html"
+    },
+    {
+      "title": "Eisenkot’s next test: ‘repair’ Israel",
+      "excerpt": "The new prime minister and his unwieldy coalition must now try to unite a divided country and mend ties with the world",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-10T22:06:10+00:00",
+      "url": "https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1"
+    },
+    {
+      "title": "New study disproves Elon Musk’s claim that ‘no-one died’ after axing US foreign aid",
+      "excerpt": "Zambia saw a 26 per cent increase in HIV deaths as a result of the cuts",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-10T15:55:10+00:00",
+      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/new-study-disproves-elon-musks-claim-that-no-one-died-after/"
+    },
+    {
+      "title": "Fiona Bruce skewers Phillipson in BBC QT clash - 'waiting lists are longer!'",
+      "excerpt": "Question Time took place in Northampton tonight.",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-10T21:36:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2273280/fiona-bruce-phillipson-corridor-care-nhs"
+    },
+    {
+      "title": "Should you always go to work socials?",
+      "excerpt": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "publisher": "BBC Business",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-11T00:01:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "The Guardian view on social care reform: a constructive cross-party discussion is a good start | Editorial",
+      "excerpt": "If Kemi Badenoch and Nigel Farage oppose a care system funded by taxes, they must propose alternatives On becoming prime minister, Andy Burnham pledged to spend “whatever political capital I have” on fixing England’s social care crisis. At Labour’s September conference, he promised free personal care at home for the over-65s, funded in part by ending the pensions triple lock. The announcement foll",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-10T18:30:34+00:00",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-social-care-reform-a-constructive-cross-party-discussion-is-a-good-start"
+    },
+    {
+      "title": "Sadiq Khan rumoured to be seeking fourth term as London Mayor",
+      "excerpt": "Allies of the mayor said he is excited by Andy Burnham’s devolution plans",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-10T16:35:18+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/sadiq-khan-london-mayor-race-fourth-term-b3100562.html"
+    },
+    {
+      "title": "Gadi Eisenkot wins confidence vote to form new government in Israel",
+      "excerpt": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu’s grip on power",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-10T21:51:37+00:00",
+      "url": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1"
     },
     {
       "title": "Best supermarket Christmas party food 2026? Christmas Canapé Taste Test",
@@ -51,52 +139,44 @@
       "url": "https://www.telegraph.co.uk/recommended/video-reviews/"
     },
     {
-      "title": "New scheme announced in bid to tackle illegal waste sites",
-      "excerpt": "The environment secretary has defended new plans which will see public money used to pay the landfill tax of rubbish that's been illegally dumped.",
-      "publisher": "Sky News UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-09T22:38:00+00:00",
-      "url": "https://news.sky.com/story/government-defends-37m-scheme-to-help-tackle-illegal-waste-sites-13622132"
-    },
-    {
-      "title": "All Eritreans banned from entering UK over asylum seeker row",
-      "excerpt": "Eritrean nationals have been barred from visiting the UK over their government’s refusal to take back criminals and failed asylum seekers, the Home Office says.",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-10T10:40:28+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/uk-eritrea-visa-ban-b3100260.html"
-    },
-    {
-      "title": "Labour’s big lie to ‘working people’ exposed - we can never trust them in power again",
-      "excerpt": "Cast your mind back to the 2024 general election. Can you remember the big promise Labour made to working people?",
+      "title": "I’ve just seen Andy Burnham’s enemies plotting in the Commons tea room - he’s finished",
+      "excerpt": "EXCLUSIVE: Andy Burnham's own MPs are plotting against him in plain sight after realising he is \"out of his depth\", it has been suggested.",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-10T09:32:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2273054/labours-big-lie-working-people-exposed-we-can-never-trust-them-again"
+      "published_at": "2026-12-10T18:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2273234/andy-burnham-enemies-plotting-commons"
     },
     {
-      "title": "Minister says wife's £2m stake in tech firm given NHS deal was declared correctly",
-      "excerpt": "Stephen Kinnock says he properly declared £2m in shares his wife reportedly owns.",
-      "publisher": "BBC UK Politics",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "publisher": "BBC Business",
       "editorial_label": "unknown",
-      "published_at": "2026-12-10T10:13:44+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckz745e7z2g9o?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-11T00:00:21+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_campaign=rss&at_medium=RSS"
     },
     {
-      "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
-      "excerpt": "Source confirms immigration paperwork will be issued to hundreds of foreign prison staff by 31 December deadline UK politics live – latest updates Hundreds of prison officers from overseas in England and Wales hoping to find out whether they will be given permission to continue working beyond the end of this month are to be told that the government will step in to help. The Prison Officers’ Associ",
+      "title": "The Guardian view on vocational GCSEs: new qualifications must lead to good jobs | Editorial",
+      "excerpt": "Lucy Powell will need to learn from the past to make her technical education plans for England work Kemi Badenoch’s response to the education reforms announced last week by Labour’s education secretary, Lucy Powell, was intemperate and insulting. Since neither the Conservatives nor any other party advocates higher education for all, there ought to be common ground on the need for schools to cater ",
       "publisher": "The Guardian UK Politics",
       "editorial_label": "left",
-      "published_at": "2026-12-10T09:59:02+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs"
+      "published_at": "2026-12-10T18:25:34+00:00",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-vocational-gcses-new-qualifications-must-lead-to-good-jobs"
     },
     {
-      "title": "US stocks set to fall as forecasts show more rate rises to come",
-      "excerpt": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections",
+      "title": "Tory MP denounces ‘disgusting’ Reform UK attack after he missed Commons vote for mother’s funeral",
+      "excerpt": "Richard Holden was subject to ‘attack ads’ for missing a vote on the UK-EU relationship on Monday",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-10T14:44:52+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/tory-mp-eu-vote-reform-uk-richard-holden-funeral-b3100384.html"
+    },
+    {
+      "title": "Who’s who in Eisenkot’s cabinet",
+      "excerpt": "The new prime minister has managed to form a five-party coalition that spans the country’s political spectrum",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-10T09:51:11+00:00",
-      "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+      "published_at": "2026-12-10T21:15:28+00:00",
+      "url": "https://www.ft.com/content/328f5aa4-21a5-4001-85f3-035e7789b348?syn-25a6b1a6=1"
     },
     {
       "title": "Biggest upset in FA Cup history as sixth-tier Macclesfield stun holders Palace",
@@ -107,92 +187,12 @@
       "url": "https://www.telegraph.co.uk/football/2026/01/10/macclesfield-v-crystal-palace-live-score-fa-cup-third-round/"
     },
     {
-      "title": "MPs call on UK government to sanction Israeli non-profit accused of promoting illegal settlement activities",
-      "excerpt": "MPs from three parties have joined two major organisations in calling on the British government to translate the promised sanctions against illegal Israeli settlements into \"meaningful action\" against a non-profit organisation accused of promoting activities in such settlements.",
-      "publisher": "Sky News UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-09T15:43:00+00:00",
-      "url": "https://news.sky.com/story/mps-call-on-uk-government-to-sanction-israeli-non-profit-accused-of-promoting-illegal-settlement-activities-13621957"
-    },
-    {
-      "title": "Ofcom ‘not shying away from fight with big tech’ ahead of social media ban",
-      "excerpt": "It has issued 15 fines for breaches of the Online Safety Act, two of which have been paid.",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-10T10:15:19+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/ofcom-lisa-nandy-twitch-reddit-snapchat-b3100244.html"
-    },
-    {
-      "title": "Rupert Lowe’s full plan for huge migrant crackdown in Norfolk as Andy Burnham responds",
-      "excerpt": "The leader of Restore Britain set out a series of measures to make the county a 'hostile environment' for illegal migrants.",
+      "title": "Andy Burnham accused of 'foul cover up' as Manchester City crisis grows",
+      "excerpt": "The Prime Minister has promised answers",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-10T09:10:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2273036/rupert-lowe-full-plan-huge-migrant-crackdown-norfolk"
-    },
-    {
-      "title": "Elephants join search for Indian tiger on the loose for six days",
-      "excerpt": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-10T09:53:36+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "Stephen Kinnock faces scrutiny over wife’s links to NHS cybersecurity firm",
-      "excerpt": "Helle Thorning-Schmidt, former PM of Denmark, is reported to have £2m worth of equity in Palo Alto Networks UK politics live – latest updates The Welsh secretary, Stephen Kinnock, is facing scrutiny over his wife Helle Thorning-Schmidt’s shares in the US cybersecurity firm Palo Alto Networks, which was awarded public sector deals. Thorning-Schmidt, the former prime minister of Denmark, acquired a ",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-10T09:56:47+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/10/stephen-kinnock-scrutiny-wife-helle-thorning-schmidt-palo-alto-networks-nhs"
-    },
-    {
-      "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-      "excerpt": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-10T05:27:33+00:00",
-      "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Liverpool stunned by Porto in worrying mid-season dip",
-      "excerpt": "Liverpool stunned by Porto in worrying mid-season dip",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-10T00:42:23+00:00",
-      "url": "https://www.telegraph.co.uk/football/2026/12/09/liverpool-vs-porto-live-score-latest-champions-league/"
-    },
-    {
-      "title": "Minister says wife’s £2m shares in firm with NHS contract were properly declared",
-      "excerpt": "Health secretary Yvette Cooper said the cabinet minister declared the matter in ‘the proper way’",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-10T10:01:05+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/helle-thorning-schmidt-palo-alto-stephen-kinnock-b3100207.html"
-    },
-    {
-      "title": "Andy Burnham hit by Labour civil war as Cabinet colleagues reject his Brexit betrayal plan",
-      "excerpt": "No fewer than six Cabinet rebels have concerns",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-10T07:54:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2273018/andy-burnham-hit-labour-civil"
-    },
-    {
-      "title": "Investigation under way as Jeffrey Donaldson treated in hospital following prison assault",
-      "excerpt": "The former DUP leader and convicted child sex offender suffered facial injuries and required stitches following an altercation with another inmate",
-      "publisher": "BBC UK News",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-10T08:46:15+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
-      "excerpt": "Chancellor announces £500m of trade and investment during visit to Delhi as delegation seeks more deals in India More than 2,600 jobs will be created in the UK by Indian companies after John Healey’s trade trip to Delhi, the British government has said. The chancellor is in India for an economic and financial dialogue with his counterpart, bringing a business delegation seeking to do more deals in",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-10T07:58:30+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip"
+      "published_at": "2026-12-10T18:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2273219/andy-burnham-accused-foul-cover"
     }
   ]
 }
