@@ -1,46 +1,94 @@
 {
-  "collected_at": "2026-12-16T09:52:43.122547+00:00",
+  "collected_at": "2026-12-16T19:57:07.290065+00:00",
   "scope": "UK publisher editions, articles from the 24 hours before collection",
   "articles": [
     {
-      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-      "excerpt": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
-      "publisher": "BBC UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-16T09:51:25+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "BBC must crack down on stars’ ‘inflated’ salaries under new licence fee deal, Burnham says",
-      "excerpt": "The prime minister said people will not want the corporation to be given a ‘blank cheque’ after he announced plans to introduce a £150 levy on every UK household",
+      "title": "Battlelines drawn over BBC’s future as Labour cuts new tax to £100 for poorest homes",
+      "excerpt": "Tories and Reform UK criticise new levy as ‘BBC poll tax’ – but Labour insist broadcaster ‘will die’ without the new funding model",
       "publisher": "The Independent UK Politics",
       "editorial_label": "unknown",
-      "published_at": "2026-12-16T09:44:04+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/bbc-licence-fee-burnham-stars-salaries-b3103589.html"
+      "published_at": "2026-12-16T19:54:35+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/bbc-licence-fee-levy-charter-burnham-labour-b3103895.html"
     },
     {
-      "title": "Badenoch calls Burnham’s £150 BBC fee a ‘poll tax on every family’ and accuses Labour of breaking manifesto promise – UK politics live",
-      "excerpt": "The PM said there would be some help for vulnerable people who might not be able to afford the payment Lee Anderson, the Reform UK chair, told Sky News this morning that he had not been paying his BBC licence fee for about 10 years – and that he had no intention of paying the new, universal version. Commenting on the government’s plan, he said: It is extortion. That’s what it is. It’s the only pro",
+      "title": "Burnham to bring in laws to increase lobbying transparency after Mandelson scandal",
+      "excerpt": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light on lobbying after the Peter Mandelson scandal. The government promised on Wednesday to increase transparency, with a complete overhaul of the current system which requires only limited disclosure of lobbying activity. Contin",
       "publisher": "The Guardian UK Politics",
       "editorial_label": "left",
-      "published_at": "2026-12-16T09:33:06+00:00",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news"
+      "published_at": "2026-12-16T19:43:18+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal"
     },
     {
-      "title": "Nvidia stock halves from October’s record high",
-      "excerpt": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "excerpt": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "publisher": "BBC World",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-16T19:26:16+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+      "excerpt": "Deal would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-16T09:16:00+00:00",
-      "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1"
+      "published_at": "2026-12-16T19:06:40+00:00",
+      "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1"
     },
     {
-      "title": "Andy Burnham warned 'no Freeview, no fee' as pensioners threaten £150 TV tax revolt",
-      "excerpt": "Every household would pay £150 a year for the BBC under Andy Burnham's plans - but campaigners warn the aerial millions rely on may be switched off",
+      "title": "MP returns to Liberal Democrats after police investigation dropped",
+      "excerpt": "Liberal Democrat MP Cameron Thomas, who was arrested earlier this year, has said police are taking no further action and that he has rejoined the party.",
+      "publisher": "Sky News UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-16T18:14:00+00:00",
+      "url": "https://news.sky.com/story/mp-returns-to-liberal-democrats-after-police-investigation-dropped-13624553"
+    },
+    {
+      "title": "Andy Burnham accused of new Man City 'cover up' after 'secret' meeting",
+      "excerpt": "The Prime Minister met the football club's chairman in Miami just two days ago",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-16T09:08:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2274607/andy-burnham-tv-tax-freeview-pensioners"
+      "published_at": "2026-12-16T17:30:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2274827/andy-burnham-new-man-city"
+    },
+    {
+      "title": "El Niño triggers dengue surge in Peru",
+      "excerpt": "Three-month public health emergency declared as country faces ‘extreme phenomenon’",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-16T15:57:23+00:00",
+      "url": "https://www.telegraph.co.uk/global-health/climate-and-people/el-nino-triggers-dengue-surge-in-peru/"
+    },
+    {
+      "title": "BBC licence fee debate: ‘I still will not pay this robbery’",
+      "excerpt": "High pay for presenters such as Laura Kuenssberg and Fiona Bruce, both of whom have taken a £400,000-plus salary in previous years, emerged as the most frequent theme in recent discussions on the BBC licence fee",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-16T18:53:24+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/burnham-bbc-licence-fee-levy-debate-b3103678.html"
+    },
+    {
+      "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
+      "excerpt": "Conor McGinn, who was MP for St Helens North, kissed and groped woman at a London club in 2022 A former Labour MP has been found guilty of sexually assaulting a parliamentary member of staff. Conor McGinn, 42, was convicted on Wednesday of one count of sexual assault, which he committed in 2022 while he was the MP for St Helens North, Merseyside. Continue reading...",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-16T19:24:07+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member"
+    },
+    {
+      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "excerpt": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "publisher": "BBC World",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-16T19:24:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Imperial Brands receives new £28.5bn takeover offer",
+      "excerpt": "Altria and Japan Tobacco submit third bid for London-listed group",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-16T17:32:24+00:00",
+      "url": "https://www.ft.com/content/2e267d3d-3db7-41cc-80b6-24e12e50a836?syn-25a6b1a6=1"
     },
     {
       "title": "'No contingency plan' for UK's 'alarmingly exposed' food supply, MPs warn",
@@ -51,148 +99,100 @@
       "url": "https://news.sky.com/story/uks-alarmingly-exposed-food-supply-at-risk-from-extreme-weather-and-cyber-attacks-mps-warn-13624286"
     },
     {
-      "title": "Rayan Cherki proves worth in City’s thrashing of 10-man Bradford",
-      "excerpt": "Rayan Cherki proves worth in City’s thrashing of 10-man Bradford",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-15T22:38:28+00:00",
-      "url": "https://www.telegraph.co.uk/football/2026/12/15/man-city-vs-bradford-live-score-latest-carabao-cup-updates/"
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "excerpt": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-16T09:49:23+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "How much will the new TV licence cost? Here’s how Andy Burnham will reform BBC funding",
-      "excerpt": "The prime minister says the move allows the government to ‘permanently reduce the fee’",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-16T09:33:23+00:00",
-      "url": "https://www.independent.co.uk/news/uk/home-news/tv-licence-fee-bbc-burnham-levy-changes-b3103591.html"
-    },
-    {
-      "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
-      "excerpt": "Culture secretary says risk to lives and economy ‘too serious to ignore’ amid fears broadband provider could collapse Business live – latest updates Lisa Nandy has cleared BT’s takeover of TalkTalk despite concerns raised by the competition watchdog, after warnings the collapse of the broadband provider could put lives at risk and collapse national infrastructure. The culture secretary was told as",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-16T08:31:18+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy"
-    },
-    {
-      "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
-      "excerpt": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-16T07:12:40+00:00",
-      "url": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Andy Burnham's £150 'tv poll tax' - it's not just the public who will pay the price",
-      "excerpt": "Fury has erupted over at the Prime Minister's decision to charge every household",
+      "title": "Andy Burnham's two tier BBC tax is a slap in the face for six million people",
+      "excerpt": "VOICE OF THE EXPRESS: The Prime Minister's plan will see poor people up in court.",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-16T08:38:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2274593/andy-burnhams-150-tv-poll"
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2274809/andy-burnhams-two-tier-bbc"
     },
     {
-      "title": "Surprise jump in unemployment ahead of Labour’s workers’ rights overhaul",
-      "excerpt": "Surprise jump in unemployment ahead of Labour’s workers’ rights overhaul",
+      "title": "Inflation stalls unexpectedly as fuel prices fall",
+      "excerpt": "Inflation stalls unexpectedly as fuel prices fall",
       "publisher": "The Telegraph",
       "editorial_label": "right",
-      "published_at": "2026-12-15T14:08:39+00:00",
-      "url": "https://www.telegraph.co.uk/business/2026/12/15/job-vacancies-rayner-employment-rights-ons-ftse-100-markets/"
+      "published_at": "2026-12-16T12:02:43+00:00",
+      "url": "https://www.telegraph.co.uk/business/2026/12/16/uk-inflation-cpi-interest-rates-bank-of-england-ftse-100/"
     },
     {
-      "title": "UK inflation rate remains at 3.6%",
-      "excerpt": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "title": "Andy Burnham 10-year plan: Government cuts expected but no roadmap to lower taxes",
+      "excerpt": "Mr Burnham will publish the ‘Plan for Britain’ on Thursday, which he hopes will chart a course for the country over the next decade",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-16T18:38:47+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-10-year-plan-b3104091.html"
+    },
+    {
+      "title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
+      "excerpt": "Corporation was cut out of final discussions and is now drawing up projections for impact of proposals • Beyond the licence fee: five key measures proposed for the BBC’s future The BBC has been scrambling to work out whether it will be better off under the government’s plan to force every household to fund the broadcaster, as ministers unveiled the first cut to its licence fee in history. Lisa Nan",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-16T18:42:04+00:00",
+      "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee"
+    },
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "excerpt": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
       "publisher": "BBC Business",
       "editorial_label": "unknown",
-      "published_at": "2026-12-16T09:11:30+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-16T19:05:16+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_campaign=rss&at_medium=RSS"
     },
     {
-      "title": "How Burnham’s 10-year plan could cut the cost of living",
-      "excerpt": "The prime minister has said his roadmap to 2036 is ‘all about being honest with people’",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-16T09:28:38+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/cost-of-living-labour-burnham-10-year-plan-changes-b3103202.html"
-    },
-    {
-      "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
-      "excerpt": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections in France. The prime minister said that he still believed it was the right path for Britain to forge closer ",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-16T07:12:46+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit"
-    },
-    {
-      "title": "What should Europe do about China?",
-      "excerpt": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
+      "title": "Nvidia executive takes on duties of employee Huang had affair with",
+      "excerpt": "Chip group temporarily shifts responsibilities of Kimberly Powell, with whom the CEO had an affair and who is now on leave",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-16T05:00:25+00:00",
-      "url": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1"
+      "published_at": "2026-12-16T17:23:10+00:00",
+      "url": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1"
     },
     {
-      "title": "Should every household be forced to fund the BBC?",
-      "excerpt": "Have your say in our online poll on whether every household should be forced to fund the BBC",
+      "title": "Andy Burnham won't rule out 'serious cuts' in long awaited 10-year plan",
+      "excerpt": "The Prime Minister is due to announce his long-awaited blueprint for Britain.",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-16T08:25:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2274588/should-every-household-be-forced-bbc"
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2274748/andy-burnham-wont-rule-out"
     },
     {
-      "title": "About International money transfers",
-      "excerpt": "Fast, straightforward and reliable international payments",
+      "title": "Poor diet linked to one in seven adult deaths, new study reveals",
+      "excerpt": "Consuming too much salt and too little fibre contributes to roughly one in seven deaths in adults worldwide, according to Lancet research",
       "publisher": "The Telegraph",
       "editorial_label": "right",
-      "published_at": "2026-12-15T10:30:00+00:00",
-      "url": "https://www.telegraph.co.uk/financial-services/currency-exchange/international-money-transfers/about-international-money-transfers/"
+      "published_at": "2026-12-16T11:49:59+00:00",
+      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/poor-diet-linked-to-one-in-seven-adult-deaths-lancet-study/"
     },
     {
-      "title": "Government to propose £150 fee on all households to fund BBC",
-      "excerpt": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-      "publisher": "BBC Business",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-16T09:09:25+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "TV licence latest: Burnham defends new £150 tax to fund BBC",
-      "excerpt": "The prime minister has suggested that poorer households will be given exemptions from the fee",
+      "title": "Burnham and Man City chairman cross paths at G20 after details of meetings published",
+      "excerpt": "Burnham published details of his meetings with Manchester City officials last week",
       "publisher": "The Independent UK Politics",
       "editorial_label": "unknown",
-      "published_at": "2026-12-16T09:25:58+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/tv-licence-fee-bbc-andy-burnham-live-updates-b3103548.html"
+      "published_at": "2026-12-16T18:35:14+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/burnham-khaldoon-al-mubarak-man-city-g20-summit-b3104102.html"
     },
     {
-      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-      "excerpt": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard re",
+      "title": "The Guardian view on funding the BBC: a botched public argument has jeopardised trust | Editorial",
+      "excerpt": "The government’s chaotic handling of charter renewal is making it hard to justify the case for universal contribution to pay for a vital service A political row over BBC funding at a time of straitened public and household finances is a problem the government could have seen coming from a long way off. The process of charter renewal was set in motion a year ago with a green paper promising sustain",
       "publisher": "The Guardian UK Politics",
       "editorial_label": "left",
-      "published_at": "2026-12-16T06:02:47+00:00",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+      "published_at": "2026-12-16T18:35:33+00:00",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-funding-the-bbc-a-botched-public-argument-has-jeopardised-trust"
     },
     {
-      "title": "Far-right German regional premier moves to dismantle public broadcasters",
-      "excerpt": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
+      "title": "Man who plotted terror attacks jailed for 20 years",
+      "excerpt": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
+      "publisher": "BBC UK News",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-16T18:44:57+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+      "excerpt": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-16T05:00:25+00:00",
-      "url": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Labour MP booted out of Commons for wearing jeans - 'unbelievable'",
-      "excerpt": "The MP insisted he had done nothing wrong, pointing out that the rules are different for MPs attending votes",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-16T08:09:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2274580/labour-mp-booted-out-commons-wearing-jeans"
+      "published_at": "2026-12-16T16:36:33+00:00",
+      "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
     }
   ]
 }
