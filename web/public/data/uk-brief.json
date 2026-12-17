@@ -1,14 +1,46 @@
 {
-  "collected_at": "2026-12-17T15:52:34.908228+00:00",
+  "collected_at": "2026-12-17T20:37:52.517205+00:00",
   "scope": "UK publisher editions, articles from the 24 hours before collection",
   "articles": [
     {
-      "title": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-      "excerpt": "The prime minister says his 200-page plan will \"turn Britain round\" - but the Tories dismiss it as \"a Christmas wish list\".",
-      "publisher": "BBC UK Politics",
+      "title": "Medics viewed tiger attack victim's body without permission, inquest told",
+      "excerpt": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
+      "publisher": "BBC UK News",
       "editorial_label": "unknown",
-      "published_at": "2026-12-17T15:52:18+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-17T20:27:27+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+      "excerpt": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-17T20:23:54+00:00",
+      "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Burnham plan to abolish Lords prompts concern from Buckingham Palace",
+      "excerpt": "Proposal to replace parliament’s upper chamber with senate foreshadows showdown with King Charles Andy Burnham has promised to “build a more hopeful” Britain as he set out his sweeping plan for the country, which drew immediate concern from Buckingham Palace over his commitment to abolish the House of Lords. The proposal to replace parliament’s upper chamber with a senate of the nations and region",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-17T20:11:32+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+    },
+    {
+      "title": "Meta warned after image of mother’s late son used in Muse AI advert",
+      "excerpt": "The government told Meta it has ‘a moral as well as legal responsibility’ to protect people’s privacy following the incident",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-17T18:40:31+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/meta-muse-ai-government-lisa-kenevan-son-b3104832.html"
+    },
+    {
+      "title": "Fatal anthrax outbreak in Kenya linked to contaminated hippo meat",
+      "excerpt": "Five people have died and more than 150 people are unwell after consuming meat from a carcass found floating in a river",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-17T16:09:49+00:00",
+      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/kenya-anthrax-outbreak-linked-to-contaminated-hippo-meat/"
     },
     {
       "title": "Andy Burnham's No10 refuses to say if officials vetted influencers' videos of 10-year plan",
@@ -19,38 +51,6 @@
       "url": "https://www.express.co.uk/news/politics/2275128/no10-influencer-videos-vetted-burnham-plan"
     },
     {
-      "title": "Failing water companies to become public-owned or not-for-profit, says Burnham",
-      "excerpt": "PM says sector in England and Wales will shift to ‘mixed market’ and decisions taken ‘on a case-by-case basis’ Burnham promises to ‘build a more hopeful Britain’ by investing in young people UK politics live – latest updates Andy Burnham has said the government will bring failing water companies into public or not-for-profit ownership in a proposed shake-up of the water industry in England and Wal",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-17T15:32:21+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan"
-    },
-    {
-      "title": "Andy Burnham’s 10-year plan: The biggest changes he wants to make to Britain",
-      "excerpt": "The prime minister says that his Plan for Britain will ‘put power back into people’s hands’ - but what changes did he set out in his speech?",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-17T15:32:08+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/burnham-10-year-plan-speech-news-house-of-lords-b3104697.html"
-    },
-    {
-      "title": "Deadlier than Ebola, yet barely anyone knows its name",
-      "excerpt": "As mortality rates go, this bacterium’s is incredibly high. So why is it not making the headlines?",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-17T15:22:00+00:00",
-      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/deadlier-than-ebola-yet-barely-anyone-knows-its-name/"
-    },
-    {
-      "title": "Bank of England holds rates steady at 4%",
-      "excerpt": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-17T15:05:13+00:00",
-      "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1"
-    },
-    {
       "title": "Blair was keen to build strong relationship with Putin, newly released files reveal",
       "excerpt": "Tony Blair was keen to build a strong relationship with Vladimir Putin when he became Russian president and wanted to create a \"firm basis for doing business\", newly released documents reveal.",
       "publisher": "Sky News UK Politics",
@@ -59,12 +59,44 @@
       "url": "https://news.sky.com/story/blair-was-keen-to-build-strong-relationship-with-putin-newly-released-files-reveal-13624701"
     },
     {
-      "title": "Former detective jailed for upskirting girl, 12, and trying to cover it up",
-      "excerpt": "Det Con Lee Harshey-Jones used his phone to film beneath the clothing of a 12-year-old girl.",
-      "publisher": "BBC UK News",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "excerpt": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "publisher": "BBC World",
       "editorial_label": "unknown",
-      "published_at": "2026-12-17T15:40:04+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyjj6gr062o?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-17T19:29:17+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Congress overrides Trump’s Epstein bill veto",
+      "excerpt": "Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-17T19:30:26+00:00",
+      "url": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Higher benefits will go to people who have paid into system under Burnham’s plan",
+      "excerpt": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy Burnham has said as he used his 10-year plan to outline a radically different vision of Britain’s welfare state. Burnham announced a new type of benefit that will be used to top up",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-17T19:31:24+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan"
+    },
+    {
+      "title": "Britain’s short-term politics could derail Andy Burnham’s ambitious 10-year plan",
+      "excerpt": "Research suggests British voters expect improvements within two years, writes Matthew Barnfield of The Conversation",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-17T17:05:01+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-ten-year-plan-b3104763.html"
+    },
+    {
+      "title": "Bank of England keeps interest rates on hold",
+      "excerpt": "Bank of England keeps interest rates on hold",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-17T15:34:40+00:00",
+      "url": "https://www.telegraph.co.uk/business/2026/12/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets/"
     },
     {
       "title": "Andy Burnham’s 10-year plan is nothing more than a plan for 10 years of tax rises",
@@ -75,38 +107,6 @@
       "url": "https://www.express.co.uk/news/politics/2275125/andy-burnham-10-year-plan-kemi-badenoch"
     },
     {
-      "title": "Burnham’s plan to replace Lords with elected senate risks royal showdown",
-      "excerpt": "PM plans to replace unelected peers with chamber of national and regional representatives voted for in general elections • UK politics live – latest updates Andy Burnham has pledged to replace the House of Lords with a senate of the nations and regions by 2030, saying he is “prepared to run through treacle” to make it happen as he prepares for a showdown with the king and Britain’s unelected peers",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-17T15:14:43+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan"
-    },
-    {
-      "title": "Train fares calculator: How much will you save under the 60p a mile cap?",
-      "excerpt": "Burnham’s home city of Manchester is the biggest winner from the 60p cap, with a saving of £79.60 each way on an advance single ticket to London but most passengers won’t see any saving at all",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-17T14:57:53+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/train-fares-calculator-burnham-60p-cap-b3104316.html"
-    },
-    {
-      "title": "What is the PJ.2.1 Covid strain? Symptoms and what to know as the variant hits the UK",
-      "excerpt": "Nicknamed ‘perijove’ – or Canadian Covid – the new mutation has begun to spread in Britain and the rest of Europe",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-17T10:57:31+00:00",
-      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/pj21-covid-strain-variant-symptoms-uk-outbreak-treatment/"
-    },
-    {
-      "title": "ECB raises interest rates a quarter point to 2.75%",
-      "excerpt": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-17T14:55:16+00:00",
-      "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1"
-    },
-    {
       "title": "Hype or hope? Burnham's 10-year plan",
       "excerpt": "👉Listen to Politics at Sam and Anne's on your podcast app👈",
       "publisher": "Sky News UK Politics",
@@ -115,12 +115,44 @@
       "url": "https://news.sky.com/story/hype-or-hope-burnhams-10-year-plan-13624472"
     },
     {
-      "title": "Jail and health board fined £460,000 over prisoner Covid death",
-      "excerpt": "The case of Calum Inglis, who died with Covid in an Edinburgh jail, is believed to be the first successful prosecution of its kind in the UK.",
+      "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
+      "excerpt": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
       "publisher": "BBC UK News",
       "editorial_label": "unknown",
-      "published_at": "2026-12-17T15:18:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-17T19:25:59+00:00",
+      "url": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+      "excerpt": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-17T18:19:59+00:00",
+      "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
+      "excerpt": "Wandsworth council warns that inability to raise rates means it could be pushed to bankruptcy Six councils seeking to impose extraordinary council tax rises of up to 150% have been blocked from doing so without a referendum after a government U-turn. Some of the councils expressed outrage after being “blindsided” by the decision, meaning they will only be able to raise the tax by 5% plus £150 with",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-17T19:29:19+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises"
+    },
+    {
+      "title": "Palace makes dramatic intervention over Burnham’s plan to abolish House of Lords",
+      "excerpt": "A proposal to replace the House of Lords with an indirectly elected senate was the biggest surprise in Andy Burnham’s 10-year plan – but he was warned it could bring a ‘US-style gridlock’ to Parliament",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-17T16:37:19+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/king-charles-andy-burnham-lords-senate-plan-b3104673.html"
+    },
+    {
+      "title": "Deadlier than Ebola, yet barely anyone knows its name",
+      "excerpt": "As mortality rates go, this bacterium’s is incredibly high. So why is it not making the headlines?",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-17T15:22:00+00:00",
+      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/deadlier-than-ebola-yet-barely-anyone-knows-its-name/"
     },
     {
       "title": "Andy Burnham blasted for 'spiteful, malicious attack' in furious migrant housing row",
@@ -131,68 +163,36 @@
       "url": "https://www.express.co.uk/news/politics/2275120/Migrants-Labour-row-Home-Office-asylum-crossings-Channel-Andy-Burnham"
     },
     {
-      "title": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
-      "excerpt": "Housing, transport, energy and water: people feel so many essentials are out of their control. Our plan offers hope for communities to achieve their ambitions Today we publish Hope for Britain, our 10-year plan to end years of drift and decline and give our country an entirely new direction. The thread running through this plan is something the British people have been denied for far too long: con",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-17T13:31:29+00:00",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/britain-10-year-plan-andy-burnham-housing-transport-energy-water"
-    },
-    {
-      "title": "Burnham forced to deny he is reviving controversial Rwanda plan for migrant deportations",
-      "excerpt": "The 10-year plan appears to refer to a scheme, involving five EU countries, which involves sending illegal migrants to hubs in Rwanda",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-17T13:53:22+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-rwanda-migrant-deportations-b3104594.html"
-    },
-    {
-      "title": "Nyoni tiptoes his way into fans’ hearts with magical goal as Liverpool reach semi-final",
-      "excerpt": "Nyoni tiptoes his way into fans’ hearts with magical goal as Liverpool reach semi-final",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-16T22:40:08+00:00",
-      "url": "https://www.telegraph.co.uk/football/2026/12/16/liverpool-vs-bournemouth-live-score-latest-carabao-cup/"
-    },
-    {
-      "title": "AI’s new model: Breaking windows and then getting paid to fix them",
-      "excerpt": "The cost of defending against proliferating cyber threats will eat into the tech’s much trumpeted economic gains",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-17T13:49:19+00:00",
-      "url": "https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1"
-    },
-    {
-      "title": "PM speaks to Manchester City chairman for first time since financial ruling",
-      "excerpt": "Prime Minister Andy Burnham has spoken to Manchester City chairman Khaldoon Al Mubarak for the first time since the Premier League publicly implicated the Abu Dhabi official in the club's financial rule breaches, Sky News can reveal.",
-      "publisher": "Sky News UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-16T19:18:00+00:00",
-      "url": "https://news.sky.com/story/pm-speaks-to-manchester-city-chairman-for-first-time-since-financial-ruling-13624575"
-    },
-    {
-      "title": "Alleged targeting of Algerians by British Transport Police investigated",
-      "excerpt": "Sergeants allegedly told officers to target Algerians for stop and search, the police watchdog says.",
+      "title": "Will PM's 10-year plan build more council homes in England?",
+      "excerpt": "Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest £60bn in social and affordable housing over the next decade.",
       "publisher": "BBC UK News",
       "editorial_label": "unknown",
-      "published_at": "2026-12-17T14:59:10+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-17T18:48:11+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_campaign=rss&at_medium=RSS"
     },
     {
-      "title": "Which Brexit option do you back as Andy Burnham sets out bombshell plan",
-      "excerpt": "Readers can vote in our online poll on Brexit after the PM set out options for the future relationship with the EU",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-17T15:17:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2275114/brexit-andy-burnham-eu"
+      "title": "Palace seeks assurances over Burnham plan to replace House of Lords",
+      "excerpt": "Proposal to overhaul upper chamber has sparked major constitutional row",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-17T15:36:40+00:00",
+      "url": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1"
     },
     {
-      "title": "John Prescott was given emergency powers to authorise nuclear strikes, files reveal",
-      "excerpt": "Documents released by the National Archives show Tony Blair nominated three ministers to act should he be incapacitated John Prescott was one of three cabinet ministers under Tony Blair given the authority to launch Britain’s nuclear deterrent should the prime minister be incapacitated, newly released files show. The former deputy prime minister, whose hair-trigger temper earned him the sobriquet ",
+      "title": "With his blueprint for Britain, Burnham is turning left as Europe veers right",
+      "excerpt": "PM’s progressive 10-year plan represents a huge gamble that a bold, interventionist platform can unite the country UK politics live – latest updates In a cavernous museum storage depot in east London, surrounded by historic cultural artefacts, Britain’s prime minister made his pitch for the future. While technically Andy Burnham was setting out his 10-year plan for the country, the gravity of the ",
       "publisher": "The Guardian UK Politics",
       "editorial_label": "left",
-      "published_at": "2026-12-17T12:00:39+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives"
+      "published_at": "2026-12-17T18:49:22+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/17/blueprint-for-britain-burnham-turning-left-europe-veers-right-10-year-plan"
+    },
+    {
+      "title": "Andy Burnham’s 10-year plan: The biggest changes he wants to make to Britain",
+      "excerpt": "The prime minister says that his Plan for Britain will ‘put power back into people’s hands’ - but what changes did he set out in his speech?",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-17T15:32:08+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/burnham-10-year-plan-speech-news-house-of-lords-b3104697.html"
     }
   ]
 }
