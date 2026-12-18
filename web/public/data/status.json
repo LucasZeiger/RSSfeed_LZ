@@ -1,22 +1,24 @@
 {
-  "state": "ok",
-  "attempted_at": "2026-12-18T00:45:14.657098+00:00",
+  "state": "partial",
+  "attempted_at": "2026-12-18T06:43:56.998547+00:00",
   "last_success_at": "2026-12-18T00:45:14.657098+00:00",
-  "errors": [],
+  "errors": [
+    "express-uk-politics: HTTPStatusError; previous articles retained"
+  ],
   "source_results": {
     "bbc-world": "29 entries",
     "guardian-us": "33 entries",
     "fox-politics": "25 entries",
     "bbc-business": "36 entries",
-    "orf": "25 entries",
-    "standard": "153 entries",
+    "orf": "26 entries",
+    "standard": "151 entries",
     "bbc-uk-politics": "42 entries",
     "sky-uk-politics": "not modified",
     "guardian-uk-politics": "21 entries",
-    "telegraph": "23 entries",
-    "express-uk-politics": "10 entries",
+    "telegraph": "24 entries",
+    "express-uk-politics": "failed",
     "telegraph-uk-politics": "not modified",
-    "bbc-uk": "31 entries",
+    "bbc-uk": "33 entries",
     "independent-uk-politics": "16 entries",
     "financial-times": "9 entries"
   },
