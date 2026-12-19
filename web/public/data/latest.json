@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-19T19:52:31.937043+00:00",
+  "generated_at": "2026-12-19T23:09:29.951528+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -215,6 +215,419 @@
   ],
   "articles": [
     {
+      "id": "32c022d93ccd29bdfc64",
+      "source_id": "orf",
+      "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
+      "url": "https://orf.at/stories/3451542/",
+      "summary": "",
+      "published_at": "2026-12-19T22:49:13+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "7e44e21b0b9cd41d9dac",
+      "source_id": "guardian-us",
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activ",
+      "published_at": "2026-12-19T22:47:05+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "Associated Press",
+      "categories": [
+        "US news",
+        "US military",
+        "US foreign policy",
+        "Trump administration",
+        "Donald Trump"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "b0f31f9c3088f77f7e0b",
+      "source_id": "guardian-us",
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+      "summary": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his likely presidential bid as he focused on promoting his vision for the Republican party. Following devastating Republican defeats in November’s midterm elections, the US vice-president has urged the party to refocus on voters’ economic struggles while also being careful to maintain his allegiance to Donald",
+      "published_at": "2026-12-19T22:38:37+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "Marina Dunbar",
+      "categories": [
+        "JD Vance",
+        "US news",
+        "US politics",
+        "Trump administration",
+        "Republicans"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "99502749afd35f41a7c7",
+      "source_id": "fox-politics",
+      "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
+      "url": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
+      "summary": "Vice President JD Vance delivered a deeply personal message of hope to young Americans Saturday at Turning Point USA's AmericaFest, invoking the legacy of his late friend Charlie Kirk and pledging to restore the promise of the American dream for the next generation. Speaking without a teleprompter in Phoenix, Arizona, Vance drew on his humble upbringing and the personal sacrifices of joining President Donald Trump's ticket as he urged fellow conservatives to keep the faith following November's disappointing midterm election results. \"What we are fighting for, ladies and gentlemen, is a group o",
+      "published_at": "2026-12-19T22:32:26+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "c4a97dc7-d20c-5bd6-ae8a-ab1d17d93969",
+        "fnc",
+        "Fox News",
+        "fox-news/person/jd-vance",
+        "fox-news/politics/turning-point-usa",
+        "fox-news/media/charlie-kirk",
+        "fox-news/us/us-regions/southwest/arizona",
+        "fox-news/politics/elections/republicans",
+        "fox-news/person/donald-trump",
+        "fox-news/politics"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "369aa53641a7ab3fe308",
+      "source_id": "orf",
+      "title": "US-Geheimdienste verdächtigen Moskau",
+      "url": "https://orf.at/stories/3451540/",
+      "summary": "Einem Bericht der „New York Times“ zufolge machen US-Geheimdienste Russland für die verheerende Explosionsserie in einer Sprengstofffabrik vor einer Woche nahe Belgrad verantwortlich. Der Verdacht falle auf den russischen Militärgeheimdienst GRU. Serbien möchte eine internationale Untersuchung der Katastrophe.",
+      "published_at": "2026-12-19T22:13:18+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "aa139c6760ff32a111d5",
+      "source_id": "standard",
+      "title": "Barcelona lässt gegen Real Sociedad auch in Unterzahl nichts anbrennen",
+      "url": "https://www.derstandard.at/story/3000000355169/barcelona-laesst-gegen-real-sociedad-auch-in-unterzahl-nichts-anbrennen?ref=rss",
+      "summary": "Die Katalanen spielten mehr als eine Halbzeit in Unterzahl, festigten aber die Tabellenführung. Raphinha erzielte einen Blitz-Doppelpack",
+      "published_at": "2026-12-19T22:10:19+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "0b8093037a834cd1bcab",
+      "source_id": "fox-politics",
+      "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
+      "url": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+      "summary": "The Supreme Court and the Department of Justice (DOJ) are locked in a secret standoff as the justices move to limit a federal investigation into who leaked the 2022 draft opinion overturning the federal right to an abortion, The New York Times reported. In a sharply worded Oct. 23 memo signed by Supreme Court in-house counsel Ethan Torrey, the court asserted that \"judicial deliberative privilege\" bars current and former clerks and staff from discussing many topics about the court and Dobbs v. Jackson Women’s Health Organization with investigators. The memo, marked \"Confidential,\" placed anythi",
+      "published_at": "2026-12-19T22:05:18+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "27e9b8e4-31ff-546f-8147-5d5b215185b6",
+        "fnc",
+        "Fox News",
+        "fox-news/politics/judiciary/supreme-court",
+        "fox-news/politics/justice-department",
+        "fox-news/politics/judiciary",
+        "fox-news/politics/executive/law",
+        "fox-news/politics",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "82bc14800d9d00050789",
+      "source_id": "bbc-uk",
+      "title": "King's Christmas message to come from Highgrove for first time",
+      "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_campaign=rss&at_medium=RSS",
+      "summary": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
+      "published_at": "2026-12-19T22:02:29+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "800396df8a7491e497a0",
+      "source_id": "standard",
+      "title": "Juventus siegt bei AS Roma deutlich, Milan mit Remis gegen Como",
+      "url": "https://www.derstandard.at/story/3000000355168/fu223ball-juve-gewann-bei-as-roma-30-milan-gegen-como-11?ref=rss",
+      "summary": "Kolo Muani, Woltemade und Conceicao erzielten die Tore für die Turiner, die als Sechste sechs Punkte hinter Como und der viertplatzierten Roma liegen",
+      "published_at": "2026-12-19T21:58:10+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "1b704fac8a0a8ff8e88b",
+      "source_id": "bbc-uk",
+      "title": "Strictly Come Dancing crowns its latest winner",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_campaign=rss&at_medium=RSS",
+      "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+      "published_at": "2026-12-19T21:49:01+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "abbadd6e16f727bca287",
+      "source_id": "orf",
+      "title": "Gericht stoppt Betrieb in großer Kupfermine in Chile",
+      "url": "https://orf.at/stories/3451538/",
+      "summary": "",
+      "published_at": "2026-12-19T21:45:07+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Umwelt"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "2822ffa803890e210060",
+      "source_id": "orf",
+      "title": "Kubas Präsident droht im Falle eines Angriffs mit „Hölle“",
+      "url": "https://orf.at/stories/3451536/",
+      "summary": "",
+      "published_at": "2026-12-19T21:34:36+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "334f59ee318fe79d8b1b",
+      "source_id": "guardian-us",
+      "title": "WNBA star A’ja Wilson and NBA’s Bam Adebayo announce they are expecting first child",
+      "url": "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba",
+      "summary": "Five-time WNBA MVP and Heat star due next year Star couple grew close at Tokyo Olympics in 2021 Wilson yet to announce plans for return to court A’ja Wilson is having a baby. The five-time WNBA MVP from the Las Vegas Aces and longtime partner Bam Adebayo of the Miami Heat revealed on Saturday they are expecting their first child. The couple have been together since initially becoming close at the Tokyo Olympics held in 2021 and got engaged earlier this year. Continue reading...",
+      "published_at": "2026-12-19T21:13:15+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "Agencies",
+      "categories": [
+        "A’ja Wilson",
+        "WNBA",
+        "NBA",
+        "Basketball",
+        "Las Vegas Aces",
+        "Miami Heat",
+        "Sport",
+        "US sports"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "848e0ec7b48b9aaf31f8",
+      "source_id": "orf",
+      "title": "Proteste gegen Regierung gehen weiter",
+      "url": "https://orf.at/stories/3451520/",
+      "summary": "Tausende Anhängerinnen und Anhänger des abgewählten Regierungschefs Benjamin Netanjahu haben am Samstagabend in Tel Aviv erneut gegen die neue israelische Regierung demonstriert. Netanjahu rief dazu auf, so lange weiter zu demonstrieren, bis die Regierung gestürzt sei. Als Hauptgrund nennen die Demonstrierenden die parlamentarische Abhängigkeit der Regierung von arabischen Parteien.",
+      "published_at": "2026-12-19T21:05:01+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "0eb082d5f7da936e2f1b",
+      "source_id": "express-uk-politics",
+      "title": "New petition launched to try and stop Andy Burnham 'surrender' to European Union",
+      "url": "https://www.express.co.uk/news/politics/2275578/brexit-petition-andy-burnham-eu",
+      "summary": "A Brexit wars veteran has warned a proposed new law is an 'attack on parliamentary sovereignty'.",
+      "published_at": "2026-12-19T21:00:00+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "David Williamson",
+      "categories": [
+        "Politics",
+        "Brexit News",
+        "Andy Burnham",
+        "European Union",
+        "Sir Bill Cash",
+        "EU-UK deal",
+        "parliamentary sovereignty",
+        "Brexit petition"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "7e237e15de0c3394b518",
+      "source_id": "standard",
+      "title": "Explosionen in Serbien: Russland unter Verdacht, Serbien will internationale Untersuchung",
+      "url": "https://www.derstandard.at/story/3000000355166/explosionen-in-serbien-russland-unter-verdacht-serbien-will-internationale-untersuchung?ref=rss",
+      "summary": "Nach der Explosionsserie in einer serbischen Sprengstofffabrik mit 16 Toten vermuten US-Geheimdienste Russland hinter dem Anschlag. Belgrad will die Ermittlungen nun international aufstellen",
+      "published_at": "2026-12-19T20:39:05+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "fc743960cb339979b8e8",
+      "source_id": "bbc-world",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_campaign=rss&at_medium=RSS",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "published_at": "2026-12-19T20:38:17+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "7da54134614a1b898495",
+      "source_id": "telegraph",
+      "title": "Intelligent nuisance Gakpo has last word against Spurs again",
+      "url": "https://www.telegraph.co.uk/football/2026/12/19/liverpool-vs-tottenham-live-score-premier-league-updates/",
+      "summary": "Intelligent nuisance Gakpo has last word against Spurs again",
+      "published_at": "2026-12-19T20:18:01+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "Alex Connor",
+      "categories": [
+        "topics:organisations/liverpool-fc",
+        "topics:organisations/tottenham-hotspur-fc",
+        "topics:events/premier-league",
+        "structure:apple-news-free",
+        "structure:sport",
+        "structure:football"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "0fa05cae3c129e915ce7",
+      "source_id": "guardian-uk-politics",
+      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+      "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. The prime minister is facing opposition calls for a “leak inquiry” after anonymous government sources were quoted as being critical of Buckingham Palace’s intervention over the proposals. Continue reading...",
+      "published_at": "2026-12-19T20:11:49+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "Nadeem Badshah and agency",
+      "categories": [
+        "House of Lords",
+        "Monarchy",
+        "Constitutional reform",
+        "King Charles III",
+        "Andy Burnham",
+        "Labour",
+        "Kemi Badenoch",
+        "Politics",
+        "UK news"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "35343426116356a7bf44",
+      "source_id": "fox-politics",
+      "title": "Vance challenges AmericaFest heckler to take the stage: ‘Get your a-- on up here’",
+      "url": "https://www.foxnews.com/politics/vance-challenges-americafest-heckler-take-stage-get-your-a-up-here",
+      "summary": "Vice President JD Vance challenged hecklers to debate him onstage Saturday after repeated interruptions during his speech at Turning Point USA's AmericaFest in Phoenix, Arizona, where Fox News witnessed at least 100 people being escorted out by security. \"I hear the few ankle biters out there,\" Vance said before singling out one heckler. \"Rather than interrupt the speech that all these thousands of people came to hear, why don't you get your a-- on up here and speak for yourself? Come on, my friend.\" Members of the audience erupted into chants of \"USA\" as security escorted hecklers out of the ",
+      "published_at": "2026-12-19T20:01:36+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "09517770-9461-5f28-8ad6-c520e3457074",
+        "fnc",
+        "Fox News",
+        "fox-news/person/jd-vance",
+        "fox-news/politics/turning-point-usa",
+        "fox-news/politics/elections/republicans",
+        "fox-news/us/us-regions/southwest/arizona",
+        "fox-news/politics",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "9a48c73bf44da6419992",
+      "source_id": "express-uk-politics",
+      "title": "Kemi Badenoch demands Andy Burnham sack Labour insider briefing against King Charles",
+      "url": "https://www.express.co.uk/news/politics/2275587/kemi-badenoch-demands-andy-burnham",
+      "summary": "Kemi Badenoch says 'any minister of mine who behaved in this way would be sacked' as Labour battles to save Lords abolition plans after Royal intervention.",
+      "published_at": "2026-12-19T20:00:00+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "David Williamson",
+      "categories": [
+        "Politics",
+        "King Charles III",
+        "House of Lords",
+        "Kemi Badenoch",
+        "Andy Burnham",
+        "King Charles",
+        "House of Lords reform"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
       "id": "3b7b7173b510a1a93ef1",
       "source_id": "orf",
       "title": "Schweinefleischskandal erschüttert China",
@@ -350,6 +763,29 @@
       "category": "Politics"
     },
     {
+      "id": "562c4c7be5f2627bd8fd",
+      "source_id": "express-uk-politics",
+      "title": "Fury as Lisa Nandy flies to World Cup on £25k luxury flights funded by taxpayer",
+      "url": "https://www.express.co.uk/news/politics/2275609/lisa-nandy-world-cup-flights",
+      "summary": "She flew business class.",
+      "published_at": "2026-12-19T18:52:00+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "Sarah Barltrop",
+      "categories": [
+        "Politics",
+        "Lisa Nandy",
+        "World Cup (section)",
+        "UK Politics (section)",
+        "taxpayer-funded travel",
+        "World Cup",
+        "government spending"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
       "id": "18af82e57b956cd1a1e8",
       "source_id": "orf",
       "title": "Vorboten für Machtkampf ab Jänner",
@@ -400,6 +836,31 @@
       "categories": [],
       "language": "de",
       "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "b723c6a509638fe3e139",
+      "source_id": "express-uk-politics",
+      "title": "Boris Johnson says Andy Burnham’s Labour now ‘so bonkers’ Tories will win next election",
+      "url": "https://www.express.co.uk/news/politics/2275597/boris-johnson-says-andy-burnhams-labour-so-bonkers-tories",
+      "summary": "Boris Johnson described Andy Burnham's plan to abolish the House of Lords as 'bone-headed and pointless' as he launched a scathing attack on the PM.",
+      "published_at": "2026-12-19T17:51:00+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "James Knuckey",
+      "categories": [
+        "Politics",
+        "Andy Burnham",
+        "Boris Johnson",
+        "Politics (section)",
+        "Labour Party",
+        "Conservative Party",
+        "Russia",
+        "Ukraine",
+        "House of Lords"
+      ],
+      "language": "en",
+      "country": "UK",
       "category": "Politics"
     },
     {
@@ -488,6 +949,30 @@
       "category": "World"
     },
     {
+      "id": "b7bb4eb56c60e6262982",
+      "source_id": "express-uk-politics",
+      "title": "Andy Burnham slammed as a 'Scrooge' as Brits face nightmare £278 Christmas tax bomb",
+      "url": "https://www.express.co.uk/news/politics/2275570/andy-burnham-branded-scrooge-britons",
+      "summary": "A new analysis warns Brits work nearly two days just to pay the taxman at Christmas as the price of key items rockets.",
+      "published_at": "2026-12-19T17:01:00+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "David Williamson",
+      "categories": [
+        "Politics",
+        "Taxes",
+        "Cost of living",
+        "Andy Burnham",
+        "Christmas Shopping",
+        "Christmas tax burden",
+        "cost of living",
+        "Christmas spending"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
       "id": "88d0d273d8e98f490a92",
       "source_id": "standard",
       "title": "Was Sie heute streamen können: \"Eine Geschichte aus zwei Städten\"",
@@ -530,6 +1015,32 @@
       "categories": [],
       "language": "de",
       "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "b16b7ff624245b188da9",
+      "source_id": "express-uk-politics",
+      "title": "Burnham's latest move towards a 'Socialist utopia' beggars belief",
+      "url": "https://www.express.co.uk/news/politics/2275474/burnham-latest-move-towards-utopia",
+      "summary": "OPINION - Nick Ferrari says the Prime Minister's plan to abolish the House of Lords resembles an anarchic student stunt instead of a well considered policy",
+      "published_at": "2026-12-19T17:00:00+00:00",
+      "fetched_at": "2026-12-19T23:09:29.951528+00:00",
+      "date_estimated": false,
+      "author": "Nick Ferrari",
+      "categories": [
+        "Politics",
+        "House of Lords",
+        "Andy Burnham",
+        "Labour Party",
+        "King Charles III",
+        "Buckingham Palace",
+        "Vladimir Putin",
+        "Ursula von der Leyen",
+        "House of Lords abolition",
+        "House of Lords reform"
+      ],
+      "language": "en",
+      "country": "UK",
       "category": "Politics"
     },
     {
@@ -25994,386 +26505,765 @@
       "language": "en",
       "country": "UK",
       "category": "World"
-    },
-    {
-      "id": "9ae32b7be82033a1a01c",
-      "source_id": "bbc-business",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_campaign=rss&at_medium=RSS",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "published_at": "2026-12-16T05:55:59+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "bbc-business",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "2c65a4d2624daaaabbda",
-      "source_id": "standard",
-      "title": "Neuseeländer will 14. Uni-Abschluss",
-      "url": "https://www.derstandard.at/story/3000000354453/neuseel228nder-will-14-uni-abschluss?ref=rss",
-      "summary": "Abschlüsse hat er bereits in Mathematik, Wirtschaft und Journalismus. Jetzt will Jamie Beaton nachlegen. Ans Aufhören denkt er nicht",
-      "published_at": "2026-12-16T05:47:57+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "9299ebc7c669a303b821",
-      "source_id": "bbc-world",
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_campaign=rss&at_medium=RSS",
-      "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-      "published_at": "2026-12-16T05:41:11+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "b28f7b19226115f43784",
-      "source_id": "bbc-uk",
-      "title": "'Feathers fly at G20' and 'Plan to save the BBC'",
-      "url": "https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_campaign=rss&at_medium=RSS",
-      "summary": "G20 tensions and BBC funding plans are the top stories in Wednesday's papers.",
-      "published_at": "2026-12-16T05:36:03+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "d831eb22e29c842ff05e",
-      "source_id": "standard",
-      "title": "29 Tote bei Grubenunglück in Neuseeland: Anklage nach 16 Jahren",
-      "url": "https://www.derstandard.at/story/3000000354451/grubenungl252ck-in-neuseeland-anklage-nach-16-jahren?ref=rss",
-      "summary": "Der Verdächtige sei am Dienstag in einem Drittland festgenommen worden. Laut Polizei habe es sich um eine der \"komplexesten Ermittlungen in der Geschichte Neuseelands\" gehandelt",
-      "published_at": "2026-12-16T05:28:22+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "ff18c5a5bc51471db458",
-      "source_id": "standard",
-      "title": "Kuba kündigt Begnadigung von mehr als 700 Gefangenen an",
-      "url": "https://www.derstandard.at/story/3000000354450/kuba-k252ndigt-begnadigung-von-mehr-als-700-gefangenen-an?ref=rss",
-      "summary": "Der Schritt erfolge nach einer Vereinbarung mit dem Vatikan, hieß es in einer Mitteilung in den Staatsmedien",
-      "published_at": "2026-12-16T05:15:49+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "916ae169eb6282d00cd8",
-      "source_id": "orf",
-      "title": "System rund um Erdogan ringt um Macht",
-      "url": "https://orf.at/stories/3449335/",
-      "summary": "Als Ministerpräsident und inzwischen Präsident der Türkei hält sich Recep Tayyip Erdogan seit 2003 an der Macht. Die Erfolge der Opposition bei den letzten Wahlen und die anhaltende Wirtschaftskrise zeigen aber, dass Erdogan und seine Regierungspartei AKP „schon weit über ihren Zenit hinaus sind“, sagte der Türkei-Experte Cengiz Günay. An dieser bröckelnden Macht wolle er aber mit aller Kraft festhalten. Medien wie Opposition werden unter Druck gesetzt.",
-      "published_at": "2026-12-16T05:15:14+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "49ad95c0056ca48217c1",
-      "source_id": "standard",
-      "title": "\"Wagt es, zu träumen\": Afrikas Champion vor historischem Duell mit PSG",
-      "url": "https://www.derstandard.at/story/3000000354376/wagt-es-zu-traeumen-afrikas-champion-vor-historischem-duell-mit-psg?ref=rss",
-      "summary": "Die Mamelodi Sundowns duellieren sich mit Paris Saint-Germain im FIFA Intercontinental Cup. Ja, den gibt es. Das Finale findet natürlich in Katar statt",
-      "published_at": "2026-12-16T05:05:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "060e6a7f8fa6da23518c",
-      "source_id": "standard",
-      "title": "Anklage gegen US-Schauspieler Timothy Busfield erneut eingereicht",
-      "url": "https://www.derstandard.at/story/3000000354449/anklage-gegen-us-schauspieler-timothy-busfield-erneut-eingereicht?ref=rss",
-      "summary": "Gegen den 69-Jährigen wird wegen des mutmaßlichen sexuellen Missbrauchs Minderjähriger ermittelt",
-      "published_at": "2026-12-16T05:03:05+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "e89c1e983b77344c0172",
-      "source_id": "financial-times",
-      "title": "What should Europe do about China?",
-      "url": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
-      "summary": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
-      "published_at": "2026-12-16T05:00:25+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "financial-times",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "d4f78209fb2fece1dfbd",
-      "source_id": "financial-times",
-      "title": "Far-right German regional premier moves to dismantle public broadcasters",
-      "url": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1",
-      "summary": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
-      "published_at": "2026-12-16T05:00:25+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "financial-times",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "80ee2656225c09501bc6",
-      "source_id": "financial-times",
-      "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
-      "url": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
-      "summary": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
-      "published_at": "2026-12-16T05:00:14+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "financial-times",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "a39a60b386826250c93e",
-      "source_id": "financial-times",
-      "title": "The battle to end Eurostar’s monopoly",
-      "url": "https://www.ft.com/content/513c8b39-6c0e-442c-a5d4-6e01cd4d4078?syn-25a6b1a6=1",
-      "summary": "New entrants promise more routes and better services. But the incumbent is digging in",
-      "published_at": "2026-12-16T05:00:06+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "financial-times",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "2073a0c9a1bbb4ba2232",
-      "source_id": "financial-times",
-      "title": "Bootleggers sell access to Anthropic’s Claude in China",
-      "url": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1",
-      "summary": "AI group bans the use of its models in the country to prevent exploitation of its capabilities, but a new workaround has been identified",
-      "published_at": "2026-12-16T05:00:06+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "financial-times",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "86023fd97eb206867441",
-      "source_id": "standard",
-      "title": "Wenn der erste Job auf sich warten lässt: Fünf Tipps für den Berufseinstieg",
-      "url": "https://www.derstandard.at/story/3000000353768/wenn-der-erste-job-auf-sich-warten-laesst-fuenf-tipps-fuer-den-berufseinstieg?ref=rss",
-      "summary": "Was tun, wenn auf Dutzende Bewerbungen kaum Rückmeldungen kommen? Eine Karriereberaterin erklärt, worauf es bei der Jobsuche jetzt ankommt",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "4d5f81003960ceb5e588",
-      "source_id": "standard",
-      "title": "\"Avengers: Doomsday\": Die Welt geht unter? Ach nein, schon wieder",
-      "url": "https://www.derstandard.at/story/3000000354371/avengers-doomsday-die-welt-geht-unter-ach-nein-schon-wieder?ref=rss",
-      "summary": "Im 39. Film des Marvel Cinematic Universe steht wieder einmal alles auf dem Spiel, und nichts hat Konsequenzen. Leider fehlen der teuren Materialschlacht die Ideen",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "886ca710ab3a9046bc66",
-      "source_id": "standard",
-      "title": "ALBUM-Adventkalender, Tür 16: Leben trotz Tod",
-      "url": "https://www.derstandard.at/story/3000000350787/album-adventkalender-tuer-16-leben-trotz-tod?ref=rss",
-      "summary": "Wolodymyr Jermolenko beschreibt in seinem Band den Lärm des andauernden Krieges in der Ukraine und die lautlosen Höllen",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "de9a7afd50cb6fce8c7f",
-      "source_id": "standard",
-      "title": "\"Der Sommer mit Anaïs\", \"Martin Eden\", \"Die Iran-Connection\": TV-Tipps für Mittwoch",
-      "url": "https://www.derstandard.at/story/3000000353489/der-sommer-mit-anais-martin-eden-die-iran-connection-tv-tipps-fuer-mittwoch?ref=rss",
-      "summary": "Außerdem eine Dokumentation über den Boom der Romance-Literatur und die Runde der ChefredakteurInnen mit ihrer Bilanz für das Jahr 2026",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "e715f82da51c2247daba",
-      "source_id": "standard",
-      "title": "Der Hype um Typ-A- und Typ-B-Persönlichkeit – und was das mit der Tabakindustrie zu tun hat",
-      "url": "https://www.derstandard.at/story/3000000348788/der-hype-um-typ-a-und-typ-b-persoenlichkeit-und-was-das-mit-der-tabakindustrie-zu-tun-hat?ref=rss",
-      "summary": "Strukturiert und immer gut vorbereitet? Oder eher chaotisch und verpeilt? Das hängt vom Persönlichkeitstyp ab – heißt es zumindest in den sozialen Medien. Was hinter Typ-A- und Typ-B-Persönlichkeiten steckt",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "0ad6e4860f7be84c2c38",
-      "source_id": "standard",
-      "title": "Die STANDARD Wortsuche vom 16. Dezember",
-      "url": "https://www.derstandard.at/story/3000000353719/die-standard-wortsuche-vom-16-dezember?ref=rss",
-      "summary": "Montag bis Freitag: Begriffe aus einem aktuellen STANDARD Artikel verbergen sich horizontal, vertikal oder diagonal im Buchstabengitter",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "c03423b9eb89cd1afb42",
-      "source_id": "standard",
-      "title": "Nvidia-Chef Jensen Huang räumte offenbar weitere Affären ein",
-      "url": "https://www.derstandard.at/story/3000000354448/insider-nvidia-chef-r228umt-weitere-aff228ren-ein-trump-spricht-mit-xi?ref=rss",
-      "summary": "Laut Medienberichten soll der Nvidia-Chef mit zwei weiteren Frauen eine Affäre gehabt haben. Das habe Jensen Huang bei einer geheimen Anhörung im US-Kongress zugegeben",
-      "published_at": "2026-12-16T04:55:39+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "e9f78017ec5082244e84",
-      "source_id": "bbc-world",
-      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_campaign=rss&at_medium=RSS",
-      "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-      "published_at": "2026-12-16T04:54:22+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "6bb8cfd000260b4a9d8b",
-      "source_id": "standard",
-      "title": "Trump beendet G20-Gipfel mit erneuter Ukraine-Kritik: Putin wolle einen Deal, Selenskyj nicht",
-      "url": "https://www.derstandard.at/jetzt/livebericht/3000000354424/putin-soll-bei-g20-gipfel-per-video-zugeschaltet-werden?ref=rss",
-      "summary": "Der ukrainische Präsident Wolodymyr Selenskyj bietet seinen Rücktritt bei einem Ende des Kriegs an. US-Präsident Donald Trump reagiert darauf schroff: \"Soll er es doch tun\"",
-      "published_at": "2026-12-16T04:44:16+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "2df40ba2b1bb2f0c20de",
-      "source_id": "standard",
-      "title": "OpenAI will weiteres hochdotiertes Problem der Mathematik geknackt haben",
-      "url": "https://www.derstandard.at/story/3000000354447/openai-will-eine-der-beruehmtesten-probleme-der-mathematik-ghaben?ref=rss",
-      "summary": "Die Beal-Vermutung dürfte mithilfe von KI gelöst worden sein – so wie in den Tagen zuvor schon die größten Probleme der Zahlentheorie mit einem neuartigen Ansatz",
-      "published_at": "2026-12-16T04:38:04+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "9ed0b82f8493f1aeedc0",
-      "source_id": "financial-times",
-      "title": "Xi and Takaichi’s 90-second chat is longest encounter in a year",
-      "url": "https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1",
-      "summary": "A 90-second encounter on the G20 sidelines was the leaders’ longest since a row erupted last year",
-      "published_at": "2026-12-16T04:21:44+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "financial-times",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
     }
   ],
   "stories": [
+    {
+      "id": "story-6c8df60ee9169b518387",
+      "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T22:49:13+00:00",
+      "updated_at": "2026-12-19T22:49:13+00:00",
+      "article_ids": [
+        "32c022d93ccd29bdfc64"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-af26c0ec9911a2ee7247",
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "overview": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating along established narco trafficking routes” and that “confirmed intelligence” revealed its involvement in the drug trade. Southern Command said it notified the US Coast Guard to activ",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T22:47:05+00:00",
+      "updated_at": "2026-12-19T22:47:05+00:00",
+      "article_ids": [
+        "7e44e21b0b9cd41d9dac"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a7914a330eba3516214c",
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "overview": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his likely presidential bid as he focused on promoting his vision for the Republican party. Following devastating Republican defeats in November’s midterm elections, the US vice-president has urged the party to refocus on voters’ economic struggles while also being careful to maintain his allegiance to Donald",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T22:38:37+00:00",
+      "updated_at": "2026-12-19T22:38:37+00:00",
+      "article_ids": [
+        "b0f31f9c3088f77f7e0b"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-73a7b89e157a1c114365",
+      "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
+      "overview": "Vice President JD Vance delivered a deeply personal message of hope to young Americans Saturday at Turning Point USA's AmericaFest, invoking the legacy of his late friend Charlie Kirk and pledging to restore the promise of the American dream for the next generation. Speaking without a teleprompter in Phoenix, Arizona, Vance drew on his humble upbringing and the personal sacrifices of joining President Donald Trump's ticket as he urged fellow conservatives to keep the faith following November's disappointing midterm election results. \"What we are fighting for, ladies and gentlemen, is a group o",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T22:32:26+00:00",
+      "updated_at": "2026-12-19T22:32:26+00:00",
+      "article_ids": [
+        "99502749afd35f41a7c7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-33e5d07b60518d347220",
+      "title": "US-Geheimdienste verdächtigen Moskau",
+      "overview": "Einem Bericht der „New York Times“ zufolge machen US-Geheimdienste Russland für die verheerende Explosionsserie in einer Sprengstofffabrik vor einer Woche nahe Belgrad verantwortlich. Der Verdacht falle auf den russischen Militärgeheimdienst GRU. Serbien möchte eine internationale Untersuchung der Katastrophe.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T22:13:18+00:00",
+      "updated_at": "2026-12-19T22:13:18+00:00",
+      "article_ids": [
+        "369aa53641a7ab3fe308"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-1be3b19b96b192e7e971",
+      "title": "Barcelona lässt gegen Real Sociedad auch in Unterzahl nichts anbrennen",
+      "overview": "Die Katalanen spielten mehr als eine Halbzeit in Unterzahl, festigten aber die Tabellenführung. Raphinha erzielte einen Blitz-Doppelpack",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T22:10:19+00:00",
+      "updated_at": "2026-12-19T22:10:19+00:00",
+      "article_ids": [
+        "aa139c6760ff32a111d5"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-d6ef7aa901129eaa290e",
+      "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
+      "overview": "The Supreme Court and the Department of Justice (DOJ) are locked in a secret standoff as the justices move to limit a federal investigation into who leaked the 2022 draft opinion overturning the federal right to an abortion, The New York Times reported. In a sharply worded Oct. 23 memo signed by Supreme Court in-house counsel Ethan Torrey, the court asserted that \"judicial deliberative privilege\" bars current and former clerks and staff from discussing many topics about the court and Dobbs v. Jackson Women’s Health Organization with investigators. The memo, marked \"Confidential,\" placed anythi",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T22:05:18+00:00",
+      "updated_at": "2026-12-19T22:05:18+00:00",
+      "article_ids": [
+        "0b8093037a834cd1bcab"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-8b424ba3b5b39334081e",
+      "title": "King's Christmas message to come from Highgrove for first time",
+      "overview": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T22:02:29+00:00",
+      "updated_at": "2026-12-19T22:02:29+00:00",
+      "article_ids": [
+        "82bc14800d9d00050789"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-3548614db43dca7fd082",
+      "title": "Juventus siegt bei AS Roma deutlich, Milan mit Remis gegen Como",
+      "overview": "Kolo Muani, Woltemade und Conceicao erzielten die Tore für die Turiner, die als Sechste sechs Punkte hinter Como und der viertplatzierten Roma liegen",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T21:58:10+00:00",
+      "updated_at": "2026-12-19T21:58:10+00:00",
+      "article_ids": [
+        "800396df8a7491e497a0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-289c56a7c7b8e93069da",
+      "title": "Strictly Come Dancing crowns its latest winner",
+      "overview": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T21:49:01+00:00",
+      "updated_at": "2026-12-19T21:49:01+00:00",
+      "article_ids": [
+        "1b704fac8a0a8ff8e88b"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-6a8584f1358f76218d09",
+      "title": "Gericht stoppt Betrieb in großer Kupfermine in Chile",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T21:45:07+00:00",
+      "updated_at": "2026-12-19T21:45:07+00:00",
+      "article_ids": [
+        "abbadd6e16f727bca287"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-fcf6206a2ed758772d74",
+      "title": "Kubas Präsident droht im Falle eines Angriffs mit „Hölle“",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T21:34:36+00:00",
+      "updated_at": "2026-12-19T21:34:36+00:00",
+      "article_ids": [
+        "2822ffa803890e210060"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4b4f38d48c9573761adf",
+      "title": "WNBA star A’ja Wilson and NBA’s Bam Adebayo announce they are expecting first child",
+      "overview": "Five-time WNBA MVP and Heat star due next year Star couple grew close at Tokyo Olympics in 2021 Wilson yet to announce plans for return to court A’ja Wilson is having a baby. The five-time WNBA MVP from the Las Vegas Aces and longtime partner Bam Adebayo of the Miami Heat revealed on Saturday they are expecting their first child. The couple have been together since initially becoming close at the Tokyo Olympics held in 2021 and got engaged earlier this year. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T21:13:15+00:00",
+      "updated_at": "2026-12-19T21:13:15+00:00",
+      "article_ids": [
+        "334f59ee318fe79d8b1b"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-23169ca12b392db3d0f4",
+      "title": "Proteste gegen Regierung gehen weiter",
+      "overview": "Tausende Anhängerinnen und Anhänger des abgewählten Regierungschefs Benjamin Netanjahu haben am Samstagabend in Tel Aviv erneut gegen die neue israelische Regierung demonstriert. Netanjahu rief dazu auf, so lange weiter zu demonstrieren, bis die Regierung gestürzt sei. Als Hauptgrund nennen die Demonstrierenden die parlamentarische Abhängigkeit der Regierung von arabischen Parteien.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T21:05:01+00:00",
+      "updated_at": "2026-12-19T21:05:01+00:00",
+      "article_ids": [
+        "848e0ec7b48b9aaf31f8"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e836b31927daf575bef2",
+      "title": "New petition launched to try and stop Andy Burnham 'surrender' to European Union",
+      "overview": "A Brexit wars veteran has warned a proposed new law is an 'attack on parliamentary sovereignty'.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T21:00:00+00:00",
+      "updated_at": "2026-12-19T21:00:00+00:00",
+      "article_ids": [
+        "0eb082d5f7da936e2f1b"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7036f9e3a523e2e2146f",
+      "title": "Explosionen in Serbien: Russland unter Verdacht, Serbien will internationale Untersuchung",
+      "overview": "Nach der Explosionsserie in einer serbischen Sprengstofffabrik mit 16 Toten vermuten US-Geheimdienste Russland hinter dem Anschlag. Belgrad will die Ermittlungen nun international aufstellen",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T20:39:05+00:00",
+      "updated_at": "2026-12-19T20:39:05+00:00",
+      "article_ids": [
+        "7e237e15de0c3394b518"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-fa50c3af3f1d5e688ec6",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "overview": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T20:38:17+00:00",
+      "updated_at": "2026-12-19T20:38:17+00:00",
+      "article_ids": [
+        "fc743960cb339979b8e8"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-2bf2eb8e9900727d40e4",
+      "title": "Intelligent nuisance Gakpo has last word against Spurs again",
+      "overview": "Intelligent nuisance Gakpo has last word against Spurs again",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T20:18:01+00:00",
+      "updated_at": "2026-12-19T20:18:01+00:00",
+      "article_ids": [
+        "7da54134614a1b898495"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e740fe5aaaf8b5f08281",
+      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+      "overview": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. The prime minister is facing opposition calls for a “leak inquiry” after anonymous government sources were quoted as being critical of Buckingham Palace’s intervention over the proposals. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T20:11:49+00:00",
+      "updated_at": "2026-12-19T20:11:49+00:00",
+      "article_ids": [
+        "0fa05cae3c129e915ce7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-42f3c1ba90fdadc2f37a",
+      "title": "Vance challenges AmericaFest heckler to take the stage: ‘Get your a-- on up here’",
+      "overview": "Vice President JD Vance challenged hecklers to debate him onstage Saturday after repeated interruptions during his speech at Turning Point USA's AmericaFest in Phoenix, Arizona, where Fox News witnessed at least 100 people being escorted out by security. \"I hear the few ankle biters out there,\" Vance said before singling out one heckler. \"Rather than interrupt the speech that all these thousands of people came to hear, why don't you get your a-- on up here and speak for yourself? Come on, my friend.\" Members of the audience erupted into chants of \"USA\" as security escorted hecklers out of the ",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T20:01:36+00:00",
+      "updated_at": "2026-12-19T20:01:36+00:00",
+      "article_ids": [
+        "35343426116356a7bf44"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-8cb60ecdde10878a1b1c",
+      "title": "Kemi Badenoch demands Andy Burnham sack Labour insider briefing against King Charles",
+      "overview": "Kemi Badenoch says 'any minister of mine who behaved in this way would be sacked' as Labour battles to save Lords abolition plans after Royal intervention.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T20:00:00+00:00",
+      "updated_at": "2026-12-19T20:00:00+00:00",
+      "article_ids": [
+        "9a48c73bf44da6419992"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-9807ab34550bf0d2c5c6",
       "title": "Schweinefleischskandal erschüttert China",
@@ -26670,6 +27560,42 @@
       "ai": null
     },
     {
+      "id": "story-fa7de70e65680a22db7e",
+      "title": "Fury as Lisa Nandy flies to World Cup on £25k luxury flights funded by taxpayer",
+      "overview": "She flew business class.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T18:52:00+00:00",
+      "updated_at": "2026-12-19T18:52:00+00:00",
+      "article_ids": [
+        "562c4c7be5f2627bd8fd"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-7c914e163535765ab424",
       "title": "Vorboten für Machtkampf ab Jänner",
       "overview": "Anfang Jänner übernehmen die Demokraten in den USA die Führung in Senat und Repräsentantenhaus. Die Vorarbeiten dafür laufen in beiden Parteien bereits auf Hochtouren. Die Demokraten, die vor einem Drahtseilakt zwischen Regierungskontrolle und -zusammenarbeit stehen, kündigten am Freitag (Ortszeit) Untersuchungen zum Iran-Krieg an. Präsident Donald Trump und die Republikaner bemühen sich aktuell hingegen, die parlamentarische Kontrolle einzuschränken.",
@@ -26769,6 +27695,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7df96910cae4db21b03e",
+      "title": "Boris Johnson says Andy Burnham’s Labour now ‘so bonkers’ Tories will win next election",
+      "overview": "Boris Johnson described Andy Burnham's plan to abolish the House of Lords as 'bone-headed and pointless' as he launched a scathing attack on the PM.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T17:51:00+00:00",
+      "updated_at": "2026-12-19T17:51:00+00:00",
+      "article_ids": [
+        "b723c6a509638fe3e139"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -26964,6 +27926,42 @@
       "ai": null
     },
     {
+      "id": "story-3a7ed937531c9d172858",
+      "title": "Andy Burnham slammed as a 'Scrooge' as Brits face nightmare £278 Christmas tax bomb",
+      "overview": "A new analysis warns Brits work nearly two days just to pay the taxman at Christmas as the price of key items rockets.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T17:01:00+00:00",
+      "updated_at": "2026-12-19T17:01:00+00:00",
+      "article_ids": [
+        "b7bb4eb56c60e6262982"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-711d2c2634c08ef99dce",
       "title": "Smart Sudoku mittel 821a",
       "overview": "",
@@ -27063,6 +28061,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9c2bc374373c06ddc525",
+      "title": "Burnham's latest move towards a 'Socialist utopia' beggars belief",
+      "overview": "OPINION - Nick Ferrari says the Prime Minister's plan to abolish the House of Lords resembles an anarchic student stunt instead of a well considered policy",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T17:00:00+00:00",
+      "updated_at": "2026-12-19T17:00:00+00:00",
+      "article_ids": [
+        "b16b7ff624245b188da9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -43623,19 +44657,21 @@
       "ai": null
     },
     {
-      "id": "story-5d09be364e480a152762",
-      "title": "Die STANDARD Wortsuche vom 18. Dezember",
+      "id": "story-a725cbc9f7e3782b95cf",
+      "title": "Die STANDARD Wortsuche vom 17. Dezember",
       "overview": "Montag bis Freitag: Begriffe aus einem aktuellen STANDARD Artikel verbergen sich horizontal, vertikal oder diagonal im Buchstabengitter",
       "title_kind": "source_headline",
-      "first_published": "2026-12-18T11:00:00+00:00",
+      "first_published": "2026-12-17T05:00:00+00:00",
       "updated_at": "2026-12-18T11:00:00+00:00",
       "article_ids": [
+        "21500078529e61e9b6e4",
+        "9245d461de37a1ff32b9",
         "158a58e767bc249fab67",
         "d53f49bc0cc83d768c7d"
       ],
       "publisher_count": 1,
       "article_counts": {
-        "left": 2,
+        "left": 4,
         "centre": 0,
         "right": 0,
         "unknown": 0
@@ -43653,8 +44689,10 @@
       "language": "de",
       "common_terms": [
         "dezember",
+        "schieberätsel",
         "standard",
-        "vom"
+        "vom",
+        "wortsuche"
       ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -47690,14 +48728,14 @@
       "ai": null
     },
     {
-      "id": "story-4a0d54f7ca7591ceda35",
-      "title": "ALBUM-Adventkalender, Tür 16: Leben trotz Tod",
-      "overview": "Wolodymyr Jermolenko beschreibt in seinem Band den Lärm des andauernden Krieges in der Ukraine und die lautlosen Höllen",
+      "id": "story-7b5d4a155a616cee6058",
+      "title": "ALBUM-Adventkalender, Tür 17: Plötzlich vier alte Geschwister",
+      "overview": "In Annemarie Andres neuem Roman befördert der Tod des Vaters zuerst Familiengeheimnisse und dann Erbstreitigkeiten",
       "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:00+00:00",
+      "first_published": "2026-12-17T05:00:00+00:00",
       "updated_at": "2026-12-18T05:00:00+00:00",
       "article_ids": [
-        "886ca710ab3a9046bc66",
+        "c2e96f625c28e824ce9c",
         "b95fb39dab3487792f05"
       ],
       "publisher_count": 1,
@@ -52419,39 +53457,33 @@
     },
     {
       "id": "story-8a44c4370130a1ff93cf",
-      "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-      "overview": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+      "title": "Fatal anthrax outbreak in Kenya linked to contaminated hippo meat",
+      "overview": "Five people have died and more than 150 people are unwell after consuming meat from a carcass found floating in a river",
       "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:41:11+00:00",
+      "first_published": "2026-12-17T16:09:49+00:00",
       "updated_at": "2026-12-17T16:09:49+00:00",
       "article_ids": [
-        "9299ebc7c669a303b821",
         "0ce05d891ace92381876"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
         "left": 0,
         "centre": 0,
         "right": 1,
-        "unknown": 1
+        "unknown": 0
       },
       "publisher_counts": {
         "left": 0,
         "centre": 0,
         "right": 1,
-        "unknown": 1
+        "unknown": 0
       },
       "category": "World",
       "countries": [
         "UK"
       ],
       "language": "en",
-      "common_terms": [
-        "anthrax",
-        "hippo",
-        "kenya",
-        "meat"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -58031,49 +59063,6 @@
       "ai": null
     },
     {
-      "id": "story-a725cbc9f7e3782b95cf",
-      "title": "Die STANDARD Wortsuche vom 16. Dezember",
-      "overview": "Montag bis Freitag: Begriffe aus einem aktuellen STANDARD Artikel verbergen sich horizontal, vertikal oder diagonal im Buchstabengitter",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:00+00:00",
-      "updated_at": "2026-12-17T11:00:00+00:00",
-      "article_ids": [
-        "0ad6e4860f7be84c2c38",
-        "21500078529e61e9b6e4",
-        "9245d461de37a1ff32b9"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 3,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "dezember",
-        "standard",
-        "vom",
-        "wortsuche"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
       "id": "story-f4250457a60a972f97f4",
       "title": "Mr. Trump, die Mittagspause ist heilig!",
       "overview": "Beim G20-Gipfel mussten alle am Verhandlungstisch zu Mittagessen. Im gleichen Atmenzug machte Trump seltsame Bemerkungen gegenüber den anwesenden Präsidentinnen. Uff!",
@@ -62728,42 +63717,6 @@
       "updated_at": "2026-12-17T05:00:00+00:00",
       "article_ids": [
         "05f32bafcbd5dc6b13db"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7b5d4a155a616cee6058",
-      "title": "ALBUM-Adventkalender, Tür 17: Plötzlich vier alte Geschwister",
-      "overview": "In Annemarie Andres neuem Roman befördert der Tod des Vaters zuerst Familiengeheimnisse und dann Erbstreitigkeiten",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T05:00:00+00:00",
-      "updated_at": "2026-12-17T05:00:00+00:00",
-      "article_ids": [
-        "c2e96f625c28e824ce9c"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -75840,40 +76793,33 @@
     },
     {
       "id": "story-5560f87bd1f11a09520d",
-      "title": "Nvidia-Chef Jensen Huang räumte offenbar weitere Affären ein",
-      "overview": "Laut Medienberichten soll der Nvidia-Chef mit zwei weiteren Frauen eine Affäre gehabt haben. Das habe Jensen Huang bei einer geheimen Anhörung im US-Kongress zugegeben",
+      "title": "Insider: Nvidia-Chef räumt weitere Affären ein",
+      "overview": "",
       "title_kind": "source_headline",
-      "first_published": "2026-12-16T04:55:39+00:00",
+      "first_published": "2026-12-16T06:19:06+00:00",
       "updated_at": "2026-12-16T06:19:06+00:00",
       "article_ids": [
-        "c03423b9eb89cd1afb42",
         "cffb5c6fcd9270e17682"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
-        "left": 1,
+        "left": 0,
         "centre": 0,
         "right": 0,
         "unknown": 1
       },
       "publisher_counts": {
-        "left": 1,
+        "left": 0,
         "centre": 0,
         "right": 0,
         "unknown": 1
       },
-      "category": "Politics",
+      "category": "World",
       "countries": [
         "AT"
       ],
       "language": "de",
-      "common_terms": [
-        "affären",
-        "chef",
-        "ein",
-        "nvidia",
-        "weitere"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -76466,762 +77412,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-a85c699d1b22bf5764fc",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "overview": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:55:59+00:00",
-      "updated_at": "2026-12-16T05:55:59+00:00",
-      "article_ids": [
-        "9ae32b7be82033a1a01c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0bf4ff0c03b1ae601ace",
-      "title": "Neuseeländer will 14. Uni-Abschluss",
-      "overview": "Abschlüsse hat er bereits in Mathematik, Wirtschaft und Journalismus. Jetzt will Jamie Beaton nachlegen. Ans Aufhören denkt er nicht",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:47:57+00:00",
-      "updated_at": "2026-12-16T05:47:57+00:00",
-      "article_ids": [
-        "2c65a4d2624daaaabbda"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-baf3231b231d75a90c44",
-      "title": "'Feathers fly at G20' and 'Plan to save the BBC'",
-      "overview": "G20 tensions and BBC funding plans are the top stories in Wednesday's papers.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:36:03+00:00",
-      "updated_at": "2026-12-16T05:36:03+00:00",
-      "article_ids": [
-        "b28f7b19226115f43784"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-acf9452ceb5bb42b8c08",
-      "title": "29 Tote bei Grubenunglück in Neuseeland: Anklage nach 16 Jahren",
-      "overview": "Der Verdächtige sei am Dienstag in einem Drittland festgenommen worden. Laut Polizei habe es sich um eine der \"komplexesten Ermittlungen in der Geschichte Neuseelands\" gehandelt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:28:22+00:00",
-      "updated_at": "2026-12-16T05:28:22+00:00",
-      "article_ids": [
-        "d831eb22e29c842ff05e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-fcb67f0417250ab7e01f",
-      "title": "Kuba kündigt Begnadigung von mehr als 700 Gefangenen an",
-      "overview": "Der Schritt erfolge nach einer Vereinbarung mit dem Vatikan, hieß es in einer Mitteilung in den Staatsmedien",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:15:49+00:00",
-      "updated_at": "2026-12-16T05:15:49+00:00",
-      "article_ids": [
-        "ff18c5a5bc51471db458"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-57f712ed5f6b315f671f",
-      "title": "System rund um Erdogan ringt um Macht",
-      "overview": "Als Ministerpräsident und inzwischen Präsident der Türkei hält sich Recep Tayyip Erdogan seit 2003 an der Macht. Die Erfolge der Opposition bei den letzten Wahlen und die anhaltende Wirtschaftskrise zeigen aber, dass Erdogan und seine Regierungspartei AKP „schon weit über ihren Zenit hinaus sind“, sagte der Türkei-Experte Cengiz Günay. An dieser bröckelnden Macht wolle er aber mit aller Kraft festhalten. Medien wie Opposition werden unter Druck gesetzt.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:15:14+00:00",
-      "updated_at": "2026-12-16T05:15:14+00:00",
-      "article_ids": [
-        "916ae169eb6282d00cd8"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ace3148044f06ed61243",
-      "title": "\"Wagt es, zu träumen\": Afrikas Champion vor historischem Duell mit PSG",
-      "overview": "Die Mamelodi Sundowns duellieren sich mit Paris Saint-Germain im FIFA Intercontinental Cup. Ja, den gibt es. Das Finale findet natürlich in Katar statt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:05:00+00:00",
-      "updated_at": "2026-12-16T05:05:00+00:00",
-      "article_ids": [
-        "49ad95c0056ca48217c1"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b5a0f891a6f47e72a838",
-      "title": "Anklage gegen US-Schauspieler Timothy Busfield erneut eingereicht",
-      "overview": "Gegen den 69-Jährigen wird wegen des mutmaßlichen sexuellen Missbrauchs Minderjähriger ermittelt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:03:05+00:00",
-      "updated_at": "2026-12-16T05:03:05+00:00",
-      "article_ids": [
-        "060e6a7f8fa6da23518c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-2018f2a3935db80e4226",
-      "title": "Far-right German regional premier moves to dismantle public broadcasters",
-      "overview": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:25+00:00",
-      "updated_at": "2026-12-16T05:00:25+00:00",
-      "article_ids": [
-        "d4f78209fb2fece1dfbd"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-42aaebadd5095ab013fe",
-      "title": "What should Europe do about China?",
-      "overview": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:25+00:00",
-      "updated_at": "2026-12-16T05:00:25+00:00",
-      "article_ids": [
-        "e89c1e983b77344c0172"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-1f34ae34816e5730fd63",
-      "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
-      "overview": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:14+00:00",
-      "updated_at": "2026-12-16T05:00:14+00:00",
-      "article_ids": [
-        "80ee2656225c09501bc6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-c59deb69144e6f7b575f",
-      "title": "Bootleggers sell access to Anthropic’s Claude in China",
-      "overview": "AI group bans the use of its models in the country to prevent exploitation of its capabilities, but a new workaround has been identified",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:06+00:00",
-      "updated_at": "2026-12-16T05:00:06+00:00",
-      "article_ids": [
-        "2073a0c9a1bbb4ba2232"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-4d7d5635f8b9023989e9",
-      "title": "The battle to end Eurostar’s monopoly",
-      "overview": "New entrants promise more routes and better services. But the incumbent is digging in",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:06+00:00",
-      "updated_at": "2026-12-16T05:00:06+00:00",
-      "article_ids": [
-        "a39a60b386826250c93e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-8411f35afd1b8163fcf3",
-      "title": "\"Avengers: Doomsday\": Die Welt geht unter? Ach nein, schon wieder",
-      "overview": "Im 39. Film des Marvel Cinematic Universe steht wieder einmal alles auf dem Spiel, und nichts hat Konsequenzen. Leider fehlen der teuren Materialschlacht die Ideen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:00+00:00",
-      "updated_at": "2026-12-16T05:00:00+00:00",
-      "article_ids": [
-        "4d5f81003960ceb5e588"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-5176c79868c30e1cbfe0",
-      "title": "Wenn der erste Job auf sich warten lässt: Fünf Tipps für den Berufseinstieg",
-      "overview": "Was tun, wenn auf Dutzende Bewerbungen kaum Rückmeldungen kommen? Eine Karriereberaterin erklärt, worauf es bei der Jobsuche jetzt ankommt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:00+00:00",
-      "updated_at": "2026-12-16T05:00:00+00:00",
-      "article_ids": [
-        "86023fd97eb206867441"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-c1a324be241bd3dd345a",
-      "title": "\"Der Sommer mit Anaïs\", \"Martin Eden\", \"Die Iran-Connection\": TV-Tipps für Mittwoch",
-      "overview": "Außerdem eine Dokumentation über den Boom der Romance-Literatur und die Runde der ChefredakteurInnen mit ihrer Bilanz für das Jahr 2026",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:00+00:00",
-      "updated_at": "2026-12-16T05:00:00+00:00",
-      "article_ids": [
-        "de9a7afd50cb6fce8c7f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a807d46709a81f80411e",
-      "title": "Der Hype um Typ-A- und Typ-B-Persönlichkeit – und was das mit der Tabakindustrie zu tun hat",
-      "overview": "Strukturiert und immer gut vorbereitet? Oder eher chaotisch und verpeilt? Das hängt vom Persönlichkeitstyp ab – heißt es zumindest in den sozialen Medien. Was hinter Typ-A- und Typ-B-Persönlichkeiten steckt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:00:00+00:00",
-      "updated_at": "2026-12-16T05:00:00+00:00",
-      "article_ids": [
-        "e715f82da51c2247daba"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7239a01e7aa6b39fb820",
-      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-      "overview": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T04:54:22+00:00",
-      "updated_at": "2026-12-16T04:54:22+00:00",
-      "article_ids": [
-        "e9f78017ec5082244e84"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-c994af476df087ca1926",
-      "title": "Trump beendet G20-Gipfel mit erneuter Ukraine-Kritik: Putin wolle einen Deal, Selenskyj nicht",
-      "overview": "Der ukrainische Präsident Wolodymyr Selenskyj bietet seinen Rücktritt bei einem Ende des Kriegs an. US-Präsident Donald Trump reagiert darauf schroff: \"Soll er es doch tun\"",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T04:44:16+00:00",
-      "updated_at": "2026-12-16T04:44:16+00:00",
-      "article_ids": [
-        "6bb8cfd000260b4a9d8b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-25eb1309656eceba9744",
-      "title": "OpenAI will weiteres hochdotiertes Problem der Mathematik geknackt haben",
-      "overview": "Die Beal-Vermutung dürfte mithilfe von KI gelöst worden sein – so wie in den Tagen zuvor schon die größten Probleme der Zahlentheorie mit einem neuartigen Ansatz",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T04:38:04+00:00",
-      "updated_at": "2026-12-16T04:38:04+00:00",
-      "article_ids": [
-        "2df40ba2b1bb2f0c20de"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-f59495b5e42badf50456",
-      "title": "Xi and Takaichi’s 90-second chat is longest encounter in a year",
-      "overview": "A 90-second encounter on the G20 sidelines was the leaders’ longest since a row erupted last year",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T04:21:44+00:00",
-      "updated_at": "2026-12-16T04:21:44+00:00",
-      "article_ids": [
-        "9ed0b82f8493f1aeedc0"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -77345,28 +77535,26 @@
   ],
   "markets": [],
   "status": {
-    "state": "partial",
-    "attempted_at": "2026-12-19T19:52:31.937043+00:00",
-    "last_success_at": "2026-12-19T15:29:35.486339+00:00",
-    "errors": [
-      "express-uk-politics: HTTPStatusError; previous articles retained"
-    ],
+    "state": "ok",
+    "attempted_at": "2026-12-19T23:09:29.951528+00:00",
+    "last_success_at": "2026-12-19T23:09:29.951528+00:00",
+    "errors": [],
     "source_results": {
-      "bbc-world": "23 entries",
+      "bbc-world": "22 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
       "bbc-business": "36 entries",
-      "orf": "24 entries",
-      "standard": "150 entries",
+      "orf": "26 entries",
+      "standard": "149 entries",
       "bbc-uk-politics": "44 entries",
-      "sky-uk-politics": "not modified",
+      "sky-uk-politics": "9 entries",
       "guardian-uk-politics": "21 entries",
-      "telegraph": "24 entries",
-      "express-uk-politics": "failed",
+      "telegraph": "25 entries",
+      "express-uk-politics": "10 entries",
       "telegraph-uk-politics": "not modified",
-      "bbc-uk": "24 entries",
+      "bbc-uk": "26 entries",
       "independent-uk-politics": "4 entries",
-      "financial-times": "9 entries"
+      "financial-times": "7 entries"
     },
     "market_status": "Market price data not configured",
     "ai_status": "AI enrichment not configured"
