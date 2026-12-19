@@ -1,22 +1,46 @@
 {
-  "collected_at": "2026-12-19T02:17:37.193269+00:00",
+  "collected_at": "2026-12-19T09:23:46.473320+00:00",
   "scope": "UK publisher editions, articles from the 24 hours before collection",
   "articles": [
     {
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "excerpt": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-19T00:28:59+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_campaign=rss&at_medium=RSS"
+      "title": "Andy Burnham just handed us a big Christmas gift - and he expects YOU to pay for it",
+      "excerpt": "The PM has unveiled his Christmas gift to the nation. The bill comes later.",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-19T09:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2275468/andy-burnham-just-handed-big-christmas-gift-expects-you-to-pay"
     },
     {
-      "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-      "excerpt": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
+      "title": "Church gave 'cult' priest licence to abuse, says victim",
+      "excerpt": "Women who were part of the Nine O'Clock Service \"cult\" say Chris Brain could have been stopped sooner.",
+      "publisher": "BBC UK News",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-19T08:24:04+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
+      "excerpt": "Prime minister Andy Burnham has a large Commons majority but his plans to establish a British senate face political and constitutional hurdles Can a British prime minister actually just abolish the 700-year-old House of Lords? Andy Burnham said he’s ready to “run through treacle” to make sure this happens. But Burnham needs parliament to pass a law and his proposal has already sparked a rare and e",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-19T08:00:30+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords"
+    },
+    {
+      "title": "Santa Claude is coming to town. No more checking it twice",
+      "excerpt": "The end of having to fill in online forms is AI’s greatest gift to us",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-18T23:46:30+00:00",
-      "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1"
+      "published_at": "2026-12-19T05:00:41+00:00",
+      "url": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Burnham vows extra police and new powers in anti-social behaviour clampdown",
+      "excerpt": "Andy Burnham has announced that extra police will be deployed to areas with high levels of anti-social behaviour.",
+      "publisher": "Sky News UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-19T02:29:00+00:00",
+      "url": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529"
     },
     {
       "title": "Burnham outlines plans for major anti-social behaviour crackdown",
@@ -27,22 +51,6 @@
       "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-anti-social-behaviour-crackdown-b3105560.html"
     },
     {
-      "title": "King Charles and Andy Burnham row explodes as monarch 'upset'",
-      "excerpt": "The King has made an unusual intervention into politics.",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-18T21:07:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2275480/king-charles-andy-burnham-row"
-    },
-    {
-      "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-      "excerpt": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has said, as government officials and constitutional experts rounded on King Charles for publicly intervening in plans to abolish the House of Lords. Sources in Whitehall said they were taken aback at the royal intervention, bu",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-18T17:47:02+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
-    },
-    {
       "title": "Sonny Baker lives up to £2m price tag as England blow South Africa away",
       "excerpt": "Sonny Baker lives up to £2m price tag as England blow South Africa away",
       "publisher": "The Telegraph",
@@ -51,20 +59,36 @@
       "url": "https://www.telegraph.co.uk/cricket/2026/12/18/south-africa-vs-england-live-score-latest-first-test-day-2/"
     },
     {
-      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-      "excerpt": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-19T00:16:22+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_campaign=rss&at_medium=RSS"
+      "title": "Andy Burnham and King Charles's strain is 'not the first time' - 'more choppy waters'",
+      "excerpt": "A royal expert claims that there could be more clashes between Buckingham Palace and No. 10 on the way.",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-19T08:19:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2275510/andy-burnham-king-charless-strain"
     },
     {
-      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-      "excerpt": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "excerpt": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "publisher": "BBC World",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-19T08:04:25+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+      "excerpt": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan? It was once Andy Burnham’s very own Rail Force One: the Avanti West Coast train between London and Manchester. And in June, in a move seemingly engineered to sho",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-19T07:00:32+00:00",
+      "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction"
+    },
+    {
+      "title": "Macquarie hands KCom to lenders after £500mn writedown",
+      "excerpt": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-18T23:30:31+00:00",
-      "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+      "published_at": "2026-12-19T05:00:40+00:00",
+      "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd"
     },
     {
       "title": "Chagos Islands dispute ‘could be resolved by early next year’",
@@ -75,22 +99,6 @@
       "url": "https://www.independent.co.uk/news/uk/politics/chagos-islands-uk-us-deal-dispute-mauritius-b3105485.html"
     },
     {
-      "title": "Andy Burnham's BBC tax 'could cost young Britons nearly £20,000 over lifetime'",
-      "excerpt": "New analysis claims the new household levy could cost a 21-year-old almost £20,000 over their life",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-18T19:01:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2275391/andy-burnham-bbc-tax"
-    },
-    {
-      "title": "‘It makes us worried about the future’: the growing fears of Britain’s Muslim communities",
-      "excerpt": "A projectile attack on a mosque in east London comes after a year of far-right marches and racially and religiously motivated offences reaching record highs Prayers had finished just minutes earlier when the attack on the Hasanah Centre in east London was launched under cover of darkness. From the street, a metal projectile measuring about 60cm (2ft) long was hurled or shot through a window, trave",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-18T17:36:42+00:00",
-      "url": "https://www.theguardian.com/news/2026/dec/18/worried-about-future-inside-growing-security-fears-britain-muslim-communities"
-    },
-    {
       "title": "WHO chief appeals for conflict truce at Ebola epicentre",
       "excerpt": "As violence intensifies in the DRC, Dr Tedros Adhanom Ghebreyesus calls for a pause in hostilities to safely resume the outbreak response",
       "publisher": "The Telegraph",
@@ -99,20 +107,36 @@
       "url": "https://www.telegraph.co.uk/global-health/science-and-disease/who-chief-appeals-for-conflict-truce-at-ebola-epicentre/"
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "excerpt": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-19T00:12:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_campaign=rss&at_medium=RSS"
+      "title": "Andy Burnham's car crash of a week can only mean one thing",
+      "excerpt": "ANALYSIS - The Prime Minister has been on the back foot for much of December - the wheels are coming off now.",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-19T07:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2275149/andy-burnham-car-crash-week"
     },
     {
-      "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
-      "excerpt": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
+      "title": "US says thousands of Somali refugees could be deported",
+      "excerpt": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "publisher": "BBC World",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-19T07:27:23+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "‘We should be winning’: how 2026 became Nigel Farage’s annus horribilis",
+      "excerpt": "Despite storming May’s local elections, Reform ends the year rocked by scandal and with its popularity battered – can its leader right the ship? At the Reform UK conference in 2024, Nigel Farage rummaged around in his pockets on stage before pulling out a pair of glasses. “Do you like them?” he asked the crowd in Birmingham. “Very expensive, but guess what, I bought them myself, how about that?” T",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-19T06:50:21+00:00",
+      "url": "https://www.theguardian.com/news/2026/dec/19/we-should-be-winning-how-2026-became-nigel-farages-annus-horribilis"
+    },
+    {
+      "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
+      "excerpt": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-18T22:25:29+00:00",
-      "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1"
+      "published_at": "2026-12-19T05:00:30+00:00",
+      "url": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1"
     },
     {
       "title": "The Independent’s Project Nest Christmas campaign ‘matters personally to me’, says Rayner",
@@ -123,44 +147,36 @@
       "url": "https://www.independent.co.uk/news/uk/politics/angela-rayner-project-nest-homeless-everyyouth-b3105262.html"
     },
     {
-      "title": "Andy Burnham has been embarrassing this week – it's clear world leaders don't rate him",
-      "excerpt": "OPINION - CAROLE MALONE: From his back-row G20 summit photo to his flimsy 10-year plan, everything about the man screams small-time mayor",
+      "title": "King Charles and Andy Burnham row explodes as monarch 'upset'",
+      "excerpt": "The King has made an unusual intervention into politics.",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-18T17:00:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2275397/andy-burnham-was-embarrassing-this-week"
+      "published_at": "2026-12-18T21:07:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2275480/king-charles-andy-burnham-row"
     },
     {
-      "title": "Miliband warns US against renewing hostilities against Iran",
-      "excerpt": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed. Speaking at a meeting ",
+      "title": "Is it still affordable to study in Bristol?",
+      "excerpt": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+      "publisher": "BBC Business",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-19T07:20:07+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Ten lessons for leaders and for life – from the man who rescued Barcelona | Elena Moya i Pereira",
+      "excerpt": "Pasqual Maragall brought the Olympics and Freddie Mercury to the city. But his inspiring, inclusive vision went way beyond that Barcelonians of all political stripes, and none, queued in their thousands for hours this week to bid farewell to their former mayor Pasqual Maragall, who died on 13 December. At a time of polarisation, cynicism and widespread despair, this was a rare show of public love ",
       "publisher": "The Guardian UK Politics",
       "editorial_label": "left",
-      "published_at": "2026-12-18T17:17:44+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
+      "published_at": "2026-12-19T05:00:27+00:00",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration"
     },
     {
-      "title": "Intelligence failings not to blame for Bondi terror, inquiry finds",
-      "excerpt": "Jewish Australians face ‘significant and continuing’ threat, royal commission into deadly shooting reveals",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-18T03:48:10+00:00",
-      "url": "https://www.telegraph.co.uk/world-news/2026/12/18/bondi-beach-terror-antisemitism-royal-commission-report/"
-    },
-    {
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "excerpt": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-19T00:01:55+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-      "excerpt": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
+      "title": "Be a Buffett of ideas",
+      "excerpt": "Contempt for novelty is even more important in intellectual life than in investment",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-18T21:29:35+00:00",
-      "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1"
+      "published_at": "2026-12-19T05:00:30+00:00",
+      "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1"
     },
     {
       "title": "Andy Burnham’s ten-year plan has completely overlooked 99% of UK businesses - here’s why",
@@ -171,28 +187,12 @@
       "url": "https://www.independent.co.uk/news/business/andy-burnham-ten-year-plan-small-businesses-b3105136.html"
     },
     {
-      "title": "Andy Burnham's wrecking ball week leaves the PM looking like a guilty puppy",
-      "excerpt": "SKETCH: The BBC, the Lords and now our cash. Andy Burnham has had a week of wrecking balls - and wears the face of a guilty spaniel.",
+      "title": "Andy Burnham's BBC tax 'could cost young Britons nearly £20,000 over lifetime'",
+      "excerpt": "New analysis claims the new household levy could cost a 21-year-old almost £20,000 over their life",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-18T17:00:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2275380/andy-burnham-wrecking-ball-week"
-    },
-    {
-      "title": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
-      "excerpt": "Exclusive: Former chancellor says there is ‘no alternative’ as transport minister ponders whether project represents value for money Rachel Reeves has urged ministers to “get on with” delivering the £5bn Leeds tram, and expressed frustration at a Whitehall review that criticised its handling by local leaders. The former chancellor said there was “no alternative” to a tram network for the West York",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-18T17:15:12+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves"
-    },
-    {
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-      "excerpt": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-18T23:01:59+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-18T19:01:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2275391/andy-burnham-bbc-tax"
     }
   ]
 }
