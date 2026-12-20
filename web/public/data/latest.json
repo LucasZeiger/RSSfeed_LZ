@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-20T20:09:05.050099+00:00",
+  "generated_at": "2026-12-20T23:40:38.975597+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -214,6 +214,405 @@
     }
   ],
   "articles": [
+    {
+      "id": "12aa8344c7098f4b1450",
+      "source_id": "fox-politics",
+      "title": "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
+      "url": "https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms",
+      "summary": "Tensions boiled over at Turning Point USA's AmericaFest after protesters disrupted Vice President JD Vance's speech Saturday, with the organization confirming to Fox News it kicked 19 adults out of both the conference and the hotel rooms it helped pay for. The removals come amid growing divisions within the conservative movement, with protesters shouting \"Never Vance\" and at least one demonstrator claiming he received instructions from far-right commentator Nick Fuentes to disrupt Vice President JD Vance's remarks at the annual conference in Phoenix. \"All AmericaFest attendees agree to abide b",
+      "published_at": "2026-12-20T23:24:18+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "f2c72327-9872-50dc-9221-162999552005",
+        "fnc",
+        "Fox News",
+        "fox-news/politics/turning-point-usa",
+        "fox-news/us",
+        "fox-news/person/jd-vance",
+        "fox-news/media/charlie-kirk",
+        "fox-news/person/erika-kirk",
+        "fox-news/us/campus-controversy",
+        "fox-news/media"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "91e565871f88497588ba",
+      "source_id": "guardian-us",
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”. In the Oval Office that day, the US president signed the order at his desk, beside a ",
+      "published_at": "2026-12-20T23:07:02+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "Robert Mackey",
+      "categories": [
+        "New York",
+        "Donald Trump",
+        "Law (US)",
+        "US news",
+        "US politics",
+        "Trump administration",
+        "Maps",
+        "Geography",
+        "Canada",
+        "Americas"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "236a8e0d64114571c953",
+      "source_id": "standard",
+      "title": "Standardrätsel B 11473",
+      "url": "https://www.derstandard.at/story/3000000355094/standardraetsel-b-11473?ref=rss",
+      "summary": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Quizkultur-Rätsel des STANDARD",
+      "published_at": "2026-12-20T23:01:00+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "6ec23e3c154537b04ee1",
+      "source_id": "independent-uk-politics",
+      "title": "Only a third of voters support Burnham’s new BBC funding plans, poll reveals",
+      "url": "https://www.independent.co.uk/news/uk/politics/bbc-licence-fee-funding-poll-yougov-survey-b3106030.html",
+      "summary": "Two-thirds of UK adults surveyed think Andy Burnham’s planned £150 universal household levy is unfair",
+      "published_at": "2026-12-20T22:55:18+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "Suha Kidwai",
+      "categories": [
+        "UK Politics",
+        "UK"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "54a6433322e3b856b34d",
+      "source_id": "orf",
+      "title": "Acht Tote bei Schusswaffenangriff in Kolumbien",
+      "url": "https://orf.at/stories/3451608/",
+      "summary": "",
+      "published_at": "2026-12-20T22:48:24+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "9c53dc623223bef79d51",
+      "source_id": "telegraph",
+      "title": "Beau Greaves into third round after phenomenal comeback",
+      "url": "https://www.telegraph.co.uk/darts/2026/12/20/littler-sevada-greaves-live-score-world-darts-championship/",
+      "summary": "Beau Greaves into third round after phenomenal comeback",
+      "published_at": "2026-12-20T22:18:37+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "Greg Wilcox",
+      "categories": [
+        "topics:people/luke-littler",
+        "topics:events/world-darts-championship",
+        "structure:darts",
+        "structure:apple-news-free",
+        "structure:sport",
+        "structure:womens-sport"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "3215e02261cabc225af2",
+      "source_id": "standard",
+      "title": "Zehnte NFL-Saisonniederlage für Raimann-Team Indianapolis",
+      "url": "https://www.derstandard.at/story/3000000355257/football-10-nfl-saison-niederlage-f252r-raimann-team-indianapolis?ref=rss",
+      "summary": "Die Colts verloren bei den Tennessee Titans und kassierten im 14. Saisonanlauf bereits die zehnte Niederlage",
+      "published_at": "2026-12-20T22:12:17+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "3214d1df558316572dce",
+      "source_id": "orf",
+      "title": "China greift in Schweinefleischskandal durch",
+      "url": "https://orf.at/stories/3451577/",
+      "summary": "Ein Skandal um verarbeitetes Fleisch sterbender und kranker Schweine erschüttert China. Ein Onlinemedium deckte den Fall auf, nun griffen die Behörden durch und nahmen mehrere Menschen in der nordchinesischen Stadt Harbin fest. Von dort aus wurde das Fleisch in verschiedene Regionen geliefert und verkauft. Schweinefleisch ist in China die mit Abstand am häufigsten verzehrte Fleischsorte.",
+      "published_at": "2026-12-20T22:11:27+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Chronik"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "5a563b5ddbda1df19274",
+      "source_id": "guardian-us",
+      "title": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie",
+      "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-sunday-football-scores",
+      "summary": "Giants hold NFC East edge with win over Browns Jaguars, missing Lawrence, clinch AFC South Saints rally to end Buccaneers’ playoff hopes The Steelers and Ravens added perhaps the oddest chapter to one of the NFL’s most bitter rivalries, playing to a disjointed tie in Pittsburgh. The Steelers (8-5-1) remained a half game behind Cincinnati (9-5) for first place in the AFC North after the offense spoiled another spectacular performance by their defense. TJ Watt finished with three sacks for Pittsburgh, and the Steelers held Baltimore (4-9-1) to 235 total yards, but it wasn’t enough to move Pittsb",
+      "published_at": "2026-12-20T22:08:55+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "Agencies",
+      "categories": [
+        "NFL",
+        "Sport",
+        "US sports"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "980cfa89829b35d0e1c2",
+      "source_id": "standard",
+      "title": "Geburtstagskind Mbappé schießt Real mit Doppelpack zum Sieg",
+      "url": "https://www.derstandard.at/story/3000000355256/geburtstagskind-mbappe-schiesst-real-mit-doppelpack-zum-sieg?ref=rss",
+      "summary": "Die Königlichen gewannen 3:0 bei Aufsteiger Deportivo A Coruña und verkürzten den Rückstand auf Tabellenführer Barcelona wieder auf acht Punkte",
+      "published_at": "2026-12-20T22:05:25+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "44fff4d76e4b7a56c36d",
+      "source_id": "fox-politics",
+      "title": "Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center",
+      "url": "https://www.foxnews.com/politics/attorney-cancel-andrew-jackson-leads-group-gave-1m-obama-presidential-center",
+      "summary": "A prominent Chicago attorney who helped spearhead the push to remove former President Andrew Jackson’s name from the historic park that is home to the Obama Presidential Center chairs a foundation that has donated $1 million to the facility, records reviewed by Fox News Digital show. Graham Grady, board chair of the Lloyd A. Fry Foundation, cited the impending opening of the center as a reason to rename the park in honor of the Rev. Jesse Jackson, while condemning Andrew Jackson’s slave ownership and accusing him of having little regard for Black Americans or Native Americans. \"Now, how are yo",
+      "published_at": "2026-12-20T21:55:45+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "d0b73485-5387-5336-bffa-40afd9d8a658",
+        "fnc",
+        "Fox News",
+        "fox-news/politics",
+        "fox-news/us/chicago",
+        "fox-news/news-events/fox-news-investigates",
+        "fox-news/politics/finance/investigations",
+        "fox-news/person/barack-obama",
+        "fox-news/entertainment/events/charity",
+        "fox-news/politics"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "4c20a0f4532665f7cf3c",
+      "source_id": "orf",
+      "title": "SpaceX sagt Starship-Start ab",
+      "url": "https://orf.at/stories/3451604/",
+      "summary": "",
+      "published_at": "2026-12-20T21:54:07+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Wirtschaft"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "63980dea5f2f0ff3123a",
+      "source_id": "orf",
+      "title": "Somalia: Regierungsgegner erobern wichtige Stadt",
+      "url": "https://orf.at/stories/3451602/",
+      "summary": "",
+      "published_at": "2026-12-20T21:20:40+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "4e28934e257cba61d2b7",
+      "source_id": "standard",
+      "title": "Iran schließt wegen Energieengpässen Behörden und Schulen",
+      "url": "https://www.derstandard.at/story/3000000355253/iran-schlie223t-wegen-energieengp228sse-beh246rden-und-schulen?ref=rss",
+      "summary": "Einen Tag lang bleiben alle Regierungseinrichtungen, Behörden und Schulen geschlossen. Es gibt erhebliche Engpässe von Erdgas",
+      "published_at": "2026-12-20T21:18:42+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "8d54ae5dce290ddee277",
+      "source_id": "standard",
+      "title": "Beau Greaves mit Comeback-Sieg bei Darts-WM, auch Luke Littler steht in Runde drei",
+      "url": "https://www.derstandard.at/story/3000000355255/beau-greaves-dreht-02-rueckstand-und-steht-in-runde-drei-der-darts-wm?ref=rss",
+      "summary": "Die Engländerin gewann gegen den Deutschen Gabriel Clemens nach 0:2-Satzrückstand. Titelverteidiger Luke Littler hatte gegen den US-Amerikaner Adam Seveda kaum Mühe",
+      "published_at": "2026-12-20T21:14:05+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "c7e96bc4ebd50988c5b9",
+      "source_id": "standard",
+      "title": "Behörden: Säugling im Gazastreifen an Unterkühlung gestorben",
+      "url": "https://www.derstandard.at/story/3000000355254/nahost-beh246rden-s228ugling-im-gazastreifen-an-unterk252hlung-gestorben?ref=rss",
+      "summary": "Das 38 Tage alte Mädchen war das vierte Baby, das seit November erfroren ist. Große Teile der Bevölkerung leben in Zelten oder anderen provisorischen Unterkünften",
+      "published_at": "2026-12-20T21:14:03+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "4812e7d20063bd6ec0f6",
+      "source_id": "financial-times",
+      "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+      "url": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
+      "summary": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+      "published_at": "2026-12-20T20:30:37+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "49f3d1672da58f59ae5b",
+      "source_id": "guardian-us",
+      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+      "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “a true Maga warrior”, according to the Donald Trump ally Steve Bannon. But a review of her social media history reveals that she, like Waltz, was very publicly against the US president before she was for him. Her most stinging criticism of Trump came in late 2012, when Wren, who had worked on the failed presidential campaign of Republican ",
+      "published_at": "2026-12-20T20:29:16+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "Robert Mackey",
+      "categories": [
+        "Trump administration",
+        "Donald Trump",
+        "US news",
+        "US politics",
+        "Republicans"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "0ca0cbcd65bd22868d06",
+      "source_id": "orf",
+      "title": "Google-Mutter zahlt in EU außerhalb Irlands kaum Steuern",
+      "url": "https://orf.at/stories/3451601/",
+      "summary": "",
+      "published_at": "2026-12-20T20:23:01+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Wirtschaft"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "d5edd5ff80f8e928d762",
+      "source_id": "orf",
+      "title": "Kiew behält Krim-Brücke im Visier",
+      "url": "https://orf.at/stories/3451584/",
+      "summary": "Die Ukraine hat die strategisch wichtige Krim-Brücke weiter im Visier. „Der einzige angemessene Ort für die Kertsch-Brücke ist der Grund des Schwarzen Meeres“, so der ukrainische Verteidigungsminister Jewhenij Chmara. Man bewege sich „stetig auf dieses Ziel zu“. Ein neuer Angriff am Sonntag legte den Verkehr auf der Brücke, die das russische Festland mit der annektierten Halbinsel verbindet, „vollständig lahm“. Moskau meldete, die Ukraine hätte über 200 Drohnen und Raketen abgefeuert.",
+      "published_at": "2026-12-20T20:16:25+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "56867bb559bd3ae3188c",
+      "source_id": "orf",
+      "title": "Energieengpässe: Iran schließt Behörden und Schulen",
+      "url": "https://orf.at/stories/3451599/",
+      "summary": "",
+      "published_at": "2026-12-20T20:12:28+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "2566a976d8466c7c4e2e",
+      "source_id": "orf",
+      "title": "WHO meldet drei Infektionen mit Mers-CoV in China",
+      "url": "https://orf.at/stories/3451598/",
+      "summary": "",
+      "published_at": "2026-12-20T20:10:40+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Gesundheit"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
     {
       "id": "6b380621140c4e14dcf3",
       "source_id": "orf",
@@ -520,6 +919,36 @@
       "language": "en",
       "country": "UK",
       "category": "Politics"
+    },
+    {
+      "id": "14dc341de60d68a56fde",
+      "source_id": "financial-times",
+      "title": "China’s AI industry is in a dark mood",
+      "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+      "summary": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+      "published_at": "2026-12-20T18:00:01+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "36a751247c53c2695b76",
+      "source_id": "financial-times",
+      "title": "Record numbers of people fly home for Christmas",
+      "url": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
+      "summary": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+      "published_at": "2026-12-20T18:00:01+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
     },
     {
       "id": "4dfe43b2559f15a2572c",
@@ -11270,6 +11699,21 @@
       "language": "de",
       "country": "AT",
       "category": "World"
+    },
+    {
+      "id": "b3373af7ba72fa64e8d6",
+      "source_id": "standard",
+      "title": "Diagnose RBD – Gibt es hier Betroffene oder Angehörige?",
+      "url": "https://www.derstandard.at/story/3000000354761/diagnose-rbd-gibt-es-hier-betroffene-oder-angehoerige?ref=rss",
+      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
     },
     {
       "id": "e17c6df3776df38c4e71",
@@ -26058,464 +26502,276 @@
       "language": "de",
       "country": "AT",
       "category": "Politics"
-    },
-    {
-      "id": "3f54eeee91809111971b",
-      "source_id": "standard",
-      "title": "AfD-Minister schrieb über Erhalt \"weißer Völker\" und besaß noch 2024 Nazi-Literatur",
-      "url": "https://www.derstandard.at/story/3000000354624/afd-minister-schrieb-ueber-erhalt-weisser-voelker-und-besass-noch-2024-nazi-literatur?ref=rss",
-      "summary": "Laurens Nothdurft ist AfD-Staatskanzleiminister in Sachsen-Anhalt. Neue Recherchen der \"Zeit\" werfen die Frage auf, wie glaubhaft seine Distanzierung von nationalsozialistischer Ideologie ist",
-      "published_at": "2026-12-16T17:11:51+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "2c301852fff8d846aab1",
-      "source_id": "guardian-uk-politics",
-      "title": "Beyond the licence fee: five key measures proposed for the BBC’s future",
-      "url": "https://www.theguardian.com/media/2026/dec/16/beyond-licence-fee-five-key-reforms-proposed-bbc-future",
-      "summary": "Plans outlined in white paper include moving HQ out of London and ‘efficiency target’ to show value for money All the attention on the government’s long-awaited white paper on the future of the BBC has concentrated on how the corporation will be funded, but the document contains a series of other proposals. Continue reading...",
-      "published_at": "2026-12-16T17:04:47+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "Michael Savage Media editor",
-      "categories": [
-        "BBC",
-        "BBC licence fee",
-        "iPlayer",
-        "Public service broadcasting",
-        "Media",
-        "Politics",
-        "UK news"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "b8f174a356abe571bb9a",
-      "source_id": "standard",
-      "title": "Keine Einigung auf IT-KV in der fünften Verhandlungsrunde",
-      "url": "https://www.derstandard.at/story/3000000354647/keine-einigung-auf-it-kv-in-der-f252nften-verhandlungsrunde?ref=rss",
-      "summary": "Ein \"vernünftiges Angebot\" in der nächsten Gesprächsrunde am 20. Jänner könne Streiks abwenden, richtete am Mittwoch die Gewerkschaft GPA den Arbeitgebern aus",
-      "published_at": "2026-12-16T17:04:20+00:00",
-      "fetched_at": "2026-12-17T08:34:07.550102+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "62ddaf0ad47c0a9377dc",
-      "source_id": "guardian-uk-politics",
-      "title": "Burnham ready to cut public spending to fund 10-year plan as he warns of ‘tough decisions’",
-      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-cut-spending-10-year-plan-tough-decisions",
-      "summary": "PM says strategy will radically redraw UK’s energy system and essential services to reduce costs, but rules out tax cuts Andy Burnham has said he is prepared to cut public spending to fund his 10-year-plan for Britain, warning there would be “tough decisions” in the document that charts a new direction for the country. On the eve of the publication of the plan, the prime minister said he hoped he would remain in office for a decade to see his vision come to fruition “if people will have me that long”. Continue reading...",
-      "published_at": "2026-12-16T17:00:49+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "Jessica Elgot in Miami",
-      "categories": [
-        "Andy Burnham",
-        "Politics",
-        "Labour",
-        "UK cost of living crisis",
-        "Public sector cuts",
-        "UK news",
-        "Society",
-        "Public finance",
-        "Public services policy"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "6ed2b65e26082903de87",
-      "source_id": "standard",
-      "title": "Smart Sudoku sehr schwierig 818b",
-      "url": "https://www.derstandard.at/story/3000000351616/smart-sudoku-schwierig-73a?ref=rss",
-      "summary": "",
-      "published_at": "2026-12-16T17:00:00+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "716e7e187634f5a18ec6",
-      "source_id": "standard",
-      "title": "Smart Sudoku mittel 818a",
-      "url": "https://www.derstandard.at/story/3000000351615/smart-sudoku-schwierig-73a?ref=rss",
-      "summary": "",
-      "published_at": "2026-12-16T17:00:00+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "6b07984c29df8341e79f",
-      "source_id": "standard",
-      "title": "Squiggly Sudoku mittel 6598b",
-      "url": "https://www.derstandard.at/story/3000000348485/squiggly-sudoku-s6434b?ref=rss",
-      "summary": "",
-      "published_at": "2026-12-16T17:00:00+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "a85ed479060e686108de",
-      "source_id": "standard",
-      "title": "Sudoku schwierig 6598a",
-      "url": "https://www.derstandard.at/story/3000000348484/sudoku-sschwierig-6434a?ref=rss",
-      "summary": "",
-      "published_at": "2026-12-16T17:00:00+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "83189713ac406e1b35b6",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham's two tier BBC tax is a slap in the face for six million people",
-      "url": "https://www.express.co.uk/news/politics/2274809/andy-burnhams-two-tier-bbc",
-      "summary": "VOICE OF THE EXPRESS: The Prime Minister's plan will see poor people up in court.",
-      "published_at": "2026-12-16T17:00:00+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "Voice of the Express",
-      "categories": [
-        "Politics",
-        "BBC",
-        "TV licence",
-        "Andy Burnham",
-        "BBC licence fee",
-        "universal household levy",
-        "BBC funding reform"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "bfb38db8215579c3ac2d",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham won't rule out 'serious cuts' in long awaited 10-year plan",
-      "url": "https://www.express.co.uk/news/politics/2274748/andy-burnham-wont-rule-out",
-      "summary": "The Prime Minister is due to announce his long-awaited blueprint for Britain.",
-      "published_at": "2026-12-16T17:00:00+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "Steph Spyro",
-      "categories": [
-        "Politics",
-        "Economy",
-        "Andy Burnham",
-        "Spending Review",
-        "10-year plan",
-        "public spending cuts",
-        "UK economy"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "a6a2db190b0a03a34155",
-      "source_id": "bbc-uk",
-      "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
-      "url": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_campaign=rss&at_medium=RSS",
-      "summary": "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber.",
-      "published_at": "2026-12-16T16:56:12+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "41bc622aa5c53daf5f91",
-      "source_id": "bbc-world",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_campaign=rss&at_medium=RSS",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "published_at": "2026-12-16T16:54:50+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "5a202b99c3d2ee5d1f0e",
-      "source_id": "bbc-business",
-      "title": "Two arrested in fraud investigation at Evri",
-      "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_campaign=rss&at_medium=RSS",
-      "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
-      "published_at": "2026-12-16T16:53:13+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "bbc-business",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "e4f0249d16edd6cdf7c1",
-      "source_id": "guardian-us",
-      "title": "Mexico’s Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer' - video",
-      "url": "https://www.theguardian.com/world/video/2026/dec/16/mexicos-claudia-sheinbaum-responds-to-trump-calling-her-a-great-ballet-dancer-video",
-      "summary": "Mexico's president has responded to Donald Trump’s remarks about her ballet background at the G20 summit in Florida. The previous evening, off camera, Trump described Sheinbaum as a 'great ballet dancer'. Sheinbaum acknowledged she had been a ballet dancer but said 'in my spare time' she had studied for a doctorate in energy engineering. Trump made similar comments back in October at a midterms rally event Continue reading...",
-      "published_at": "2026-12-16T16:52:51+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "Guardian Staff",
-      "categories": [
-        "Claudia Sheinbaum",
-        "Mexico",
-        "Donald Trump",
-        "US news",
-        "G20",
-        "World news"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "842d95afcc247cd96eeb",
-      "source_id": "fox-politics",
-      "title": "GOP holdouts could block $1.15T defense bill as House prepares to skip town for Christmas",
-      "url": "https://www.foxnews.com/politics/republicans-buck-iran-funding-troop-pay-raise-christmas-recess-risks-65-year-defense-bill-streak",
-      "summary": "Four Republican holdouts are putting military pay raises and a 65-year tradition of passing annual defense policy legislation at risk as the House weighs leaving Washington for Christmas without passing a $1.15 trillion defense bill. Reps. Tim Burchett, R-Tenn., Victoria Spartz, R-Ind., Warren Davidson, R-Ohio, and Thomas Massie, R-Ky., twice joined Democrats in blocking the National Defense Authorization Act (NDAA) from advancing amid disputes over President Donald Trump's war in Iran and restrictions on semiconductor exports to China. Reps. Josh Brecheen, R-Okla., and Anna Paulina Luna, R-Fl",
-      "published_at": "2026-12-16T16:51:51+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "b7c76ba5-150e-5140-87f6-710224efe676",
-        "fnc",
-        "Fox News",
-        "fox-news/politics",
-        "fox-news/politics/state-and-local/legislation",
-        "fox-news/us/congress",
-        "fox-news/politics/defense",
-        "fox-news/politics/executive/national-security",
-        "fox-news/politics",
-        "article"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "f3c770f6d99034233905",
-      "source_id": "standard",
-      "title": "Kleinster Christbaum aus wenigen Atomen gebaut",
-      "url": "https://www.derstandard.at/story/3000000354495/kleinster-christbaum-aus-wenigen-atomen-gebaut?ref=rss",
-      "summary": "Forschende erschufen einen 1,3 Nanometer großen Weihnachtsbaum, der aus einem einzigen Molekül besteht. Er veranschaulicht die Fortschritte der Nano- und Quantenforschung",
-      "published_at": "2026-12-16T16:50:17+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "d86b3b70eb379e9b4789",
-      "source_id": "standard",
-      "title": "Aufregung um sanierten Grabstein des NS-Fliegermajors Nowotny",
-      "url": "https://www.derstandard.at/story/3000000354601/aufregung-um-sanierten-grabstein-des-ns-fliegermajors-nowotny?ref=rss",
-      "summary": "Grüne wollen wissen, ob das Innenministerium sich finanziell an der Renovierung des Steines samt verbotener Symbole beteiligte, Abteilungsleiter verneint die im Gespräch mit dem STANDARD",
-      "published_at": "2026-12-16T16:50:14+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "225a3e840df47a949e12",
-      "source_id": "standard",
-      "title": "\"IT-Abteilungen sind nahe am Burnout\": Cyberangriffe bringen Unternehmen an ihre Grenzen",
-      "url": "https://www.derstandard.at/story/3000000354259/it-abteilungen-sind-nahe-am-burnout-cyberangriffe-bringen-unternehmen-an-ihre-grenzen?ref=rss",
-      "summary": "Ein Blick in die weltweite, aber auch die österreichische Cyberabwehr in Unternehmen zeigt, dass ein Aufrüsten in diesem Bereich unvermeidlich scheint",
-      "published_at": "2026-12-16T16:50:13+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "3e9211bada9dfc837abb",
-      "source_id": "express-uk-politics",
-      "title": "PMQs turns volcanic as stand-ins turn up the heat over £150 BBC 'poll tax'",
-      "url": "https://www.express.co.uk/news/politics/2274817/it-began-volcano-then",
-      "summary": "There were bitter clashes during Deputy Prime Minister Questions",
-      "published_at": "2026-12-16T16:50:00+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "Martyn Brown",
-      "categories": [
-        "Politics",
-        "TV licence",
-        "Louise Haigh",
-        "BBC",
-        "Andy Burnham",
-        "Kemi Badenoch",
-        "BBC licence fee",
-        "Deputy Prime Minister’s Questions",
-        "Alex Burghart"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "26586861fe7a02997cdd",
-      "source_id": "orf",
-      "title": "Junkfood-Werbeverbot um Schulen geplant",
-      "url": "https://orf.at/stories/3451189/",
-      "summary": "Angesichts neuer Daten zur Gesundheit von Kindern und Jugendlichen hat Gesundheitsstaatssekretärin Ulrike Königsberger-Ludwig (SPÖ) am Mittwoch ein gesetzliches Verbot von Junkfood-Werbung, die sich an Kinder und Jugendliche richtet, in und um Schulen bzw. an weiteren – auch digitalen – Orten angekündigt. Auch Getränke mit „ungünstigem Nährwertprofil“ seien vom geplanten Verbot erfasst. Konkrete Vorschläge solle es aber erst in den nächsten Monaten geben.",
-      "published_at": "2026-12-16T16:47:58+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Inland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "ae159be152d37dc661b6",
-      "source_id": "standard",
-      "title": "Meinl-Reisinger und Karner reisen gemeinsam nach Syrien",
-      "url": "https://www.derstandard.at/story/3000000354642/meinl-reisinger-und-karner-reisen-gemeinsam-nach-syrien?ref=rss",
-      "summary": "Im Fokus der Gespräche stehen der Wiederaufbau Syriens, wirtschaftliche Zusammenarbeit und Migration. Danach geht es für Meinl-Reisinger weiter in den Libanon, für Karner nach Jordanien",
-      "published_at": "2026-12-16T16:45:29+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "e49c8b7098470368fc5f",
-      "source_id": "bbc-uk",
-      "title": "Full Monty club to be demolished after arson attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o?at_campaign=rss&at_medium=RSS",
-      "summary": "Sheffield City Council say it will work to remove and preserve the club's original signage",
-      "published_at": "2026-12-16T16:42:44+00:00",
-      "fetched_at": "2026-12-17T01:27:16.681242+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "6b61ef0e904b12794bf3",
-      "source_id": "orf",
-      "title": "Keine Einigung auf IT-KV in fünfter Verhandlungsrunde",
-      "url": "https://orf.at/stories/3451240/",
-      "summary": "",
-      "published_at": "2026-12-16T16:41:01+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Wirtschaft"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "2a2509e9164621cfc47b",
-      "source_id": "guardian-us",
-      "title": "Bread products recalled in 12 US states over aluminum contamination fears",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/bread-recall-aluminum-contamination",
-      "summary": "Flowers Foods issues voluntary recall of breads sold under eight brands including Dave’s Killer Bread and Nature’s Own Flowers Foods, one of the biggest producers of packaged baked goods in the US, has issued a voluntary recall of several bread products across 12 states sold under eight popular brands, including Dave’s Killer Bread and Nature’s Own, over concerns that the loaves may contain aluminum fragments. The recall was announced on Monday after a routine quality inspection uncovered pieces of aluminum in some bread products. The company said no associated illnesses or incidents had been ",
-      "published_at": "2026-12-16T16:37:58+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "Marina Dunbar",
-      "categories": [
-        "US news",
-        "Product recalls",
-        "Bread",
-        "Food safety"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "3a4a7db65bd829aa980d",
-      "source_id": "financial-times",
-      "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-      "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-      "summary": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
-      "published_at": "2026-12-16T16:36:33+00:00",
-      "fetched_at": "2026-12-16T19:57:07.290065+00:00",
-      "date_estimated": false,
-      "author": "financial-times",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
     }
   ],
   "stories": [
     {
-      "id": "story-a1eaa93792ded8c68694",
-      "title": "„Dunesday“ beschert Nordamerikas Kinos Rekord",
+      "id": "story-a9c8d4bb6b2cd550e2c0",
+      "title": "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
+      "overview": "Tensions boiled over at Turning Point USA's AmericaFest after protesters disrupted Vice President JD Vance's speech Saturday, with the organization confirming to Fox News it kicked 19 adults out of both the conference and the hotel rooms it helped pay for. The removals come amid growing divisions within the conservative movement, with protesters shouting \"Never Vance\" and at least one demonstrator claiming he received instructions from far-right commentator Nick Fuentes to disrupt Vice President JD Vance's remarks at the annual conference in Phoenix. \"All AmericaFest attendees agree to abide b",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T23:24:18+00:00",
+      "updated_at": "2026-12-20T23:24:18+00:00",
+      "article_ids": [
+        "12aa8344c7098f4b1450"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-0371a90a75e40391168d",
+      "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+      "overview": "Two New York local governments are suing President Donald Trump over his decision to rename Lake Ontario \"Lake America,\" arguing the change could further hurt businesses already feeling the effects of his trade war with Canada. The city of Rochester and Monroe County filed a federal lawsuit Friday seeking to restore Lake Ontario's name, citing damage to the local tourism industry and potential costs to taxpayers. The 26-page complaint names Trump, Interior Secretary Doug Burgum and the Department of the Interior as defendants. \"The President has no authority to unilaterally rename geographic f",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T16:23:23+00:00",
+      "updated_at": "2026-12-20T23:07:02+00:00",
+      "article_ids": [
+        "af2fa11d5eb3d8c12146",
+        "91e565871f88497588ba"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [
+        "america",
+        "lake",
+        "ontario",
+        "renaming",
+        "trump"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5ad784bc5910ec8dacd4",
+      "title": "Standardrätsel B 11473",
+      "overview": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Quizkultur-Rätsel des STANDARD",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T23:01:00+00:00",
+      "updated_at": "2026-12-20T23:01:00+00:00",
+      "article_ids": [
+        "236a8e0d64114571c953"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-2a3e1594a7dd85206441",
+      "title": "Only a third of voters support Burnham’s new BBC funding plans, poll reveals",
+      "overview": "Two-thirds of UK adults surveyed think Andy Burnham’s planned £150 universal household levy is unfair",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T22:55:18+00:00",
+      "updated_at": "2026-12-20T22:55:18+00:00",
+      "article_ids": [
+        "6ec23e3c154537b04ee1"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-14c0a35a37f75d7d106f",
+      "title": "Acht Tote bei Schusswaffenangriff in Kolumbien",
       "overview": "",
       "title_kind": "source_headline",
-      "first_published": "2026-12-20T20:07:13+00:00",
-      "updated_at": "2026-12-20T20:07:13+00:00",
+      "first_published": "2026-12-20T22:48:24+00:00",
+      "updated_at": "2026-12-20T22:48:24+00:00",
       "article_ids": [
-        "6b380621140c4e14dcf3"
+        "54a6433322e3b856b34d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5271436f10e7ea67b721",
+      "title": "Beau Greaves into third round after phenomenal comeback",
+      "overview": "Beau Greaves into third round after phenomenal comeback",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T22:18:37+00:00",
+      "updated_at": "2026-12-20T22:18:37+00:00",
+      "article_ids": [
+        "9c53dc623223bef79d51"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e19f75a0294a65346976",
+      "title": "Zehnte NFL-Saisonniederlage für Raimann-Team Indianapolis",
+      "overview": "Die Colts verloren bei den Tennessee Titans und kassierten im 14. Saisonanlauf bereits die zehnte Niederlage",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T22:12:17+00:00",
+      "updated_at": "2026-12-20T22:12:17+00:00",
+      "article_ids": [
+        "3215e02261cabc225af2"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-eba5e1561c265bc25d0a",
+      "title": "China greift in Schweinefleischskandal durch",
+      "overview": "Ein Skandal um verarbeitetes Fleisch sterbender und kranker Schweine erschüttert China. Ein Onlinemedium deckte den Fall auf, nun griffen die Behörden durch und nahmen mehrere Menschen in der nordchinesischen Stadt Harbin fest. Von dort aus wurde das Fleisch in verschiedene Regionen geliefert und verkauft. Schweinefleisch ist in China die mit Abstand am häufigsten verzehrte Fleischsorte.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T22:11:27+00:00",
+      "updated_at": "2026-12-20T22:11:27+00:00",
+      "article_ids": [
+        "3214d1df558316572dce"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -26549,9 +26805,346 @@
       "overview": "NFL updates from the 6pm GMT / 1pm ET kick-offs Bills battle past Bears to clinch AFC East | Mail Graham TOUCHDOWN! Colts 0-7 Titans 10:33, 1st quarter C Ward to E Ayomanor for 10 yards A Szmyt 27 yard field goal Continue reading...",
       "title_kind": "source_headline",
       "first_published": "2026-12-20T20:03:07+00:00",
-      "updated_at": "2026-12-20T20:03:07+00:00",
+      "updated_at": "2026-12-20T22:08:55+00:00",
       "article_ids": [
-        "a50ee8e797668535efd1"
+        "a50ee8e797668535efd1",
+        "5a563b5ddbda1df19274"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 2,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [
+        "bengals",
+        "nfl",
+        "panthers",
+        "ravens",
+        "steelers"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e0e579d82553c2c2db3d",
+      "title": "Geburtstagskind Mbappé schießt Real mit Doppelpack zum Sieg",
+      "overview": "Die Königlichen gewannen 3:0 bei Aufsteiger Deportivo A Coruña und verkürzten den Rückstand auf Tabellenführer Barcelona wieder auf acht Punkte",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T22:05:25+00:00",
+      "updated_at": "2026-12-20T22:05:25+00:00",
+      "article_ids": [
+        "980cfa89829b35d0e1c2"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-32e7608e608aabd68002",
+      "title": "Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center",
+      "overview": "A prominent Chicago attorney who helped spearhead the push to remove former President Andrew Jackson’s name from the historic park that is home to the Obama Presidential Center chairs a foundation that has donated $1 million to the facility, records reviewed by Fox News Digital show. Graham Grady, board chair of the Lloyd A. Fry Foundation, cited the impending opening of the center as a reason to rename the park in honor of the Rev. Jesse Jackson, while condemning Andrew Jackson’s slave ownership and accusing him of having little regard for Black Americans or Native Americans. \"Now, how are yo",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T21:55:45+00:00",
+      "updated_at": "2026-12-20T21:55:45+00:00",
+      "article_ids": [
+        "44fff4d76e4b7a56c36d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a192dc0a3b6a198a88a3",
+      "title": "SpaceX sagt Starship-Start ab",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T21:54:07+00:00",
+      "updated_at": "2026-12-20T21:54:07+00:00",
+      "article_ids": [
+        "4c20a0f4532665f7cf3c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-48620d3e3472205e2cc3",
+      "title": "Somalia: Regierungsgegner erobern wichtige Stadt",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T21:20:40+00:00",
+      "updated_at": "2026-12-20T21:20:40+00:00",
+      "article_ids": [
+        "63980dea5f2f0ff3123a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-64eb405f314a47310a95",
+      "title": "Energieengpässe: Iran schließt Behörden und Schulen",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T20:12:28+00:00",
+      "updated_at": "2026-12-20T21:18:42+00:00",
+      "article_ids": [
+        "56867bb559bd3ae3188c",
+        "4e28934e257cba61d2b7"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "behörden",
+        "iran",
+        "schließt",
+        "schulen"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-711a97b5dc203a04c3e7",
+      "title": "Beau Greaves mit Comeback-Sieg bei Darts-WM, auch Luke Littler steht in Runde drei",
+      "overview": "Die Engländerin gewann gegen den Deutschen Gabriel Clemens nach 0:2-Satzrückstand. Titelverteidiger Luke Littler hatte gegen den US-Amerikaner Adam Seveda kaum Mühe",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T21:14:05+00:00",
+      "updated_at": "2026-12-20T21:14:05+00:00",
+      "article_ids": [
+        "8d54ae5dce290ddee277"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-0200021385813bf5a4b1",
+      "title": "Behörden: Säugling im Gazastreifen an Unterkühlung gestorben",
+      "overview": "Das 38 Tage alte Mädchen war das vierte Baby, das seit November erfroren ist. Große Teile der Bevölkerung leben in Zelten oder anderen provisorischen Unterkünften",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T21:14:03+00:00",
+      "updated_at": "2026-12-20T21:14:03+00:00",
+      "article_ids": [
+        "c7e96bc4ebd50988c5b9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-31519de4f8ce8f5978a3",
+      "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+      "overview": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T20:30:37+00:00",
+      "updated_at": "2026-12-20T20:30:37+00:00",
+      "article_ids": [
+        "4812e7d20063bd6ec0f6"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-1e6517c3c0803d44c029",
+      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+      "overview": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “a true Maga warrior”, according to the Donald Trump ally Steve Bannon. But a review of her social media history reveals that she, like Waltz, was very publicly against the US president before she was for him. Her most stinging criticism of Trump came in late 2012, when Wren, who had worked on the failed presidential campaign of Republican ",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T20:29:16+00:00",
+      "updated_at": "2026-12-20T20:29:16+00:00",
+      "article_ids": [
+        "49f3d1672da58f59ae5b"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -26571,6 +27164,150 @@
         "US"
       ],
       "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-0732b11de03ffc3b5dfc",
+      "title": "Google-Mutter zahlt in EU außerhalb Irlands kaum Steuern",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T20:23:01+00:00",
+      "updated_at": "2026-12-20T20:23:01+00:00",
+      "article_ids": [
+        "0ca0cbcd65bd22868d06"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-0984170a525c214968c3",
+      "title": "Kiew behält Krim-Brücke im Visier",
+      "overview": "Die Ukraine hat die strategisch wichtige Krim-Brücke weiter im Visier. „Der einzige angemessene Ort für die Kertsch-Brücke ist der Grund des Schwarzen Meeres“, so der ukrainische Verteidigungsminister Jewhenij Chmara. Man bewege sich „stetig auf dieses Ziel zu“. Ein neuer Angriff am Sonntag legte den Verkehr auf der Brücke, die das russische Festland mit der annektierten Halbinsel verbindet, „vollständig lahm“. Moskau meldete, die Ukraine hätte über 200 Drohnen und Raketen abgefeuert.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T20:16:25+00:00",
+      "updated_at": "2026-12-20T20:16:25+00:00",
+      "article_ids": [
+        "d5edd5ff80f8e928d762"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-dfe7c148692177b42a34",
+      "title": "WHO meldet drei Infektionen mit Mers-CoV in China",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T20:10:40+00:00",
+      "updated_at": "2026-12-20T20:10:40+00:00",
+      "article_ids": [
+        "2566a976d8466c7c4e2e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a1eaa93792ded8c68694",
+      "title": "„Dunesday“ beschert Nordamerikas Kinos Rekord",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T20:07:13+00:00",
+      "updated_at": "2026-12-20T20:07:13+00:00",
+      "article_ids": [
+        "6b380621140c4e14dcf3"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -27085,6 +27822,78 @@
         "unknown": 0
       },
       "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-297f1a41b29457d1e4d9",
+      "title": "China’s AI industry is in a dark mood",
+      "overview": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T18:00:01+00:00",
+      "updated_at": "2026-12-20T18:00:01+00:00",
+      "article_ids": [
+        "14dc341de60d68a56fde"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-bd8a28b6393b6ea35133",
+      "title": "Record numbers of people fly home for Christmas",
+      "overview": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T18:00:01+00:00",
+      "updated_at": "2026-12-20T18:00:01+00:00",
+      "article_ids": [
+        "36a751247c53c2695b76"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
       "countries": [
         "UK"
       ],
@@ -27779,42 +28588,6 @@
         "AT"
       ],
       "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0371a90a75e40391168d",
-      "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
-      "overview": "Two New York local governments are suing President Donald Trump over his decision to rename Lake Ontario \"Lake America,\" arguing the change could further hurt businesses already feeling the effects of his trade war with Canada. The city of Rochester and Monroe County filed a federal lawsuit Friday seeking to restore Lake Ontario's name, citing damage to the local tourism industry and potential costs to taxpayers. The 26-page complaint names Trump, Interior Secretary Doug Burgum and the Department of the Interior as defendants. \"The President has no authority to unilaterally rename geographic f",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T16:23:23+00:00",
-      "updated_at": "2026-12-20T16:23:23+00:00",
-      "article_ids": [
-        "af2fa11d5eb3d8c12146"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -35881,18 +36654,20 @@
       "ai": null
     },
     {
-      "id": "story-711d2c2634c08ef99dce",
-      "title": "Smart Sudoku mittel 821a",
+      "id": "story-2a652e370a20cb72cb1d",
+      "title": "Smart Sudoku schwierig 819a",
       "overview": "",
       "title_kind": "source_headline",
-      "first_published": "2026-12-19T17:00:00+00:00",
+      "first_published": "2026-12-17T17:00:00+00:00",
       "updated_at": "2026-12-19T17:00:00+00:00",
       "article_ids": [
-        "0c5eaaa6613e94eb9bac"
+        "43a34bcda9c34dd9affd",
+        "71002061b0b862c5da44",
+        "b0451464f0b97b67b143"
       ],
       "publisher_count": 1,
       "article_counts": {
-        "left": 1,
+        "left": 3,
         "centre": 0,
         "right": 0,
         "unknown": 0
@@ -35908,7 +36683,52 @@
         "AT"
       ],
       "language": "de",
-      "common_terms": [],
+      "common_terms": [
+        "schwierig",
+        "smart",
+        "sudoku"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-0f728fc34902ddf26b33",
+      "title": "Smart Sudoku mittel 820a",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-18T17:00:00+00:00",
+      "updated_at": "2026-12-19T17:00:00+00:00",
+      "article_ids": [
+        "8e7c7a2914f8c487dd02",
+        "0c5eaaa6613e94eb9bac"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 2,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "mittel",
+        "smart",
+        "sudoku"
+      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -35925,42 +36745,6 @@
       "updated_at": "2026-12-19T17:00:00+00:00",
       "article_ids": [
         "88d0d273d8e98f490a92"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a98ca07daf943c956d60",
-      "title": "Smart Sudoku schwierig 821b",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T17:00:00+00:00",
-      "updated_at": "2026-12-19T17:00:00+00:00",
-      "article_ids": [
-        "b0451464f0b97b67b143"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -46555,92 +47339,6 @@
       "ai": null
     },
     {
-      "id": "story-2a652e370a20cb72cb1d",
-      "title": "Smart Sudoku sehr schwierig 818b",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T17:00:00+00:00",
-      "updated_at": "2026-12-18T17:00:00+00:00",
-      "article_ids": [
-        "6ed2b65e26082903de87",
-        "43a34bcda9c34dd9affd",
-        "71002061b0b862c5da44",
-        "f91d38ed47279272a1fd",
-        "95a20ac71200b3384233"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 5,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "schwierig",
-        "sehr",
-        "smart",
-        "sudoku"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0f728fc34902ddf26b33",
-      "title": "Smart Sudoku mittel 818a",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T17:00:00+00:00",
-      "updated_at": "2026-12-18T17:00:00+00:00",
-      "article_ids": [
-        "716e7e187634f5a18ec6",
-        "8e7c7a2914f8c487dd02"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 2,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "mittel",
-        "smart",
-        "sudoku"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
       "id": "story-13b1e80000382317ad06",
       "title": "Squiggly Sudoku schwierig 6599b",
       "overview": "",
@@ -46672,6 +47370,47 @@
       "common_terms": [
         "schwierig",
         "squiggly",
+        "sudoku"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-575b6e570727d4e9a88e",
+      "title": "Sudoku sehr schwierig 6599a",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-17T17:00:00+00:00",
+      "updated_at": "2026-12-18T17:00:00+00:00",
+      "article_ids": [
+        "f91d38ed47279272a1fd",
+        "95a20ac71200b3384233"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 2,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "schwierig",
+        "sehr",
         "sudoku"
       ],
       "limitations": [
@@ -48226,6 +48965,42 @@
         "unknown": 1
       },
       "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-2654b9046ad36d41a69f",
+      "title": "Diagnose RBD – Gibt es hier Betroffene oder Angehörige?",
+      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-18T15:00:00+00:00",
+      "updated_at": "2026-12-18T15:00:00+00:00",
+      "article_ids": [
+        "b3373af7ba72fa64e8d6"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
       "countries": [
         "AT"
       ],
@@ -73295,28 +74070,28 @@
       "ai": null
     },
     {
-      "id": "story-3786576ad040d2a2e0e4",
-      "title": "Andy Burnham won't rule out 'serious cuts' in long awaited 10-year plan",
-      "overview": "The Prime Minister is due to announce his long-awaited blueprint for Britain.",
+      "id": "story-bd8d597ed49891920885",
+      "title": "Andy Burnham 10-year plan: Government cuts expected but no roadmap to lower taxes",
+      "overview": "Mr Burnham will publish the ‘Plan for Britain’ on Thursday, which he hopes will chart a course for the country over the next decade",
       "title_kind": "source_headline",
-      "first_published": "2026-12-16T17:00:00+00:00",
+      "first_published": "2026-12-16T18:38:47+00:00",
       "updated_at": "2026-12-16T22:30:56+00:00",
       "article_ids": [
-        "bfb38db8215579c3ac2d",
+        "0c9746f2ef91fa39321f",
         "bc675ebb417d8fb751d4"
       ],
       "publisher_count": 2,
       "article_counts": {
         "left": 1,
         "centre": 0,
-        "right": 1,
-        "unknown": 0
+        "right": 0,
+        "unknown": 1
       },
       "publisher_counts": {
         "left": 1,
         "centre": 0,
-        "right": 1,
-        "unknown": 0
+        "right": 0,
+        "unknown": 1
       },
       "category": "Politics",
       "countries": [
@@ -73330,25 +74105,25 @@
         "year"
       ],
       "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments."
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
       ],
       "exposures": [],
       "ai": null
     },
     {
       "id": "story-1f50be3a908e06d9edc2",
-      "title": "Burnham ready to cut public spending to fund 10-year plan as he warns of ‘tough decisions’",
-      "overview": "PM says strategy will radically redraw UK’s energy system and essential services to reduce costs, but rules out tax cuts Andy Burnham has said he is prepared to cut public spending to fund his 10-year-plan for Britain, warning there would be “tough decisions” in the document that charts a new direction for the country. On the eve of the publication of the plan, the prime minister said he hoped he would remain in office for a decade to see his vision come to fruition “if people will have me that long”. Continue reading...",
+      "title": "Burnham admits he will cut public spending to fund 10-year plan",
+      "overview": "PM says Plan for Britain will involve ‘reprioritisation’, with measures expected to include social care and AI reform Andy Burnham has admitted he will cut public spending to fund his 10-year plan, but described the policy blueprint that will define his premiership as “a chance to restore people’s belief that tomorrow can be better”. On the eve of the publication of what will be officially called the Plan for Britain, the prime minister said he hoped he would remain in office for a decade to see his vision come to fruition – “if people will have me that long”. Continue reading...",
       "title_kind": "source_headline",
-      "first_published": "2026-12-16T17:00:49+00:00",
+      "first_published": "2026-12-16T22:30:56+00:00",
       "updated_at": "2026-12-16T22:30:56+00:00",
       "article_ids": [
-        "62ddaf0ad47c0a9377dc",
         "eb997711e11fe17749e5"
       ],
       "publisher_count": 1,
       "article_counts": {
-        "left": 2,
+        "left": 1,
         "centre": 0,
         "right": 0,
         "unknown": 0
@@ -73364,15 +74139,7 @@
         "UK"
       ],
       "language": "en",
-      "common_terms": [
-        "burnham",
-        "cut",
-        "fund",
-        "plan",
-        "public",
-        "spending",
-        "year"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -75316,42 +76083,6 @@
       "ai": null
     },
     {
-      "id": "story-bd8d597ed49891920885",
-      "title": "Andy Burnham 10-year plan: Government cuts expected but no roadmap to lower taxes",
-      "overview": "Mr Burnham will publish the ‘Plan for Britain’ on Thursday, which he hopes will chart a course for the country over the next decade",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T18:38:47+00:00",
-      "updated_at": "2026-12-16T18:38:47+00:00",
-      "article_ids": [
-        "0c9746f2ef91fa39321f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
       "id": "story-412ff3cc0aa0b45fbc0b",
       "title": "'Tragic' deaths took place at NHS Grampian despite warnings, MSPs told",
       "overview": "A senior surgeon says it was common knowledge that a unit at the Aberdeen Royal Infirmary was dysfunctional.",
@@ -76538,752 +77269,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-667fe6bb47783741de37",
-      "title": "AfD-Minister schrieb über Erhalt \"weißer Völker\" und besaß noch 2024 Nazi-Literatur",
-      "overview": "Laurens Nothdurft ist AfD-Staatskanzleiminister in Sachsen-Anhalt. Neue Recherchen der \"Zeit\" werfen die Frage auf, wie glaubhaft seine Distanzierung von nationalsozialistischer Ideologie ist",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T17:11:51+00:00",
-      "updated_at": "2026-12-16T17:11:51+00:00",
-      "article_ids": [
-        "3f54eeee91809111971b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-9c0df66654cd73cdc0c1",
-      "title": "Beyond the licence fee: five key measures proposed for the BBC’s future",
-      "overview": "Plans outlined in white paper include moving HQ out of London and ‘efficiency target’ to show value for money All the attention on the government’s long-awaited white paper on the future of the BBC has concentrated on how the corporation will be funded, but the document contains a series of other proposals. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T17:04:47+00:00",
-      "updated_at": "2026-12-16T17:04:47+00:00",
-      "article_ids": [
-        "2c301852fff8d846aab1"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-8fb16232dc8bd1d377b9",
-      "title": "Keine Einigung auf IT-KV in fünfter Verhandlungsrunde",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:41:01+00:00",
-      "updated_at": "2026-12-16T17:04:20+00:00",
-      "article_ids": [
-        "6b61ef0e904b12794bf3",
-        "b8f174a356abe571bb9a"
-      ],
-      "publisher_count": 2,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "einigung",
-        "keine",
-        "verhandlungsrunde"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-c3fd90e702199594a909",
-      "title": "Squiggly Sudoku mittel 6598b",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T17:00:00+00:00",
-      "updated_at": "2026-12-16T17:00:00+00:00",
-      "article_ids": [
-        "6b07984c29df8341e79f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0c00a03df499a18c2c31",
-      "title": "Andy Burnham's two tier BBC tax is a slap in the face for six million people",
-      "overview": "VOICE OF THE EXPRESS: The Prime Minister's plan will see poor people up in court.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T17:00:00+00:00",
-      "updated_at": "2026-12-16T17:00:00+00:00",
-      "article_ids": [
-        "83189713ac406e1b35b6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-366c82fae78cfb48dd99",
-      "title": "Sudoku schwierig 6598a",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T17:00:00+00:00",
-      "updated_at": "2026-12-16T17:00:00+00:00",
-      "article_ids": [
-        "a85ed479060e686108de"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-6a459c6185a5ae256181",
-      "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
-      "overview": "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:56:12+00:00",
-      "updated_at": "2026-12-16T16:56:12+00:00",
-      "article_ids": [
-        "a6a2db190b0a03a34155"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-bac99544f6699e14271d",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "overview": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:54:50+00:00",
-      "updated_at": "2026-12-16T16:54:50+00:00",
-      "article_ids": [
-        "41bc622aa5c53daf5f91"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-bb6a9c082d6f8ba75992",
-      "title": "Two arrested in fraud investigation at Evri",
-      "overview": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:53:13+00:00",
-      "updated_at": "2026-12-16T16:53:13+00:00",
-      "article_ids": [
-        "5a202b99c3d2ee5d1f0e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ac3715b6d4e0deace08c",
-      "title": "Mexico’s Claudia Sheinbaum responds to Trump calling her a 'great ballet dancer' - video",
-      "overview": "Mexico's president has responded to Donald Trump’s remarks about her ballet background at the G20 summit in Florida. The previous evening, off camera, Trump described Sheinbaum as a 'great ballet dancer'. Sheinbaum acknowledged she had been a ballet dancer but said 'in my spare time' she had studied for a doctorate in energy engineering. Trump made similar comments back in October at a midterms rally event Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:52:51+00:00",
-      "updated_at": "2026-12-16T16:52:51+00:00",
-      "article_ids": [
-        "e4f0249d16edd6cdf7c1"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3f813729466bc2556410",
-      "title": "GOP holdouts could block $1.15T defense bill as House prepares to skip town for Christmas",
-      "overview": "Four Republican holdouts are putting military pay raises and a 65-year tradition of passing annual defense policy legislation at risk as the House weighs leaving Washington for Christmas without passing a $1.15 trillion defense bill. Reps. Tim Burchett, R-Tenn., Victoria Spartz, R-Ind., Warren Davidson, R-Ohio, and Thomas Massie, R-Ky., twice joined Democrats in blocking the National Defense Authorization Act (NDAA) from advancing amid disputes over President Donald Trump's war in Iran and restrictions on semiconductor exports to China. Reps. Josh Brecheen, R-Okla., and Anna Paulina Luna, R-Fl",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:51:51+00:00",
-      "updated_at": "2026-12-16T16:51:51+00:00",
-      "article_ids": [
-        "842d95afcc247cd96eeb"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [
-        {
-          "category": "Semiconductor restrictions",
-          "sector": "Semiconductors",
-          "symbols": [
-            "NVDA",
-            "AMD"
-          ],
-          "mechanism": "Export controls can change addressable markets and supply-chain access.",
-          "positive": "Alternative suppliers may gain substitution demand.",
-          "negative": "Exporters may face lost sales and compliance costs.",
-          "horizon": "Weeks to months; timing uncertain",
-          "uncertainty": "Magnitude, policy details, timing and existing market expectations are uncertain. Scenarios may not materialise.",
-          "article_ids": [
-            "842d95afcc247cd96eeb"
-          ],
-          "matches": {
-            "NVDA": "Available reporting mentions “semiconductor”; this links to the configured Semiconductors exposure, not proof of a price effect.",
-            "AMD": "Available reporting mentions “semiconductor”; this links to the configured Semiconductors exposure, not proof of a price effect."
-          }
-        }
-      ],
-      "ai": null
-    },
-    {
-      "id": "story-1d96bd4196182422e5d8",
-      "title": "Kleinster Christbaum aus wenigen Atomen gebaut",
-      "overview": "Forschende erschufen einen 1,3 Nanometer großen Weihnachtsbaum, der aus einem einzigen Molekül besteht. Er veranschaulicht die Fortschritte der Nano- und Quantenforschung",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:50:17+00:00",
-      "updated_at": "2026-12-16T16:50:17+00:00",
-      "article_ids": [
-        "f3c770f6d99034233905"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b72bda5b70e1a0d60c56",
-      "title": "Aufregung um sanierten Grabstein des NS-Fliegermajors Nowotny",
-      "overview": "Grüne wollen wissen, ob das Innenministerium sich finanziell an der Renovierung des Steines samt verbotener Symbole beteiligte, Abteilungsleiter verneint die im Gespräch mit dem STANDARD",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:50:14+00:00",
-      "updated_at": "2026-12-16T16:50:14+00:00",
-      "article_ids": [
-        "d86b3b70eb379e9b4789"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3708c8204aa75a39f166",
-      "title": "\"IT-Abteilungen sind nahe am Burnout\": Cyberangriffe bringen Unternehmen an ihre Grenzen",
-      "overview": "Ein Blick in die weltweite, aber auch die österreichische Cyberabwehr in Unternehmen zeigt, dass ein Aufrüsten in diesem Bereich unvermeidlich scheint",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:50:13+00:00",
-      "updated_at": "2026-12-16T16:50:13+00:00",
-      "article_ids": [
-        "225a3e840df47a949e12"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-86971a0e7704a4ebb6f8",
-      "title": "PMQs turns volcanic as stand-ins turn up the heat over £150 BBC 'poll tax'",
-      "overview": "There were bitter clashes during Deputy Prime Minister Questions",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:50:00+00:00",
-      "updated_at": "2026-12-16T16:50:00+00:00",
-      "article_ids": [
-        "3e9211bada9dfc837abb"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-37422f93416ec373c256",
-      "title": "Junkfood-Werbeverbot um Schulen geplant",
-      "overview": "Angesichts neuer Daten zur Gesundheit von Kindern und Jugendlichen hat Gesundheitsstaatssekretärin Ulrike Königsberger-Ludwig (SPÖ) am Mittwoch ein gesetzliches Verbot von Junkfood-Werbung, die sich an Kinder und Jugendliche richtet, in und um Schulen bzw. an weiteren – auch digitalen – Orten angekündigt. Auch Getränke mit „ungünstigem Nährwertprofil“ seien vom geplanten Verbot erfasst. Konkrete Vorschläge solle es aber erst in den nächsten Monaten geben.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:47:58+00:00",
-      "updated_at": "2026-12-16T16:47:58+00:00",
-      "article_ids": [
-        "26586861fe7a02997cdd"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-21b255f4578df9b29ce1",
-      "title": "Meinl-Reisinger und Karner reisen gemeinsam nach Syrien",
-      "overview": "Im Fokus der Gespräche stehen der Wiederaufbau Syriens, wirtschaftliche Zusammenarbeit und Migration. Danach geht es für Meinl-Reisinger weiter in den Libanon, für Karner nach Jordanien",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:45:29+00:00",
-      "updated_at": "2026-12-16T16:45:29+00:00",
-      "article_ids": [
-        "ae159be152d37dc661b6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-cfd36d3d7776546e9c8b",
-      "title": "Full Monty club to be demolished after arson attack",
-      "overview": "Sheffield City Council say it will work to remove and preserve the club's original signage",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:42:44+00:00",
-      "updated_at": "2026-12-16T16:42:44+00:00",
-      "article_ids": [
-        "e49c8b7098470368fc5f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e1a037580e6f1b8c68e0",
-      "title": "Bread products recalled in 12 US states over aluminum contamination fears",
-      "overview": "Flowers Foods issues voluntary recall of breads sold under eight brands including Dave’s Killer Bread and Nature’s Own Flowers Foods, one of the biggest producers of packaged baked goods in the US, has issued a voluntary recall of several bread products across 12 states sold under eight popular brands, including Dave’s Killer Bread and Nature’s Own, over concerns that the loaves may contain aluminum fragments. The recall was announced on Monday after a routine quality inspection uncovered pieces of aluminum in some bread products. The company said no associated illnesses or incidents had been ",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:37:58+00:00",
-      "updated_at": "2026-12-16T16:37:58+00:00",
-      "article_ids": [
-        "2a2509e9164621cfc47b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-55b57d306900b94d884d",
-      "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-      "overview": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T16:36:33+00:00",
-      "updated_at": "2026-12-16T16:36:33+00:00",
-      "article_ids": [
-        "3a4a7db65bd829aa980d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -77407,25 +77392,27 @@
   ],
   "markets": [],
   "status": {
-    "state": "ok",
-    "attempted_at": "2026-12-20T20:09:05.050099+00:00",
+    "state": "partial",
+    "attempted_at": "2026-12-20T23:40:38.975597+00:00",
     "last_success_at": "2026-12-20T20:09:05.050099+00:00",
-    "errors": [],
+    "errors": [
+      "express-uk-politics: HTTPStatusError; previous articles retained"
+    ],
     "source_results": {
       "bbc-world": "22 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
       "bbc-business": "35 entries",
       "orf": "23 entries",
-      "standard": "151 entries",
+      "standard": "152 entries",
       "bbc-uk-politics": "44 entries",
       "sky-uk-politics": "not modified",
       "guardian-uk-politics": "21 entries",
       "telegraph": "25 entries",
-      "express-uk-politics": "10 entries",
+      "express-uk-politics": "failed",
       "telegraph-uk-politics": "not modified",
       "bbc-uk": "35 entries",
-      "independent-uk-politics": "6 entries",
+      "independent-uk-politics": "7 entries",
       "financial-times": "10 entries"
     },
     "market_status": "Market price data not configured",
