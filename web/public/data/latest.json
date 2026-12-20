@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-19T23:09:29.951528+00:00",
+  "generated_at": "2026-12-20T01:58:54.895614+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -214,6 +214,51 @@
     }
   ],
   "articles": [
+    {
+      "id": "42ed989ba612d4246b5a",
+      "source_id": "bbc-world",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_campaign=rss&at_medium=RSS",
+      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "published_at": "2026-12-20T01:15:27+00:00",
+      "fetched_at": "2026-12-20T01:58:54.895614+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "dd3056bed5703ae29f21",
+      "source_id": "bbc-world",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_campaign=rss&at_medium=RSS",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "published_at": "2026-12-20T00:49:44+00:00",
+      "fetched_at": "2026-12-20T01:58:54.895614+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "9a58e6aa343e80cbc4a6",
+      "source_id": "bbc-world",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_campaign=rss&at_medium=RSS",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "published_at": "2026-12-19T23:05:29+00:00",
+      "fetched_at": "2026-12-20T01:58:54.895614+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
     {
       "id": "32c022d93ccd29bdfc64",
       "source_id": "orf",
@@ -3089,6 +3134,21 @@
       "summary": "Hauptdarsteller Timothée Chalamet trägt ein vom Dalai Lama inspiriertes Kostüm – Absage aber ohne offiziellen Grund",
       "published_at": "2026-12-19T09:56:27+00:00",
       "fetched_at": "2026-12-19T15:29:35.486339+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "f8ac7ca9a5ee94a70ecf",
+      "source_id": "standard",
+      "title": "Entwarnung nach Brand in Rüstungsbetrieb nahe Straßburg",
+      "url": "https://www.derstandard.at/story/3000000355132/einwohner-von-des-franzoesischen-molsheim-wegen-brand-in-ruestungsbetrieb-zu-quarantaene-aufgerufen?ref=rss",
+      "summary": "In einer Fabrik des französischen Rüstungs- und Luftfahrtherstellers Safran im Elsass ist ein Feuer ausgebrochen. Es gibt drei Verletzte",
+      "published_at": "2026-12-19T09:53:04+00:00",
+      "fetched_at": "2026-12-20T01:58:54.895614+00:00",
       "date_estimated": false,
       "author": "standard",
       "categories": [],
@@ -10950,6 +11010,21 @@
       "summary": "Ist die Reformpartnerschaft abgeschlossen, oder müsste das nicht ein Projekt in Permanenz sein?",
       "published_at": "2026-12-18T06:00:00+00:00",
       "fetched_at": "2026-12-18T06:43:56.998547+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "a08746c32fa536eb3168",
+      "source_id": "standard",
+      "title": "An die Grinches: wie entgeht ihr dem Weihnachts-Wahn?",
+      "url": "https://www.derstandard.at/story/3000000354279/an-die-grinches-wie-entgeht-ihr-dem-weihnachts-wahn?ref=rss",
+      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "published_at": "2026-12-18T06:00:00+00:00",
+      "fetched_at": "2026-12-20T01:58:54.895614+00:00",
       "date_estimated": false,
       "author": "standard",
       "categories": [],
@@ -26407,107 +26482,117 @@
       "language": "de",
       "country": "AT",
       "category": "Politics"
-    },
-    {
-      "id": "2a5b8ec2aafab88cd87d",
-      "source_id": "standard",
-      "title": "Die besten Kreuzfahrten 2026",
-      "url": "https://www.derstandard.at/story/3000000354105/die-besten-kreuzfahrten-2026?ref=rss",
-      "summary": "Diese Reedereien räumen bei den „Best in Cruise Awards“ ab",
-      "published_at": "2026-12-16T06:00:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "844e468a3362d679c608",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham to offer households support in paying £150 BBC licence fee",
-      "url": "https://www.express.co.uk/news/politics/2274560/bbc-andy-burnham-funding-future",
-      "summary": "The future of the BBC's funding will be unveiled in the Commons on Wednesday.",
-      "published_at": "2026-12-16T06:00:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "Steph Spyro",
-      "categories": [
-        "Politics",
-        "TV licence",
-        "Council Tax",
-        "Lisa Nandy",
-        "BBC licence fee",
-        "household levy",
-        "BBC charter renewal"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "a40d66548440e194292c",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham makes bombshell Brexit U-turn in shock statement",
-      "url": "https://www.express.co.uk/news/politics/2274557/andy-burnham-makes-bombshell-brexit",
-      "summary": "The shock statement came ahead of Burnham setting out his Brexit betrayal options to Parliament",
-      "published_at": "2026-12-16T06:00:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "Steph Spyro",
-      "categories": [
-        "Politics",
-        "Brexit News",
-        "European Union",
-        "Marine Le Pen",
-        "Andy Burnham",
-        "Brexit"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "5617c20f9ebb521ea997",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham issues major warning as Brits may be unable to withdraw money 'within weeks'",
-      "url": "https://www.express.co.uk/news/politics/2274550/burnham-britain-ai-banks-cash",
-      "summary": "Andy Burnham issues major warning",
-      "published_at": "2026-12-16T06:00:00+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "Steph Spyro",
-      "categories": [
-        "Politics",
-        "Artificial Intelligence",
-        "Cyber attack",
-        "Andy Burnham",
-        "artificial intelligence",
-        "cyber attacks",
-        "financial sector attacks"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "cd38d9428050b918bddc",
-      "source_id": "bbc-uk",
-      "title": "First Christmas on weight-loss jabs? Here's how to survive the food-filled season",
-      "url": "https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_campaign=rss&at_medium=RSS",
-      "summary": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
-      "published_at": "2026-12-16T05:56:05+00:00",
-      "fetched_at": "2026-12-16T09:52:43.122547+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
     }
   ],
   "stories": [
+    {
+      "id": "story-793c1e13694a9a2630cb",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "overview": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T01:15:27+00:00",
+      "updated_at": "2026-12-20T01:15:27+00:00",
+      "article_ids": [
+        "42ed989ba612d4246b5a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-89c5dbd6e27f95fa8732",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "overview": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-20T00:49:44+00:00",
+      "updated_at": "2026-12-20T00:49:44+00:00",
+      "article_ids": [
+        "dd3056bed5703ae29f21"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-ac6704c46a8dd9853eb9",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "overview": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T23:05:29+00:00",
+      "updated_at": "2026-12-19T23:05:29+00:00",
+      "article_ids": [
+        "9a58e6aa343e80cbc4a6"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-6c8df60ee9169b518387",
       "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
@@ -32128,6 +32213,42 @@
         "kostüm",
         "premiere"
       ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-0f2f8d1220c06e1725f6",
+      "title": "Entwarnung nach Brand in Rüstungsbetrieb nahe Straßburg",
+      "overview": "In einer Fabrik des französischen Rüstungs- und Luftfahrtherstellers Safran im Elsass ist ein Feuer ausgebrochen. Es gibt drei Verletzte",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-19T09:53:04+00:00",
+      "updated_at": "2026-12-19T09:53:04+00:00",
+      "article_ids": [
+        "f8ac7ca9a5ee94a70ecf"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -48023,6 +48144,42 @@
         "UK"
       ],
       "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-46658b097b68262e7fd4",
+      "title": "An die Grinches: wie entgeht ihr dem Weihnachts-Wahn?",
+      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-18T06:00:00+00:00",
+      "updated_at": "2026-12-18T06:00:00+00:00",
+      "article_ids": [
+        "a08746c32fa536eb3168"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -75100,37 +75257,44 @@
       "ai": null
     },
     {
-      "id": "story-35c41afe15f1d90c7a4e",
-      "title": "Government to propose £150 fee on all households to fund BBC",
-      "overview": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+      "id": "story-a442cead4417786e8eef",
+      "title": "BBC to be funded by £150 fee for all households",
+      "overview": "Prime minister says cost of licence fee will be reduced from £180 but will now become universal The cost of the BBC licence fee will be cut from £180 to £150 and will be collected from every household regardless of whether they watch the broadcaster, Andy Burnham has announced. The prime minister has ruled out collecting BBC licence payments via councils or income tax, but TV Licensing enforcement will now be responsible for collecting a payment that will now be universal, as revealed by the Guardian. Continue reading...",
       "title_kind": "source_headline",
-      "first_published": "2026-12-16T09:09:25+00:00",
+      "first_published": "2026-12-16T06:00:29+00:00",
       "updated_at": "2026-12-16T09:09:25+00:00",
       "article_ids": [
+        "6f8273c5758f92ff0c66",
+        "bdcce717cb1cab322ddf",
         "7de2ceb21acddf782b13"
       ],
-      "publisher_count": 1,
+      "publisher_count": 3,
       "article_counts": {
-        "left": 0,
+        "left": 1,
         "centre": 0,
-        "right": 0,
+        "right": 1,
         "unknown": 1
       },
       "publisher_counts": {
-        "left": 0,
+        "left": 1,
         "centre": 0,
-        "right": 0,
+        "right": 1,
         "unknown": 1
       },
-      "category": "Business",
+      "category": "Politics",
       "countries": [
         "UK"
       ],
       "language": "en",
-      "common_terms": [],
+      "common_terms": [
+        "150",
+        "all",
+        "bbc",
+        "fee",
+        "households"
+      ],
       "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments."
       ],
       "exposures": [],
       "ai": null
@@ -77008,52 +77172,6 @@
       "ai": null
     },
     {
-      "id": "story-a442cead4417786e8eef",
-      "title": "Andy Burnham to offer households support in paying £150 BBC licence fee",
-      "overview": "The future of the BBC's funding will be unveiled in the Commons on Wednesday.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T06:00:00+00:00",
-      "updated_at": "2026-12-16T06:12:00+00:00",
-      "article_ids": [
-        "844e468a3362d679c608",
-        "6f8273c5758f92ff0c66",
-        "bdcce717cb1cab322ddf"
-      ],
-      "publisher_count": 2,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 2,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [
-        "150",
-        "all",
-        "andy",
-        "bbc",
-        "burnham",
-        "fee",
-        "households",
-        "licence"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
       "id": "story-bf9b8d6e7223e41ec3c4",
       "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
       "overview": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
@@ -77234,78 +77352,6 @@
       "ai": null
     },
     {
-      "id": "story-966c8cf81c65be0f5ba5",
-      "title": "Die besten Kreuzfahrten 2026",
-      "overview": "Diese Reedereien räumen bei den „Best in Cruise Awards“ ab",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T06:00:00+00:00",
-      "updated_at": "2026-12-16T06:00:00+00:00",
-      "article_ids": [
-        "2a5b8ec2aafab88cd87d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-8db62e54e285e1f107a0",
-      "title": "Andy Burnham issues major warning as Brits may be unable to withdraw money 'within weeks'",
-      "overview": "Andy Burnham issues major warning",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T06:00:00+00:00",
-      "updated_at": "2026-12-16T06:00:00+00:00",
-      "article_ids": [
-        "5617c20f9ebb521ea997"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
       "id": "story-04b07ffe5edc6e9d72ec",
       "title": "Bei Forschung sparen? Es steht viel auf dem Spiel",
       "overview": "Österreich profitiert besonders stark vom europäischen Forschungsprogramm Horizon Europe. Einsparungen beim EU-Budget würden uns daher besonders treffen und uns im internationalen Vergleich weiter zurückwerfen",
@@ -77333,78 +77379,6 @@
         "AT"
       ],
       "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e65df47c69033c4bdb16",
-      "title": "Andy Burnham makes bombshell Brexit U-turn in shock statement",
-      "overview": "The shock statement came ahead of Burnham setting out his Brexit betrayal options to Parliament",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T06:00:00+00:00",
-      "updated_at": "2026-12-16T06:00:00+00:00",
-      "article_ids": [
-        "a40d66548440e194292c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-517a85091a0b83a96394",
-      "title": "First Christmas on weight-loss jabs? Here's how to survive the food-filled season",
-      "overview": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-16T05:56:05+00:00",
-      "updated_at": "2026-12-16T05:56:05+00:00",
-      "article_ids": [
-        "cd38d9428050b918bddc"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -77535,25 +77509,27 @@
   ],
   "markets": [],
   "status": {
-    "state": "ok",
-    "attempted_at": "2026-12-19T23:09:29.951528+00:00",
+    "state": "partial",
+    "attempted_at": "2026-12-20T01:58:54.895614+00:00",
     "last_success_at": "2026-12-19T23:09:29.951528+00:00",
-    "errors": [],
+    "errors": [
+      "express-uk-politics: HTTPStatusError; previous articles retained"
+    ],
     "source_results": {
       "bbc-world": "22 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
-      "bbc-business": "36 entries",
+      "bbc-business": "35 entries",
       "orf": "26 entries",
-      "standard": "149 entries",
+      "standard": "150 entries",
       "bbc-uk-politics": "44 entries",
       "sky-uk-politics": "9 entries",
       "guardian-uk-politics": "21 entries",
-      "telegraph": "25 entries",
-      "express-uk-politics": "10 entries",
+      "telegraph": "not modified",
+      "express-uk-politics": "failed",
       "telegraph-uk-politics": "not modified",
       "bbc-uk": "26 entries",
-      "independent-uk-politics": "4 entries",
+      "independent-uk-politics": "3 entries",
       "financial-times": "7 entries"
     },
     "market_status": "Market price data not configured",
