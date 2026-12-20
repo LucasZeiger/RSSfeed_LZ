@@ -1,7 +1,87 @@
 {
-  "collected_at": "2026-12-20T15:17:59.322500+00:00",
+  "collected_at": "2026-12-20T20:09:05.050099+00:00",
   "scope": "UK publisher editions, articles from the 24 hours before collection",
   "articles": [
+    {
+      "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+      "excerpt": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-20T19:36:20+00:00",
+      "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Man Utd bottom for Christmas after nervous Arsenal scrape victory",
+      "excerpt": "Man Utd bottom for Christmas after nervous Arsenal scrape victory",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-20T19:33:48+00:00",
+      "url": "https://www.telegraph.co.uk/football/2026/12/20/arsenal-vs-man-utd-live-score-premier-league-latest-updates/"
+    },
+    {
+      "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+      "excerpt": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority A bold “world-first” government plan to force supermarkets to sell healthier food has stalled after a lobbying campaign against it, prompting fears that it is being axed. It has been 18 months since ministers promised to compel supermarkets and high street outlets such as Gre",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-20T19:24:32+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe"
+    },
+    {
+      "title": "Andy Burnham planning new '£1bn-a-year benefit' for jobless Brits",
+      "excerpt": "Brits who lose their jobs could receive half of their former salary under plans for a new unemployment benefit.",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-20T17:13:00+00:00",
+      "url": "https://www.express.co.uk/finance/personalfinance/2275752/andy-burnham-new-plan-jobless-brits"
+    },
+    {
+      "title": "Voices: Andy Burnham has impaled himself on his concession to royal patronage",
+      "excerpt": "Editorial: Palace and politicians have suffered a collective rush of blood to the head",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-20T16:59:51+00:00",
+      "url": "https://www.independent.co.uk/voices/editorials/andy-burnham-palace-house-of-lords-editorial-b3105915.html"
+    },
+    {
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "excerpt": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "publisher": "BBC World",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-20T16:23:27+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Spanish corporate chiefs face uncertain future under new PM",
+      "excerpt": "Incoming rightwing government could replace leaders at defence group Indra, airport operator Aena and Telefónica",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-20T19:00:01+00:00",
+      "url": "https://www.ft.com/content/16bff084-e82d-4067-9b77-100f60549689?syn-25a6b1a6=1"
+    },
+    {
+      "title": "England’s commanding victory gives post-Bazball era the perfect start",
+      "excerpt": "England’s commanding victory gives post-Bazball era the perfect start",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-20T17:24:33+00:00",
+      "url": "https://www.telegraph.co.uk/cricket/2026/12/20/south-africa-vs-england-day-four-first-test-live-updates/"
+    },
+    {
+      "title": "Can Andy Burnham’s House of Lords reforms succeed where others have failed?",
+      "excerpt": "PM’s ambition to scrap the Lords has provoked a fierce row with the establishment – but perhaps that’s exactly what Burnham wants Keir Starmer started calling the House of Lords “indefensible” back in 2022 – so it can hardly come as too much of a surprise to Labour peers that Andy Burnham would also like to get rid of the institution. It was an era when a departing Liz Truss had been bulking up th",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-20T19:09:32+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed"
+    },
+    {
+      "title": "Andy Burnham faces new demands after huge row with King Charles over scrapping Lords",
+      "excerpt": "The Tories and Reform UK are piling pressure on the PM after briefings against the monarch",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-20T16:18:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2275724/andy-burnham-king-lords"
+    },
     {
       "title": "Burnham handed plan to create 1m jobs and £150bn in new exports",
       "excerpt": "Exclusive: Report by Independent Commission on Neighbourhoods (ICON), chaired by former Labour chief whip Baroness Hilary Armstrong, warns former industrial heartlands are being ignored",
@@ -17,22 +97,6 @@
       "editorial_label": "unknown",
       "published_at": "2026-12-20T14:42:11+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "Andy Burnham wants to ruin one of the best bits of Britain – it can’t be allowed",
-      "excerpt": "OPINION: Express reporter Adam Toms thinks the Prime Minister in this instance is changing our constitution for the sake of change.",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-20T14:00:00+00:00",
-      "url": "https://www.express.co.uk/news/uk/2275624/andy-burnham-House-of-Lords-abolish"
-    },
-    {
-      "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
-      "excerpt": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules “People from overseas have always made a major contribution to the UK, economically and culturally,” says Andy Burnham in his ambitious 10-year plan for Britain. The government will “reject calls for net zero migration or even net minus”, according to the 200-page tome published l",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-20T13:07:30+00:00",
-      "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules"
     },
     {
       "title": "US intelligence points to Russia in deadly Serbian blast",
@@ -51,6 +115,22 @@
       "url": "https://www.telegraph.co.uk/football/2026/12/19/liverpool-vs-tottenham-live-score-premier-league-updates/"
     },
     {
+      "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+      "excerpt": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goal Andy Burnham is facing resistance from some Labour peers over his plan to scrap the House of Lords, with some worried about the timetable and a lack of detail in the proposals. The prime minister put replacing the Lords with an elected second chamber by 2030 at the heart of his flagship",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-20T18:13:58+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
+    },
+    {
+      "title": "Andy Burnham just made his biggest Brexit U-turn yet - he's thrown away the next election",
+      "excerpt": "Just when you think you know where Andy Burnham stands on something, you suddenly discover you don't. It's particularly true of Brexit.",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-20T15:43:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2275699/andy-burnham-just-made-biggest-brexit-uturn-thrown-away-next-election"
+    },
+    {
       "title": "NHS hospitals braced for 35,000 alcohol-related Christmas admissions",
       "excerpt": "Former Labour front bencher Jon Ashworth has teamed up with the Centre for Social Justice to launch an inquiry into alcohol misuse",
       "publisher": "The Independent UK Politics",
@@ -67,22 +147,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_campaign=rss&at_medium=RSS"
     },
     {
-      "title": "If Prince Harry and Meghan Markle REALLY want to live in Britain they must do 1 thing now",
-      "excerpt": "OPINON - JJ ANISIOBI: the Sussexes may be eyeing life back in Britain full-time but one painful step could decide whether the country ever welcomes them",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-20T12:01:00+00:00",
-      "url": "https://www.express.co.uk/news/royal/2275330/prince-harry-meghan-markle-comment-jj-anisiobi"
-    },
-    {
-      "title": "Will Burnham’s 10-year plan really change Britain? This family’s story shows the scale of the challenge | John Harris",
-      "excerpt": "Derya has been on the social housing waiting list for years. Only a radical overhaul of how the public sector deals with people will help her ‘People all across the country want to feel that their lives are getting better, that they see a bright future for our children,” says a passage in Hope for Britain, Andy Burnham’s 10-year plan. It goes on: “These are the foundations of a good life, but for ",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-20T12:00:09+00:00",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge"
-    },
-    {
       "title": "The economics of Manchester United’s decline",
       "excerpt": "The fall of a footballing giant reveals the costs of a broken production function",
       "publisher": "Financial Times",
@@ -91,12 +155,20 @@
       "url": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1"
     },
     {
-      "title": "Ruthless Root leaves South Africa needing a miracle",
-      "excerpt": "Ruthless Root leaves South Africa needing a miracle",
-      "publisher": "The Telegraph",
+      "title": "The Guardian view on healthcare in England: too urban for its own good | Editorial",
+      "excerpt": "Some of the people with the greatest health needs live in locations where healthcare is difficult to access. It doesn’t have to be this way “It is ironic to remember that it was only after I came [to Cambridge] that I heard, from townsmen, academics, an influential version of what country life … really meant,” Raymond Williams, who grew up in a small Welsh village, wrote in 1973. Because most peop",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-20T17:30:11+00:00",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-healthcare-in-england-too-urban-for-its-own-good"
+    },
+    {
+      "title": "Andy Burnham wants to ruin one of the best bits of Britain – it can’t be allowed",
+      "excerpt": "OPINION: Express reporter Adam Toms thinks the Prime Minister in this instance is changing our constitution for the sake of change.",
+      "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-19T17:20:37+00:00",
-      "url": "https://www.telegraph.co.uk/cricket/2026/12/19/south-africa-england-first-test-day-three-live-latest/"
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "url": "https://www.express.co.uk/news/uk/2275624/andy-burnham-House-of-Lords-abolish"
     },
     {
       "title": "Why MPs believe Christmas leftovers could reveal a solution for UK energy security",
@@ -115,84 +187,12 @@
       "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_campaign=rss&at_medium=RSS"
     },
     {
-      "title": "Fury as BBC set to make new demand of taxpayer to Andy Burnham",
-      "excerpt": "People have suggested the corporation is pushing its luck.",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-20T09:21:00+00:00",
-      "url": "https://www.express.co.uk/news/uk/2275671/fury-bbc-new-demand-world-service"
-    },
-    {
-      "title": "No 10 tries to find source of briefing against king in House of Lords row",
-      "excerpt": "Anonymous government sources were quoted as saying concerns apparently raised by ‘unelected monarch’ might not be ‘the best look’ Downing Street is working to find the source of an anonymous briefing about the king as an “unelected monarch” defending “unelected peers”, after a row over Andy Burnham’s plans to scrap the House of Lords. The prime minister said in a weekend interview that he wanted t",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-20T11:07:07+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row"
-    },
-    {
       "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
       "excerpt": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
       "published_at": "2026-12-20T11:00:01+00:00",
       "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Brilliant Barnes sinks Brentford and sends Tuchel a message",
-      "excerpt": "Brilliant Barnes sinks Brentford and sends Tuchel a message",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-19T15:44:34+00:00",
-      "url": "https://www.telegraph.co.uk/football/2026/12/19/brentford-vs-newcastle-live-score-premier-league-updates/"
-    },
-    {
-      "title": "Burnham promises council housing ‘revolution’ to reverse Thatcher legacy",
-      "excerpt": "Prime minister argues that building new council houses will reduce the housing benefit burden",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-20T06:00:09+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/council-housing-andy-burnham-labour-margaret-thatcher-b3105760.html"
-    },
-    {
-      "title": "Snow is on the way - but will it last until Christmas?",
-      "excerpt": "Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself",
-      "publisher": "BBC UK News",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-20T13:34:53+00:00",
-      "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "Andy Burnham accused of inviting the 'Brussels wolf' back into Britain",
-      "excerpt": "This could be just the beginning as Andy Burnham's 10 year plan opens the door to Britain rejoining the European Union",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-20T09:00:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2275493/andy-burnham-accused-inviting-brussels"
-    },
-    {
-      "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
-      "excerpt": "Defend Our Juries criticise ‘draconian’ proscription as majority of 3,034 arrests linked to support for Palestine Action Counter-terror arrests in Great Britain were six times higher than all of the EU member states combined last year owing to the proscription of Palestine Action. There were 3,034 arrests in Great Britain in 2025 and 2,279 of those were linked to support for the direct action grou",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-20T07:00:02+00:00",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action"
-    },
-    {
-      "title": "Dozens injured in Israel as anti-government protests turn violent",
-      "excerpt": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-20T08:41:59+00:00",
-      "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Revealed: The 6 million hours wasted over Brexit red tape",
-      "excerpt": "Exclusive: Analysis of HMRC data by the Lib Dems comes as the government admits Brexit has ‘done more harm than good’ ahead of Andy Burnham’s plan to launch a national conversation on Britain’s relationship with the EU",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-19T16:14:39+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/brexit-eu-uk-burnham-hmrc-trade-b3105665.html"
     }
   ]
 }
