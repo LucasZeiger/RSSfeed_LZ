@@ -1,38 +1,78 @@
 {
-  "collected_at": "2026-12-21T15:42:42.947924+00:00",
+  "collected_at": "2026-12-21T23:05:19.968351+00:00",
   "scope": "UK publisher editions, articles from the 24 hours before collection",
   "articles": [
     {
-      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-      "excerpt": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "excerpt": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
       "publisher": "BBC World",
       "editorial_label": "unknown",
-      "published_at": "2026-12-21T15:23:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-21T22:52:24+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_campaign=rss&at_medium=RSS"
     },
     {
-      "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
-      "excerpt": "PM says investigation under way as No 10 continues to play down rift over scrapping House of Lords Andy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged some rough sleepers might stay on the streets “because you can’t force anybody to come inside”. As the Press Association reports, almost 6,000 rough sleepers had received at least one offer of a route off ",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-21T15:19:59+00:00",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates"
-    },
-    {
-      "title": "Man jailed for life for drugging and raping ex-wife Joanne Young in horror 13-year ordeal",
-      "excerpt": "Philip Young pleaded guilty to a total of 56 charges.",
-      "publisher": "Daily Express Politics",
+      "title": "Ten-man Villa beat Chelsea on night of VAR chaos at Stamford Bridge",
+      "excerpt": "Ten-man Villa beat Chelsea on night of VAR chaos at Stamford Bridge",
+      "publisher": "The Telegraph",
       "editorial_label": "right",
-      "published_at": "2026-12-21T14:46:00+00:00",
-      "url": "https://www.express.co.uk/news/uk/2275836/philip-young-jailed-Joanne-Young-rape"
+      "published_at": "2026-12-21T22:43:14+00:00",
+      "url": "https://www.telegraph.co.uk/football/2026/12/21/chelsea-vs-aston-villa-live-score-updates-premier-league/"
     },
     {
-      "title": "European gas prices tumble as mild weather eases fears of supply crunch",
-      "excerpt": "Natural gas futures have fallen by a third since late October",
+      "title": "UN to appoint its first interim leader in more than 60 years",
+      "excerpt": "Veteran official Catherine Pollard to serve as secretary-general for two months after Security Council powers fail to agree on long-term holder of the role",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-21T13:38:00+00:00",
-      "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1"
+      "published_at": "2026-12-21T22:26:16+00:00",
+      "url": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Ed Miliband and Lisa Nandy split up in cabinet seating plan for ‘chatting’",
+      "excerpt": "Lucy Powell said Wes Streeting would be a ‘teacher’s pet’ if the cabinet were a classroom",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-21T21:03:51+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/ed-miliband-lisa-nandy-cabinet-podcast-b3106675.html"
+    },
+    {
+      "title": "Manchester City owners received £120m in taxpayer-funded property loans",
+      "excerpt": "Exclusive: Sum criticised as ‘sweetheart’ deal that failed to deliver single affordable home The billionaire owners of Manchester City received £120m in taxpayer-funded loans as part of a “sweetheart” property deal that failed to deliver a single affordable home, the Guardian can reveal. Sheikh Mansour, the UAE vice-president and a scion of one of the world’s richest families, was lent the sums as",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-21T18:00:41+00:00",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans"
+    },
+    {
+      "title": "Andy Burnham's BBC licence fee plan condemned by Reform UK as 'money for sick paedos'",
+      "excerpt": "Reform UK steps up battle against controversial licence fee plan",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-21T18:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2276065/andy-burnhams-bbc-licence-fee"
+    },
+    {
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "excerpt": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "publisher": "BBC World",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-21T22:44:35+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "The perfect weekend in Vienna",
+      "excerpt": "An insider guide to 48 hours in Vienna, Europe's capital of culture, coffee and Klimt",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "url": "https://www.telegraph.co.uk/travel/destinations/europe/austria/vienna/articles/vienna-travel-guide/"
+    },
+    {
+      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+      "excerpt": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-21T22:02:24+00:00",
+      "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
     },
     {
       "title": "University’s ‘fusion of art and technology’ to mark double anniversary",
@@ -43,44 +83,44 @@
       "url": "https://www.independent.co.uk/news/uk/politics/james-watt-international-space-station-b3106408.html"
     },
     {
-      "title": "Health officials race for answers over fatal camel virus outbreak in China",
-      "excerpt": "Concern grows over how three people contracted Middle East respiratory syndrome, with no link between the cases",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-21T09:43:47+00:00",
-      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/mers-outbreak-in-xinjiang-china-coronavirus/"
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-21T14:53:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "Six in 10 rough sleepers offered route off streets last month under Burnham plan",
-      "excerpt": "Angela Rayner says councils and charities in England are working hard to meet scheme’s Christmas deadline More than half of people sleeping rough in England were offered a route off the streets in the second month of Andy Burnham’s landmark programme to get everyone in by Christmas. Government figures show 5,800 people sleeping rough were offered a bed or support in November, an increase of 2,494 ",
+      "title": "Ben Jennings on King Charles’s reaction to Andy Burnham’s plan to abolish the House of Lords – cartoon",
+      "excerpt": "Continue reading...",
       "publisher": "The Guardian UK Politics",
       "editorial_label": "left",
-      "published_at": "2026-12-21T11:25:56+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan"
+      "published_at": "2026-12-21T17:38:39+00:00",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/21/ben-jennings-king-charles-andy-burnham-abolish-house-of-lords-cartoon"
     },
     {
-      "title": "Labour’s ‘disgraceful’ immigration rule change sparks backlash from 60 top UK scientists",
-      "excerpt": "More than 60 leading scientists have warned that Labour's immigration reforms could damage the future of British science.",
+      "title": "Despairing Labour MPs think they know the date of Andy Burnham's general election",
+      "excerpt": "Labour MPs are gearing up for a battle next year, writes Jonathan Walker",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-21T14:17:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2275957/labours-disgraceful-immigration-rule-change-scientists-backlash"
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2276008/despairing-labour-mps-think-they"
     },
     {
-      "title": "The Trump presidency could implode",
-      "excerpt": "His control of the Republican Party is slipping away",
+      "title": "'A whole city is in mourning': Tributes paid to three killed after house fire",
+      "excerpt": "Patrick Maguire, his partner Torrie Canning and his brother-in-law Matt Thomas died in the fire in the early hours of Saturday morning.",
+      "publisher": "BBC UK News",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-21T21:34:32+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm9335jden2xo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Heavy metals from ammunition may be fuelling superbugs in Ukraine, scientists warn",
+      "excerpt": "Research suggests substances expelled from weapons may be contributing to the country’s antimicrobial resistance crisis",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-21T15:12:36+00:00",
+      "url": "https://www.telegraph.co.uk/global-health/terror-and-security/heavy-metals-may-be-fuelling-superbugs-in-ukraine-scientists-warn/"
+    },
+    {
+      "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+      "excerpt": "Gifted shares in aerospace company stand to become second-largest philanthropic gift on record",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-21T12:13:20+00:00",
-      "url": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1"
+      "published_at": "2026-12-21T21:59:01+00:00",
+      "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1"
     },
     {
       "title": "Burnham vows to root out insiders briefing against King",
@@ -91,44 +131,44 @@
       "url": "https://www.independent.co.uk/news/uk/politics/burnham-king-house-of-lords-angela-rayner-b3106251.html"
     },
     {
-      "title": "Beau Greaves into third round after phenomenal comeback",
-      "excerpt": "Beau Greaves into third round after phenomenal comeback",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-20T22:18:37+00:00",
-      "url": "https://www.telegraph.co.uk/darts/2026/12/20/littler-sevada-greaves-live-score-world-darts-championship/"
-    },
-    {
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "excerpt": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-21T14:30:59+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "When millionaires and billionaires say we should pay more tax, we’re called hypocrites. Well, so be it | Nick Marple",
-      "excerpt": "Elon Musk attacked Lewis Hamilton for being rich and addressing inequality. But why? Rich people who can speak out should do so ‘There are kids that are starving today when there’s a trillionaire out there today,” said Lewis Hamilton. “[There’s] more billionaires than ever before. There’s clearly plenty of money, but in all the wrong places.” He’s taken stick for that stance, most notably from an ",
+      "title": "Politics Weekly’s quiz of the year – podcast",
+      "excerpt": "Kiran Stacey turns into quiz host for the Politics Weekly quiz of the year. Pippa Crerar is joined by the Guardian sketch writer John Crace on one team, against Peter Walker and Alexandra Topping on the other. The quiz includes questions from Wes Streeting, Hannah Spencer and Count Binface, a props round plus a ‘what happens next ...’. Can you beat the Guardian’s lobby team in our politics quiz of",
       "publisher": "The Guardian UK Politics",
       "editorial_label": "left",
-      "published_at": "2026-12-21T11:00:32+00:00",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/21/millionaires-billionaires-pay-more-tax-elon-musk-lewis-hamilton"
+      "published_at": "2026-12-21T16:12:45+00:00",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/21/politics-weekly-quiz-of-the-year-podcast"
     },
     {
-      "title": "Andy Burnham just ruined Christmas - he's run out of ideas but hoping we won't notice",
-      "excerpt": "Energy bills up 26%, inflation at 3.6% and pay squeezed. For many families, it will feel as though Andy Burnham has ruined Christmas.",
+      "title": "Man jailed for life for drugging and raping ex-wife Joanne Young in horror 13-year ordeal",
+      "excerpt": "Philip Young pleaded guilty to a total of 56 charges.",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2275946/burnham-has-ruined-christmas-cost-living"
+      "published_at": "2026-12-21T14:46:00+00:00",
+      "url": "https://www.express.co.uk/news/uk/2275836/philip-young-jailed-Joanne-Young-rape"
     },
     {
-      "title": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
-      "excerpt": "Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival",
+      "title": "'Nothing is agreed' on budget following 'successful' talks",
+      "excerpt": "Deputy First Minster Emma Little-Pengelly has said it would be \"premature\" to suggest negotiations have concluded.",
+      "publisher": "BBC UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-21T21:09:44+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Health officials race for answers over fatal camel virus outbreak in China",
+      "excerpt": "Concern grows over how three people contracted Middle East respiratory syndrome, with no link between the cases",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-21T09:43:47+00:00",
+      "url": "https://www.telegraph.co.uk/global-health/science-and-disease/mers-outbreak-in-xinjiang-china-coronavirus/"
+    },
+    {
+      "title": "European gas prices tumble as mild weather eases fears of supply crunch",
+      "excerpt": "Natural gas futures have fallen by a third since late October",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-21T11:12:20+00:00",
-      "url": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1"
+      "published_at": "2026-12-21T13:38:00+00:00",
+      "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1"
     },
     {
       "title": "Burnham is warned he faces ‘very difficult’ challenge to end rough sleeping",
@@ -139,60 +179,20 @@
       "url": "https://www.independent.co.uk/news/uk/politics/rough-sleeping-burnham-homelessness-shelter-b3106033.html"
     },
     {
-      "title": "Man Utd bottom for Christmas after nervous Arsenal scrape victory",
-      "excerpt": "Man Utd bottom for Christmas after nervous Arsenal scrape victory",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-20T19:33:48+00:00",
-      "url": "https://www.telegraph.co.uk/football/2026/12/20/arsenal-vs-man-utd-live-score-premier-league-latest-updates/"
-    },
-    {
-      "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
-      "excerpt": "The data does not show how many people accepted offers or what they were offered.",
-      "publisher": "BBC UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-21T13:49:54+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
-      "excerpt": "Catherine Pollard expected to take up role as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain UK politics live – latest updates The UN security council will be forced to appoint a caretaker secretary general for an initial two months on Monday as the British decision to block Lana Nusseibeh, the candidate from the United Arab Emirates, starts to create serious tensions betw",
+      "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
+      "excerpt": "PM says investigation under way as No 10 continues to play down rift over scrapping House of Lords Andy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged some rough sleepers might stay on the streets “because you can’t force anybody to come inside”. As the Press Association reports, almost 6,000 rough sleepers had received at least one offer of a route off ",
       "publisher": "The Guardian UK Politics",
       "editorial_label": "left",
-      "published_at": "2026-12-21T10:34:37+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+      "published_at": "2026-12-21T15:19:59+00:00",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates"
     },
     {
-      "title": "Andy Burnham in new snub to King Charles as row with Palace continues",
-      "excerpt": "The latest insult is hard to believe",
+      "title": "Labour’s ‘disgraceful’ immigration rule change sparks backlash from 60 top UK scientists",
+      "excerpt": "More than 60 leading scientists have warned that Labour's immigration reforms could damage the future of British science.",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
-      "published_at": "2026-12-21T13:54:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2275981/andy-burnham-new-snub-king"
-    },
-    {
-      "title": "OpenAI agents created an AI ‘daughter’ in new safety scare",
-      "excerpt": "Lab halted internal exercise after finding agents had ‘sought to preserve aspects of their identity’",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-21T09:12:25+00:00",
-      "url": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd"
-    },
-    {
-      "title": "Only a third of voters support Burnham’s new BBC funding plans, poll reveals",
-      "excerpt": "Two-thirds of UK adults surveyed think Andy Burnham’s planned £150 universal household levy is unfair",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-20T22:55:18+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/bbc-licence-fee-funding-poll-yougov-survey-b3106030.html"
-    },
-    {
-      "title": "England’s commanding victory gives post-Bazball era the perfect start",
-      "excerpt": "England’s commanding victory gives post-Bazball era the perfect start",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-20T17:24:33+00:00",
-      "url": "https://www.telegraph.co.uk/cricket/2026/12/20/south-africa-vs-england-day-four-first-test-live-updates/"
+      "published_at": "2026-12-21T14:17:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2275957/labours-disgraceful-immigration-rule-change-scientists-backlash"
     }
   ]
 }
