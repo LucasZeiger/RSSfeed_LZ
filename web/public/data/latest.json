@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-21T23:05:19.968351+00:00",
+  "generated_at": "2026-12-22T03:57:44.443193+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -214,6 +214,292 @@
     }
   ],
   "articles": [
+    {
+      "id": "0becac53926cee07f167",
+      "source_id": "bbc-uk",
+      "title": "The Papers: 'He has broken me' and 'Silence isn't an option'",
+      "url": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo?at_campaign=rss&at_medium=RSS",
+      "summary": "The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.",
+      "published_at": "2026-12-22T03:04:51+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "1b4374ed4ffb93b2e9aa",
+      "source_id": "bbc-business",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_campaign=rss&at_medium=RSS",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "published_at": "2026-12-22T02:55:57+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "bbc-business",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "84e3133e71c6cbc96011",
+      "source_id": "fox-politics",
+      "title": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
+      "url": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun",
+      "summary": "After sparking a civil war in Silicon Valley over restrictions on how customers use its artificial intelligence chatbot, Anthropic executives are opening another front in the battle over whether machines are sentient beings, anthropomorphizing Claude in a new \"constitution\" as a \"self worth being\" with human \"emotions,\" \"consciousness\" and \"values and virtues.\" In a revised, 41-page \"constitution\" for Claude, the San Francisco-based technology giant's co-founder Dario Amodei, in-house philosopher Amanda Askell and a slate of top-level executives outline Claude's \"underlying values and personal",
+      "published_at": "2026-12-22T02:48:56+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "e59cb0db-00a1-5f48-b736-cd2212862e43",
+        "fnc",
+        "Fox News",
+        "fox-news/tech/artificial-intelligence",
+        "fox-news/culture",
+        "fox-news/politics",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "7a47634ab1c42ed86646",
+      "source_id": "orf",
+      "title": "Schauspieler Richard Portnow gestorben",
+      "url": "https://orf.at/stories/3451718/",
+      "summary": "",
+      "published_at": "2026-12-22T02:23:20+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Kultur"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "4d00e1b6a0bb486b7c09",
+      "source_id": "financial-times",
+      "title": "Bank of Korea fights plan to move it out of Seoul",
+      "url": "https://www.ft.com/content/164307d7-c695-4afb-b435-a33891216744",
+      "summary": "Governor warns of threat to independence as Lee Jae Myung’s government eyes ways to boost economic activity outside Seoul",
+      "published_at": "2026-12-22T01:52:42+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "aadc015567a2426aa169",
+      "source_id": "fox-politics",
+      "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
+      "url": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+      "summary": "A newly elected Kentucky Democrat is defending her latest run-in with the law after an outstanding warrant landed her behind bars just weeks before she is set to be sworn into office. State Rep.-elect Kenya Wade was arrested Friday in downtown Louisville on a warrant issued in October after she failed to appear in court over a traffic case in Shelby County, WLKY reported. Wade addressed the arrest in a Facebook statement, claiming she was unaware of her scheduled court appearance and insisting the incident was behind her. DEMOCRAT HOUSE CANDIDATE HIT WITH FELONY SUMMONS AT CAMPAIGN EVENT \"I wa",
+      "published_at": "2026-12-22T01:48:54+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "84655ecb-0691-524c-9395-f72cae1a2066",
+        "fnc",
+        "Fox News",
+        "fox-news/politics",
+        "fox-news/us/us-regions/southeast/kentucky",
+        "fox-news/us/crime/police-and-law-enforcement",
+        "fox-news/crime",
+        "fox-news/elections",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "9d21de8fc6dfad2cfc4b",
+      "source_id": "financial-times",
+      "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
+      "url": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
+      "summary": "Investors fleeing global tech rout lift market from one of world’s worst performers to flat for 2026",
+      "published_at": "2026-12-22T01:40:53+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "a3abf2f489556d3d22d9",
+      "source_id": "financial-times",
+      "title": "India looks to increase foreign ownership in public sector banks",
+      "url": "https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1",
+      "summary": "Also, your top stories of 2026",
+      "published_at": "2026-12-22T01:30:03+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "d7ff846a46e17b3445f7",
+      "source_id": "bbc-uk",
+      "title": "Rain and wind forecast ahead of mild Christmas Day",
+      "url": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro?at_campaign=rss&at_medium=RSS",
+      "summary": "The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.",
+      "published_at": "2026-12-22T00:56:38+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "46061b35698b616af788",
+      "source_id": "sky-uk-politics",
+      "title": "Tagged offenders to be tracked 'within minutes' using new software",
+      "url": "https://news.sky.com/story/tagged-offenders-to-be-tracked-within-minutes-using-new-software-13626659",
+      "summary": "Criminals wearing electronic tags can now be pinpointed \"within minutes\" by probation officers, the justice secretary has announced.",
+      "published_at": "2026-12-22T00:56:00+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "sky-uk-politics",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "97ddb6d8b920074a202c",
+      "source_id": "bbc-uk",
+      "title": "Why I'm choosing to spend Christmas alone",
+      "url": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo?at_campaign=rss&at_medium=RSS",
+      "summary": "From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.",
+      "published_at": "2026-12-22T00:50:11+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "681a22b9f802cce7ae27",
+      "source_id": "bbc-uk",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_campaign=rss&at_medium=RSS",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "published_at": "2026-12-22T00:41:08+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "7ecdc07b9707a05c20f6",
+      "source_id": "bbc-uk",
+      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_campaign=rss&at_medium=RSS",
+      "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+      "published_at": "2026-12-22T00:08:36+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "0c7fc40cef6bee127cf7",
+      "source_id": "bbc-business",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_campaign=rss&at_medium=RSS",
+      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "published_at": "2026-12-22T00:01:13+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "bbc-business",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "91ba16c14922b41837c4",
+      "source_id": "guardian-us",
+      "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+      "summary": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done fighting, and I have absolutely no intention of becoming quiet as it is written in the scripture in Isaiah.” Boebert’s resignation, 13 days ahead of the new Congress being sworn in January, may give her a head start on lucrative private speaking fees and engagements, though she has framed her decision to leave early as princ",
+      "published_at": "2026-12-21T23:33:40+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "Edward Helmore",
+      "categories": [
+        "House of Representatives",
+        "Colorado",
+        "Far right (US)",
+        "US news",
+        "US politics",
+        "US Congress",
+        "Republicans",
+        "Donald Trump"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "f818dc745dbae43207ce",
+      "source_id": "bbc-world",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_campaign=rss&at_medium=RSS",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "published_at": "2026-12-21T23:06:49+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "7892ffd3400bb4309bb4",
+      "source_id": "bbc-world",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_campaign=rss&at_medium=RSS",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "published_at": "2026-12-21T23:02:47+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
     {
       "id": "a332b9bb97bee215eac0",
       "source_id": "standard",
@@ -1432,6 +1718,21 @@
       ],
       "language": "en",
       "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "ffaa9a3621dec6360c39",
+      "source_id": "standard",
+      "title": "Squiggly Sudoku mittel 6602b",
+      "url": "https://www.derstandard.at/story/3000000348497/squiggly-sudoku-s6434b?ref=rss",
+      "summary": "",
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
       "category": "Politics"
     },
     {
@@ -3930,6 +4231,21 @@
       "category": "Politics"
     },
     {
+      "id": "87b18228ad9787c65803",
+      "source_id": "financial-times",
+      "title": "Year in a word: Cockroaches",
+      "url": "https://www.ft.com/content/ddced099-f39e-4e15-be13-6ec3b378d46b?syn-25a6b1a6=1",
+      "summary": "A snide comment spawned a protest movement in India",
+      "published_at": "2026-12-21T11:23:48+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
       "id": "ce1e735c709856dbbf92",
       "source_id": "orf",
       "title": "Italien prüft Beteiligung an Abschiebezentrum in Ruanda",
@@ -4584,6 +4900,21 @@
       "category": "Politics"
     },
     {
+      "id": "9b5f6aa4e32561878616",
+      "source_id": "standard",
+      "title": "Emotionale Abgrenzung und trotzdem für andere da sein?",
+      "url": "https://www.derstandard.at/story/3000000355059/emotionale-abgrenzung-und-trotzdem-fuer-andere-da-sein?ref=rss",
+      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
       "id": "d94d1bcac5f659da0028",
       "source_id": "standard",
       "title": "Zwei Tote nach Pkw-Unfall mit Brand in der Oststeiermark",
@@ -4994,6 +5325,21 @@
       "summary": "Um im Kriseneinsatz wie bei Waldbränden wertvolle Unterstützung zu liefern, müssen sich Drohnen im Schwarm organisieren können. In Kärnten wird erforscht, wie das trotz holprigem Mobilfunkempfang funktioniert",
       "published_at": "2026-12-21T08:00:00+00:00",
       "fetched_at": "2026-12-21T15:42:42.947924+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "cfa81c3d0379871fc2c3",
+      "source_id": "standard",
+      "title": "Kulturminister Andreas Babler in der Bilanz: Viel sozialer Anspruch, wenig Spielraum",
+      "url": "https://www.derstandard.at/story/3000000355232/kulturminister-andreas-babler-in-der-bilanz-viel-sozialer-anspruch-wenig-spielraum?ref=rss",
+      "summary": "Von der sozialen Absicherung über die Streamingabgabe bis zu den Bühnen der Hochkultur: Als Kulturminister stieß Babler an budgetäre Grenzen und auf Widerstand in der Koalition",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "fetched_at": "2026-12-22T03:57:44.443193+00:00",
       "date_estimated": false,
       "author": "standard",
       "categories": [],
@@ -26076,370 +26422,621 @@
       "language": "en",
       "country": "UK",
       "category": "Politics"
-    },
-    {
-      "id": "b3dce8c908e8192a8ac6",
-      "source_id": "bbc-world",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_campaign=rss&at_medium=RSS",
-      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "published_at": "2026-12-17T13:27:38+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "6f445d9e564c6a3c89ea",
-      "source_id": "fox-politics",
-      "title": "WHAT DO YOU THINK? Amazon-Mamdani fight pits socialism against capitalism",
-      "url": "https://www.foxnews.com/politics/what-do-you-think-amazon-mamdani-fight-pits-socialism-against-capitalism",
-      "summary": "Days before Christmas, Amazon warns legislation backed by New York City Mayor Zohran Mamdani could hike delivery prices and cost some 5,000 local jobs. Supporters say it would strengthen worker protections by forcing last-mile delivery companies such as Amazon to directly employ people delivering their packages. What do you think? Comment below.",
-      "published_at": "2026-12-17T13:27:29+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "5013dab1-aa53-5fad-bd0e-59123db23327",
-        "fnc",
-        "Fox News",
-        "fox-news/chat",
-        "fox-news/person/zohran-mamdani",
-        "fox-news/tech/companies/amazon",
-        "fox-news/us/new-york-city",
-        "fox-news/controversies",
-        "fox-news/politics",
-        "article"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "b1bcbfa8da4183ae04f9",
-      "source_id": "orf",
-      "title": "EZB erhöht Leitzins auf 2,75 Prozent",
-      "url": "https://orf.at/stories/3451330/",
-      "summary": "",
-      "published_at": "2026-12-17T13:23:22+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Wirtschaft"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "0ef818ec1bd7eb5fdf21",
-      "source_id": "bbc-uk-politics",
-      "title": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
-      "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_campaign=rss&at_medium=RSS",
-      "summary": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
-      "published_at": "2026-12-17T13:23:16+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk-politics",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "873999d681c17cfb137e",
-      "source_id": "standard",
-      "title": "16-Jähriger schlug in Bus in Salzburg auf Frau ein, Zeugen verfolgten ihn",
-      "url": "https://www.derstandard.at/story/3000000354835/16-jaehriger-schlug-in-bus-in-salzburg-auf-frau-ein-zeugen-verfolgten-ihn?ref=rss",
-      "summary": "Offenbar hatte sich der Jugendliche über einen Kommentar der Pensionistin aufgeregt. Er wurde in die Justizanstalt Salzburg gebracht",
-      "published_at": "2026-12-17T13:23:03+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "b823f9a7fd69ca9a9402",
-      "source_id": "bbc-uk",
-      "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_campaign=rss&at_medium=RSS",
-      "summary": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
-      "published_at": "2026-12-17T13:22:47+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "aaba04e73d90f3f04fc5",
-      "source_id": "standard",
-      "title": "Neues Gesetz: Kindesmissbrauch kann in Frankreich nicht verjähren",
-      "url": "https://www.derstandard.at/story/3000000354832/neues-gesetz-kindesmissbrauch-kann-in-frankreich-nicht-verj228hren?ref=rss",
-      "summary": "Nachdem im Juni eine Elfjährige von einem Mann getötet worden, gegen den mehrere Missbrauchsanzeigen vorlagen, wurde das Gesetz erweitert",
-      "published_at": "2026-12-17T13:22:24+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "bcf930bf7c5fbc0bf68b",
-      "source_id": "standard",
-      "title": "EZB erhöht Zinsen: Lagarde macht Kredite noch einmal teurer",
-      "url": "https://www.derstandard.at/story/3000000354685/ezb-erhoeht-zinsen-lagarde-macht-kredite-noch-einmal-teurer?ref=rss",
-      "summary": "Die Notenbank will mit der heuer dritten Zinserhöhung der Inflation in der Eurozone den Wind aus den Segeln nehmen. Es dürfte die letzte Anhebung unter EZB-Präsidentin Lagarde sein",
-      "published_at": "2026-12-17T13:18:08+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "c2d0ae710e3a4624c1c4",
-      "source_id": "independent-uk-politics",
-      "title": "Andy Burnham’s plan for Britain includes major spelling blunder",
-      "url": "https://www.independent.co.uk/news/uk/politics/burnham-typo-growth-10-year-plan-britain-b3104560.html",
-      "summary": "Kemi Badenoch pointed out the error as she responded to the prime minister’s plan",
-      "published_at": "2026-12-17T13:16:24+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "Dan Haygarth",
-      "categories": [
-        "UK Politics",
-        "UK"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "dbcd01a430580587d49c",
-      "source_id": "standard",
-      "title": "Festnahmen nach Raub von Cézanne, Renoir und Matisse in Italien",
-      "url": "https://www.derstandard.at/story/3000000354830/festnahmen-nach-raub-von-cezanne-renoir-und-matisse-in-italien?ref=rss",
-      "summary": "Die Täter hatten im März in der Provinz Parma drei Werke im Gesamtwert von mehr als neun Millionen Euro erbeutet",
-      "published_at": "2026-12-17T13:13:55+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "8e41a8e6f63c37a17630",
-      "source_id": "guardian-us",
-      "title": "‘Totally intact’ shipwreck found in Lake Superior after nearly 150 years",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/tom-boy-shipwreck-lake-superior",
-      "summary": "Cargo vessel Tom Boy, which sank in 1880, discovered upright on lakebed during search for downed jet plane A nearly 150-year-old shipwreck called Tom Boy has been found in one of the Great Lakes during a search for a previously downed jet plane, a historical society has announced. The Great Lakes Shipwreck Historical Society (GLSHS), partnering with the Marquette Maritime Museum, said its research vessel, the David Boyd, discovered the wooden schooner sitting upright in Lake Superior, near Marquette, Michigan. Continue reading...",
-      "published_at": "2026-12-17T13:12:17+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "Guardian staff",
-      "categories": [
-        "US news",
-        "Michigan"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "81c012a361e0a6b73ea6",
-      "source_id": "bbc-uk",
-      "title": "Fly-tippers dump 400 tonnes of waste in woodland",
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4rdm4ro?at_campaign=rss&at_medium=RSS",
-      "summary": "Seventy-five fridges and 45 mattresses were found among the junk left on private land in Redbridge.",
-      "published_at": "2026-12-17T13:11:11+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "6ebdc4b77396bcdc498c",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham's 10-year plan 'completely blinkered' as rural Britain left a 'footnote'",
-      "url": "https://www.express.co.uk/news/politics/2275058/burnham-plan-blinkered-trail-hunting-rural",
-      "summary": "Countryside campaigners say Andy Burnham's 10-year plan found room for a trail hunting ban but left farmers and rural Britain as a 'footnote'",
-      "published_at": "2026-12-17T13:11:00+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "Aaron Newbury",
-      "categories": [
-        "Politics",
-        "Andy Burnham",
-        "UK Politics (section)",
-        "rural communities",
-        "Countryside Alliance",
-        "trail hunting"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "25424baf24f02e1c169e",
-      "source_id": "orf",
-      "title": "Kindesmissbrauch verjährt in Frankreich künftig nicht mehr",
-      "url": "https://orf.at/stories/3451328/",
-      "summary": "",
-      "published_at": "2026-12-17T13:10:26+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "b864ab083f1099dcca0a",
-      "source_id": "standard",
-      "title": "Neuer Steuertyp",
-      "url": "https://www.derstandard.at/story/3000000354813/neuer-steuertyp?ref=rss",
-      "summary": "Der Richter im Wolf-Prozess erschafft die Rechtsfigur des \"Steuerzahlers von öffentlichem Interesse\"",
-      "published_at": "2026-12-17T13:10:04+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "18bd3702bf8a50c30982",
-      "source_id": "standard",
-      "title": "Elf Verletzte nach Unfall mit Kutsche in Tirol",
-      "url": "https://www.derstandard.at/story/3000000354829/unfall-mit-kutsche-in-tirol-offenbar-elf-verletzte?ref=rss",
-      "summary": "Das Gefährt war umgestürzt und in einem Straßengraben gelandet. Der genaue Unfallhergang ist noch unklar",
-      "published_at": "2026-12-17T13:08:09+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "aea602b759c98c2017bc",
-      "source_id": "bbc-uk",
-      "title": "England's esports team crowned champions of Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_campaign=rss&at_medium=RSS",
-      "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-      "published_at": "2026-12-17T13:05:17+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "6fcc75d2477d473511da",
-      "source_id": "standard",
-      "title": "Oberösterreich beschließt Vorrangzonen für Wind und Photovoltaik",
-      "url": "https://www.derstandard.at/story/3000000354826/ober246sterreich-beschlie223t-vorrangzonen-f252r-wind-und-pv?ref=rss",
-      "summary": "Der Ausbau erneuerbarer Energien sei für den Standort \"von zentraler Bedeutung\", sagt ÖVP-Landesrätin Frauscher. Von der FPÖ gewünschte Ausschlusszonen kommen vorerst nicht",
-      "published_at": "2026-12-17T13:05:06+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "6743a6b98fd35482f72a",
-      "source_id": "guardian-us",
-      "title": "A mother battles Louisiana’s eviction maze to stay in her home – photo essay",
-      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/17/louisiana-eviction-system-photo-essay",
-      "summary": "Raven Celestine faced an eviction from her subsidized apartment after being accused of violating her lease – the Guardian followed her fight for justice Continue reading...",
-      "published_at": "2026-12-17T13:00:38+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "Photographs by Annie Flanagan, with words by Oliver Laughland",
-      "categories": [
-        "Louisiana",
-        "Housing",
-        "Renting property",
-        "US justice system",
-        "US politics",
-        "US news"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "21e1efa463a4abea6d07",
-      "source_id": "fox-politics",
-      "title": "EXCLUSIVE: Trump HUD chief takes aim at federal funding restrictions on faith-based charities",
-      "url": "https://www.foxnews.com/politics/exclusive-trump-hud-chief-takes-aim-federal-funding-restrictions-faith-based-charities",
-      "summary": "EXCLUSIVE: A faith-based charity serving survivors of sex trafficking walked away from a $1 million federal grant opportunity rather than compromise its religious beliefs. Now, the Trump administration is moving to lift religious restrictions on federal funding. Housing and Urban Development Secretary Scott Turner is set to notify Congress Thursday that his department will stop enforcing federal grant restrictions he has determined violate the First Amendment, Fox News Digital has learned. \"The federal government has placed unconstitutional barriers in the way of religious groups that have fai",
-      "published_at": "2026-12-17T13:00:13+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "ea5d306d-b19a-528c-ba20-a921e2be86c8",
-        "fnc",
-        "Fox News",
-        "fox-news/first-amendment",
-        "fox-news/us/congress",
-        "fox-news/person/donald-trump",
-        "fox-news/politics/justice-department",
-        "fox-news/faith-values",
-        "fox-news/entertainment/events/charity",
-        "fox-news/world/religion"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "44beb21d9781837ae760",
-      "source_id": "standard",
-      "title": "\"Ich foltere niemanden\": Armin Wolf über Verhör-Vorwürfe und \"Menschenfänger\" Haider und Kurz",
-      "url": "https://www.derstandard.at/story/3000000354720/ich-foltere-niemanden-armin-wolf-ueber-verhoer-vorwuerfe-und-menschenfaenger-haider-und-kurz?ref=rss",
-      "summary": "Seine Rolle als \"ZiB 2\"-Moderator erfordere \"totale parteipolitische Neutralität und Objektivität\", sagt ORF-Anchor im Podcast bei Dirk Stermann",
-      "published_at": "2026-12-17T13:00:00+00:00",
-      "fetched_at": "2026-12-17T15:52:34.908228+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
     }
   ],
   "stories": [
+    {
+      "id": "story-0d4f10ceb0c9506b2c59",
+      "title": "The Papers: 'He has broken me' and 'Silence isn't an option'",
+      "overview": "The sentencing of drug-rape victim Joanne Young's ex-husband dominates Tuesday's front pages.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T03:04:51+00:00",
+      "updated_at": "2026-12-22T03:04:51+00:00",
+      "article_ids": [
+        "0becac53926cee07f167"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c55e75f7d44b18721a94",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "overview": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T02:55:57+00:00",
+      "updated_at": "2026-12-22T02:55:57+00:00",
+      "article_ids": [
+        "1b4374ed4ffb93b2e9aa"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-29ec05897b3997f9428e",
+      "title": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
+      "overview": "After sparking a civil war in Silicon Valley over restrictions on how customers use its artificial intelligence chatbot, Anthropic executives are opening another front in the battle over whether machines are sentient beings, anthropomorphizing Claude in a new \"constitution\" as a \"self worth being\" with human \"emotions,\" \"consciousness\" and \"values and virtues.\" In a revised, 41-page \"constitution\" for Claude, the San Francisco-based technology giant's co-founder Dario Amodei, in-house philosopher Amanda Askell and a slate of top-level executives outline Claude's \"underlying values and personal",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T02:48:56+00:00",
+      "updated_at": "2026-12-22T02:48:56+00:00",
+      "article_ids": [
+        "84e3133e71c6cbc96011"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-97572ad9f08cdec4224f",
+      "title": "Schauspieler Richard Portnow gestorben",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T02:23:20+00:00",
+      "updated_at": "2026-12-22T02:23:20+00:00",
+      "article_ids": [
+        "7a47634ab1c42ed86646"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-679469abb3b078a42d3e",
+      "title": "Bank of Korea fights plan to move it out of Seoul",
+      "overview": "Governor warns of threat to independence as Lee Jae Myung’s government eyes ways to boost economic activity outside Seoul",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T01:52:42+00:00",
+      "updated_at": "2026-12-22T01:52:42+00:00",
+      "article_ids": [
+        "4d00e1b6a0bb486b7c09"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-1656836f8c4d6ace770a",
+      "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
+      "overview": "A newly elected Kentucky Democrat is defending her latest run-in with the law after an outstanding warrant landed her behind bars just weeks before she is set to be sworn into office. State Rep.-elect Kenya Wade was arrested Friday in downtown Louisville on a warrant issued in October after she failed to appear in court over a traffic case in Shelby County, WLKY reported. Wade addressed the arrest in a Facebook statement, claiming she was unaware of her scheduled court appearance and insisting the incident was behind her. DEMOCRAT HOUSE CANDIDATE HIT WITH FELONY SUMMONS AT CAMPAIGN EVENT \"I wa",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T01:48:54+00:00",
+      "updated_at": "2026-12-22T01:48:54+00:00",
+      "article_ids": [
+        "aadc015567a2426aa169"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-eda7da201fd2787dae17",
+      "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
+      "overview": "Investors fleeing global tech rout lift market from one of world’s worst performers to flat for 2026",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T01:40:53+00:00",
+      "updated_at": "2026-12-22T01:40:53+00:00",
+      "article_ids": [
+        "9d21de8fc6dfad2cfc4b"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b9c8711c6828e544ceb1",
+      "title": "India looks to increase foreign ownership in public sector banks",
+      "overview": "Also, your top stories of 2026",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T01:30:03+00:00",
+      "updated_at": "2026-12-22T01:30:03+00:00",
+      "article_ids": [
+        "a3abf2f489556d3d22d9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-19672261823123886ac2",
+      "title": "Rain and wind forecast ahead of mild Christmas Day",
+      "overview": "The weather will continue to be very changeable with wettest and windiest conditions in northern parts of the UK.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T00:56:38+00:00",
+      "updated_at": "2026-12-22T00:56:38+00:00",
+      "article_ids": [
+        "d7ff846a46e17b3445f7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-6cd411a4f0d20b3590ac",
+      "title": "Tagged offenders to be tracked 'within minutes' using new software",
+      "overview": "Criminals wearing electronic tags can now be pinpointed \"within minutes\" by probation officers, the justice secretary has announced.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T00:56:00+00:00",
+      "updated_at": "2026-12-22T00:56:00+00:00",
+      "article_ids": [
+        "46061b35698b616af788"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-262e71c74e2cf5c6d047",
+      "title": "Why I'm choosing to spend Christmas alone",
+      "overview": "From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T00:50:11+00:00",
+      "updated_at": "2026-12-22T00:50:11+00:00",
+      "article_ids": [
+        "97ddb6d8b920074a202c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-62b17d619ba4fe967a50",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "overview": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T00:41:08+00:00",
+      "updated_at": "2026-12-22T00:41:08+00:00",
+      "article_ids": [
+        "681a22b9f802cce7ae27"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-64313417f89479734279",
+      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "overview": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T00:08:36+00:00",
+      "updated_at": "2026-12-22T00:08:36+00:00",
+      "article_ids": [
+        "7ecdc07b9707a05c20f6"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-2fb65e821c980ce34946",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "overview": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-22T00:01:13+00:00",
+      "updated_at": "2026-12-22T00:01:13+00:00",
+      "article_ids": [
+        "0c7fc40cef6bee127cf7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-504389b74316b8b61b4f",
+      "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+      "overview": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done fighting, and I have absolutely no intention of becoming quiet as it is written in the scripture in Isaiah.” Boebert’s resignation, 13 days ahead of the new Congress being sworn in January, may give her a head start on lucrative private speaking fees and engagements, though she has framed her decision to leave early as princ",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-21T23:33:40+00:00",
+      "updated_at": "2026-12-21T23:33:40+00:00",
+      "article_ids": [
+        "91ba16c14922b41837c4"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-94524d48b7630549294a",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "overview": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-21T23:06:49+00:00",
+      "updated_at": "2026-12-21T23:06:49+00:00",
+      "article_ids": [
+        "f818dc745dbae43207ce"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-902b29bb98734517834e",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "overview": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-21T23:02:47+00:00",
+      "updated_at": "2026-12-21T23:02:47+00:00",
+      "article_ids": [
+        "7892ffd3400bb4309bb4"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-b8fd02a3368b45776045",
       "title": "Standardrätsel M 11474",
@@ -28882,6 +29479,42 @@
       "updated_at": "2026-12-21T17:00:00+00:00",
       "article_ids": [
         "fa70b3218af5e5854c65"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-609955ec114ff9c00479",
+      "title": "Squiggly Sudoku mittel 6602b",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-21T17:00:00+00:00",
+      "updated_at": "2026-12-21T17:00:00+00:00",
+      "article_ids": [
+        "ffaa9a3621dec6360c39"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -33997,6 +34630,42 @@
       "ai": null
     },
     {
+      "id": "story-3af65cecd3598fdf691d",
+      "title": "Year in a word: Cockroaches",
+      "overview": "A snide comment spawned a protest movement in India",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-21T11:23:48+00:00",
+      "updated_at": "2026-12-21T11:23:48+00:00",
+      "article_ids": [
+        "87b18228ad9787c65803"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-fbc40fb0e86a576bc21e",
       "title": "\"#deutschdenken\": In Sachsen-Anhalt droht völkische Kulturwende",
       "overview": "Das Bauhaus ein \"Irrweg\", deutsche Theaterstücke als Pflicht, Fördergeld nur an Patrioten: So stellt sich AfD-Ministerpräsident Siegmund Kulturpolitik vor",
@@ -35226,6 +35895,42 @@
       "ai": null
     },
     {
+      "id": "story-2cfb6c15088c6d3550c1",
+      "title": "Emotionale Abgrenzung und trotzdem für andere da sein?",
+      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-21T10:00:00+00:00",
+      "updated_at": "2026-12-21T10:00:00+00:00",
+      "article_ids": [
+        "9b5f6aa4e32561878616"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-9a06e9afd9fca56e20b4",
       "title": "Zwei Tote nach Pkw-Unfall mit Brand in der Oststeiermark",
       "overview": "Der Wagen dürfte nach ersten Erkenntnissen nach einem Überholmanöver von der Straße abgekommen und gegen einen Baum geprallt sein",
@@ -36117,6 +36822,42 @@
       "updated_at": "2026-12-21T08:00:00+00:00",
       "article_ids": [
         "bedabeb4cc7363979d1b"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-43734df00dbfbaeaca0c",
+      "title": "Kulturminister Andreas Babler in der Bilanz: Viel sozialer Anspruch, wenig Spielraum",
+      "overview": "Von der sozialen Absicherung über die Streamingabgabe bis zu den Bühnen der Hochkultur: Als Kulturminister stieß Babler an budgetäre Grenzen und auf Widerstand in der Koalition",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-21T08:00:00+00:00",
+      "updated_at": "2026-12-21T08:00:00+00:00",
+      "article_ids": [
+        "cfa81c3d0379871fc2c3"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -68867,31 +69608,29 @@
       "ai": null
     },
     {
-      "id": "story-c2356ad8f0bfc8dc3794",
-      "title": "Andy Burnham's 10-year plan 'completely blinkered' as rural Britain left a 'footnote'",
-      "overview": "Countryside campaigners say Andy Burnham's 10-year plan found room for a trail hunting ban but left farmers and rural Britain as a 'footnote'",
+      "id": "story-9e71eb58520296e4e2ca",
+      "title": "Britain’s short-term politics could derail Andy Burnham’s ambitious 10-year plan",
+      "overview": "Research suggests British voters expect improvements within two years, writes Matthew Barnfield of The Conversation",
       "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:11:00+00:00",
+      "first_published": "2026-12-17T17:05:01+00:00",
       "updated_at": "2026-12-18T05:21:31+00:00",
       "article_ids": [
-        "6ebdc4b77396bcdc498c",
-        "5f047ec16fac873058e0",
-        "70fdbfb8d1a2a66ce112",
+        "4fe6517fad170b7fee66",
         "f3efce85087c0fb0627e",
         "af72f737367e01459865"
       ],
-      "publisher_count": 4,
+      "publisher_count": 2,
       "article_counts": {
         "left": 1,
         "centre": 0,
-        "right": 1,
-        "unknown": 3
+        "right": 0,
+        "unknown": 2
       },
       "publisher_counts": {
         "left": 1,
         "centre": 0,
-        "right": 1,
-        "unknown": 2
+        "right": 0,
+        "unknown": 1
       },
       "category": "Politics",
       "countries": [
@@ -68900,17 +69639,14 @@
       "language": "en",
       "common_terms": [
         "andy",
-        "biggest",
         "britain",
         "burnham",
-        "changes",
-        "make",
         "plan",
-        "wants",
         "year"
       ],
       "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments."
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
       ],
       "exposures": [],
       "ai": null
@@ -73587,42 +74323,6 @@
       "ai": null
     },
     {
-      "id": "story-9e71eb58520296e4e2ca",
-      "title": "Britain’s short-term politics could derail Andy Burnham’s ambitious 10-year plan",
-      "overview": "Research suggests British voters expect improvements within two years, writes Matthew Barnfield of The Conversation",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T17:05:01+00:00",
-      "updated_at": "2026-12-17T17:05:01+00:00",
-      "article_ids": [
-        "4fe6517fad170b7fee66"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
       "id": "story-ace24bee163e993404ec",
       "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
       "overview": "Former USA goalkeeper on a rich and varied career, internal politics at Spurs and his new sporting director role And you’ve confirmed you’re happy to stay here for 30 years, right? The one-liner is intended as a comedic callback to earlier in an engaging conversation with Shrewsbury’s recently appointed sporting director, Brad Friedel. However, his response offers insight into his commitment to the League Two club. “Yeah, why not?” he says deadpan, albeit with glistening eyes. “Perfect. I have a British passport. I can stay.” Friedel is six weeks into the gig, having arrived as part of Biscayn",
@@ -74726,6 +75426,50 @@
       ],
       "language": "en",
       "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c2356ad8f0bfc8dc3794",
+      "title": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
+      "overview": "Housing, transport, energy and water: people feel so many essentials are out of their control. Our plan offers hope for communities to achieve their ambitions Today we publish Hope for Britain, our 10-year plan to end years of drift and decline and give our country an entirely new direction. The thread running through this plan is something the British people have been denied for far too long: control. In the 1980s, we were promised that privatisation would bring down prices. Instead, when we lost control of the essentials of life, we lost control of what we pay for them. Families were left at",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-17T13:31:29+00:00",
+      "updated_at": "2026-12-17T15:32:08+00:00",
+      "article_ids": [
+        "3adbf1e903c65ef1f91e",
+        "5f047ec16fac873058e0",
+        "70fdbfb8d1a2a66ce112"
+      ],
+      "publisher_count": 3,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 2
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 2
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [
+        "andy",
+        "britain",
+        "burnham",
+        "plan",
+        "year"
+      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -76730,781 +77474,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-f2d76a0842db17d09718",
-      "title": "Who runs Britain, and for whom? With this 10-year plan, this country is run by you, for you | Andy Burnham",
-      "overview": "Housing, transport, energy and water: people feel so many essentials are out of their control. Our plan offers hope for communities to achieve their ambitions Today we publish Hope for Britain, our 10-year plan to end years of drift and decline and give our country an entirely new direction. The thread running through this plan is something the British people have been denied for far too long: control. In the 1980s, we were promised that privatisation would bring down prices. Instead, when we lost control of the essentials of life, we lost control of what we pay for them. Families were left at",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:31:29+00:00",
-      "updated_at": "2026-12-17T13:31:29+00:00",
-      "article_ids": [
-        "3adbf1e903c65ef1f91e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-4fb36bdff94228c42f56",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "overview": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:27:38+00:00",
-      "updated_at": "2026-12-17T13:27:38+00:00",
-      "article_ids": [
-        "b3dce8c908e8192a8ac6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a407808a9e9e780e1655",
-      "title": "WHAT DO YOU THINK? Amazon-Mamdani fight pits socialism against capitalism",
-      "overview": "Days before Christmas, Amazon warns legislation backed by New York City Mayor Zohran Mamdani could hike delivery prices and cost some 5,000 local jobs. Supporters say it would strengthen worker protections by forcing last-mile delivery companies such as Amazon to directly employ people delivering their packages. What do you think? Comment below.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:27:29+00:00",
-      "updated_at": "2026-12-17T13:27:29+00:00",
-      "article_ids": [
-        "6f445d9e564c6a3c89ea"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-5f6715f62efea4f1dd8c",
-      "title": "EZB erhöht Leitzins auf 2,75 Prozent",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:23:22+00:00",
-      "updated_at": "2026-12-17T13:23:22+00:00",
-      "article_ids": [
-        "b1bcbfa8da4183ae04f9"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0dcd844d8021ef4039e2",
-      "title": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
-      "overview": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:23:16+00:00",
-      "updated_at": "2026-12-17T13:23:16+00:00",
-      "article_ids": [
-        "0ef818ec1bd7eb5fdf21"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d6de8bf7fe02c37dad6e",
-      "title": "16-Jähriger schlug in Bus in Salzburg auf Frau ein, Zeugen verfolgten ihn",
-      "overview": "Offenbar hatte sich der Jugendliche über einen Kommentar der Pensionistin aufgeregt. Er wurde in die Justizanstalt Salzburg gebracht",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:23:03+00:00",
-      "updated_at": "2026-12-17T13:23:03+00:00",
-      "article_ids": [
-        "873999d681c17cfb137e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b5b02e8de3b565e35a75",
-      "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
-      "overview": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:22:47+00:00",
-      "updated_at": "2026-12-17T13:22:47+00:00",
-      "article_ids": [
-        "b823f9a7fd69ca9a9402"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-74b0c338a2a19b041112",
-      "title": "Neues Gesetz: Kindesmissbrauch kann in Frankreich nicht verjähren",
-      "overview": "Nachdem im Juni eine Elfjährige von einem Mann getötet worden, gegen den mehrere Missbrauchsanzeigen vorlagen, wurde das Gesetz erweitert",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:22:24+00:00",
-      "updated_at": "2026-12-17T13:22:24+00:00",
-      "article_ids": [
-        "aaba04e73d90f3f04fc5"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7b28a4e9776af39a9dd0",
-      "title": "EZB erhöht Zinsen: Lagarde macht Kredite noch einmal teurer",
-      "overview": "Die Notenbank will mit der heuer dritten Zinserhöhung der Inflation in der Eurozone den Wind aus den Segeln nehmen. Es dürfte die letzte Anhebung unter EZB-Präsidentin Lagarde sein",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:18:08+00:00",
-      "updated_at": "2026-12-17T13:18:08+00:00",
-      "article_ids": [
-        "bcf930bf7c5fbc0bf68b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [
-        {
-          "category": "Rates and inflation",
-          "sector": "Broad market",
-          "symbols": [
-            "SPY"
-          ],
-          "mechanism": "Interest rates and inflation affect financing costs, discount rates and spending.",
-          "positive": "Lower borrowing costs may support investment and demand.",
-          "negative": "Persistent inflation or tighter policy may increase financing pressure.",
-          "horizon": "Weeks to months; timing uncertain",
-          "uncertainty": "Magnitude, policy details, timing and existing market expectations are uncertain. Scenarios may not materialise.",
-          "article_ids": [
-            "bcf930bf7c5fbc0bf68b"
-          ],
-          "matches": {
-            "SPY": "Available reporting mentions “inflation”; this links to the configured Broad market exposure, not proof of a price effect."
-          }
-        }
-      ],
-      "ai": null
-    },
-    {
-      "id": "story-14aa17c240c70cca3c66",
-      "title": "Andy Burnham’s plan for Britain includes major spelling blunder",
-      "overview": "Kemi Badenoch pointed out the error as she responded to the prime minister’s plan",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:16:24+00:00",
-      "updated_at": "2026-12-17T13:16:24+00:00",
-      "article_ids": [
-        "c2d0ae710e3a4624c1c4"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-5b3e756671bb1a6b357d",
-      "title": "Festnahmen nach Raub von Cézanne, Renoir und Matisse in Italien",
-      "overview": "Die Täter hatten im März in der Provinz Parma drei Werke im Gesamtwert von mehr als neun Millionen Euro erbeutet",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:13:55+00:00",
-      "updated_at": "2026-12-17T13:13:55+00:00",
-      "article_ids": [
-        "dbcd01a430580587d49c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-fe4f1a8d0006c1784440",
-      "title": "‘Totally intact’ shipwreck found in Lake Superior after nearly 150 years",
-      "overview": "Cargo vessel Tom Boy, which sank in 1880, discovered upright on lakebed during search for downed jet plane A nearly 150-year-old shipwreck called Tom Boy has been found in one of the Great Lakes during a search for a previously downed jet plane, a historical society has announced. The Great Lakes Shipwreck Historical Society (GLSHS), partnering with the Marquette Maritime Museum, said its research vessel, the David Boyd, discovered the wooden schooner sitting upright in Lake Superior, near Marquette, Michigan. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:12:17+00:00",
-      "updated_at": "2026-12-17T13:12:17+00:00",
-      "article_ids": [
-        "8e41a8e6f63c37a17630"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-549635a9581b07064fe9",
-      "title": "Fly-tippers dump 400 tonnes of waste in woodland",
-      "overview": "Seventy-five fridges and 45 mattresses were found among the junk left on private land in Redbridge.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:11:11+00:00",
-      "updated_at": "2026-12-17T13:11:11+00:00",
-      "article_ids": [
-        "81c012a361e0a6b73ea6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-498891b4f462b3e7fdc2",
-      "title": "Kindesmissbrauch verjährt in Frankreich künftig nicht mehr",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:10:26+00:00",
-      "updated_at": "2026-12-17T13:10:26+00:00",
-      "article_ids": [
-        "25424baf24f02e1c169e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-99aa85ebdaba0ce5a25b",
-      "title": "Neuer Steuertyp",
-      "overview": "Der Richter im Wolf-Prozess erschafft die Rechtsfigur des \"Steuerzahlers von öffentlichem Interesse\"",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:10:04+00:00",
-      "updated_at": "2026-12-17T13:10:04+00:00",
-      "article_ids": [
-        "b864ab083f1099dcca0a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d23d69ac2b7127ce2a2f",
-      "title": "Elf Verletzte nach Unfall mit Kutsche in Tirol",
-      "overview": "Das Gefährt war umgestürzt und in einem Straßengraben gelandet. Der genaue Unfallhergang ist noch unklar",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:08:09+00:00",
-      "updated_at": "2026-12-17T13:08:09+00:00",
-      "article_ids": [
-        "18bd3702bf8a50c30982"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ce888fa49561bb331d4c",
-      "title": "England's esports team crowned champions of Europe",
-      "overview": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:05:17+00:00",
-      "updated_at": "2026-12-17T13:05:17+00:00",
-      "article_ids": [
-        "aea602b759c98c2017bc"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-f622bb7c498eede9c7e3",
-      "title": "Oberösterreich beschließt Vorrangzonen für Wind und Photovoltaik",
-      "overview": "Der Ausbau erneuerbarer Energien sei für den Standort \"von zentraler Bedeutung\", sagt ÖVP-Landesrätin Frauscher. Von der FPÖ gewünschte Ausschlusszonen kommen vorerst nicht",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:05:06+00:00",
-      "updated_at": "2026-12-17T13:05:06+00:00",
-      "article_ids": [
-        "6fcc75d2477d473511da"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ecefc106cd282cc26fba",
-      "title": "A mother battles Louisiana’s eviction maze to stay in her home – photo essay",
-      "overview": "Raven Celestine faced an eviction from her subsidized apartment after being accused of violating her lease – the Guardian followed her fight for justice Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:00:38+00:00",
-      "updated_at": "2026-12-17T13:00:38+00:00",
-      "article_ids": [
-        "6743a6b98fd35482f72a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-aa6b3827b12dabe4a5a8",
-      "title": "EXCLUSIVE: Trump HUD chief takes aim at federal funding restrictions on faith-based charities",
-      "overview": "EXCLUSIVE: A faith-based charity serving survivors of sex trafficking walked away from a $1 million federal grant opportunity rather than compromise its religious beliefs. Now, the Trump administration is moving to lift religious restrictions on federal funding. Housing and Urban Development Secretary Scott Turner is set to notify Congress Thursday that his department will stop enforcing federal grant restrictions he has determined violate the First Amendment, Fox News Digital has learned. \"The federal government has placed unconstitutional barriers in the way of religious groups that have fai",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:00:13+00:00",
-      "updated_at": "2026-12-17T13:00:13+00:00",
-      "article_ids": [
-        "21e1efa463a4abea6d07"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7b40c2120bc36c66ef18",
-      "title": "\"Ich foltere niemanden\": Armin Wolf über Verhör-Vorwürfe und \"Menschenfänger\" Haider und Kurz",
-      "overview": "Seine Rolle als \"ZiB 2\"-Moderator erfordere \"totale parteipolitische Neutralität und Objektivität\", sagt ORF-Anchor im Podcast bei Dirk Stermann",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-17T13:00:00+00:00",
-      "updated_at": "2026-12-17T13:00:00+00:00",
-      "article_ids": [
-        "44beb21d9781837ae760"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -77629,24 +77598,24 @@
   "markets": [],
   "status": {
     "state": "ok",
-    "attempted_at": "2026-12-21T23:05:19.968351+00:00",
-    "last_success_at": "2026-12-21T23:05:19.968351+00:00",
+    "attempted_at": "2026-12-22T03:57:44.443193+00:00",
+    "last_success_at": "2026-12-22T03:57:44.443193+00:00",
     "errors": [],
     "source_results": {
-      "bbc-world": "36 entries",
+      "bbc-world": "37 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
-      "bbc-business": "35 entries",
+      "bbc-business": "34 entries",
       "orf": "29 entries",
-      "standard": "144 entries",
+      "standard": "145 entries",
       "bbc-uk-politics": "45 entries",
-      "sky-uk-politics": "not modified",
+      "sky-uk-politics": "8 entries",
       "guardian-uk-politics": "21 entries",
       "telegraph": "27 entries",
       "express-uk-politics": "10 entries",
       "telegraph-uk-politics": "not modified",
-      "bbc-uk": "26 entries",
-      "independent-uk-politics": "6 entries",
+      "bbc-uk": "28 entries",
+      "independent-uk-politics": "4 entries",
       "financial-times": "9 entries"
     },
     "market_status": "Market price data not configured",
