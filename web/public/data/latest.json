@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-23T21:22:40.603096+00:00",
+  "generated_at": "2026-12-24T02:43:31.643560+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -214,6 +214,582 @@
     }
   ],
   "articles": [
+    {
+      "id": "e9972babfb417a1a5969",
+      "source_id": "bbc-uk-politics",
+      "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_campaign=rss&at_medium=RSS",
+      "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+      "published_at": "2026-12-24T01:50:32+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk-politics",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "d9819bef01ff2ef4cbd3",
+      "source_id": "bbc-world",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_campaign=rss&at_medium=RSS",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "published_at": "2026-12-24T01:46:12+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "cbd3a1cee5163f625345",
+      "source_id": "financial-times",
+      "title": "China’s year of the robot",
+      "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+      "summary": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
+      "published_at": "2026-12-24T01:00:07+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "deb4e259ad18213f2eab",
+      "source_id": "financial-times",
+      "title": "Tokyo’s dying nightlife",
+      "url": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
+      "summary": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
+      "published_at": "2026-12-24T01:00:07+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "0749c65ec0f1a7e173ff",
+      "source_id": "guardian-us",
+      "title": "Venezuelan man shot by ICE in Texas released from federal custody",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
+      "summary": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debate Federal authorities have released a Venezuelan man who was shot by an ICE agent during a September traffic stop in north Austin, Texas. “Wilber Rafael Garces Perez has finally been released and is free in time for Christmas,” his lawyer Kate Lincoln-Goldfinch wrote Wednesday on social media. “He is looking forward to being home and spending the holidays with his loved ones.” Continue reading...",
+      "published_at": "2026-12-24T00:56:48+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "Uwa Ede-Osifo",
+      "categories": [
+        "Texas",
+        "US immigration",
+        "US news",
+        "Trump administration",
+        "ICE (US Immigration and Customs Enforcement)",
+        "US politics"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "4dc12a77fb0d3553f26b",
+      "source_id": "bbc-uk",
+      "title": "The Papers: 'A fistful of memories and 'Have more babies'",
+      "url": "https://www.bbc.co.uk/news/articles/cm1jjr0825w9o?at_campaign=rss&at_medium=RSS",
+      "summary": "A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.",
+      "published_at": "2026-12-24T00:56:26+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "9f4e8558e28759c21b84",
+      "source_id": "bbc-world",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "published_at": "2026-12-24T00:39:29+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "3a0d10212f0535377f8d",
+      "source_id": "guardian-uk-politics",
+      "title": "Burnham puts homelessness pledge at heart of first Christmas message",
+      "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
+      "summary": "Prime minister reiterates promise to offer every rough sleeper in England a route off the streets by 25 December Andy Burnham has reiterated his promise to offer every rough sleeper in England a route off the streets in a Christmas message, delivered from a homelessness charity in east London. The prime minister highlighted his promise on homelessness, which he announced outside 10 Downing Street immediately after becoming prime minister, linking the issue to the nativity story. Continue reading...",
+      "published_at": "2026-12-24T00:01:46+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "Kiran Stacey Policy editor",
+      "categories": [
+        "Homelessness",
+        "Andy Burnham",
+        "Poverty",
+        "Society",
+        "Politics",
+        "England",
+        "UK news",
+        "Labour"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "420cf8481de4f2e93865",
+      "source_id": "independent-uk-politics",
+      "title": "Solving homelessness ‘gets to the heart of what Christmas is all about’, says Burnham in festive message",
+      "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-christmas-message-homelessness-b3107573.html",
+      "summary": "‘At the heart of the Christmas story is a family looking for somewhere to stay,’ says PM",
+      "published_at": "2026-12-24T00:01:00+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "Dan Haygarth",
+      "categories": [
+        "UK Politics",
+        "UK"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "a42b1b564f83bdead6fd",
+      "source_id": "bbc-uk",
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_campaign=rss&at_medium=RSS",
+      "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "published_at": "2026-12-24T00:00:08+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "b25efb73da4e2ac22139",
+      "source_id": "guardian-us",
+      "title": "Three people killed after warehouse under construction in Texas collapses",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
+      "summary": "Collapse happened near Laredo, on the border with Mexico, and three additional people were injured A warehouse under construction in Texas collapsed on Wednesday, killing three people and injuring three others, authorities said. The collapse happened near Laredo, on the border with Mexico, shortly before 11am, the Webb county sheriff’s office said in a news release. Continue reading...",
+      "published_at": "2026-12-23T23:56:22+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "Associated Press",
+      "categories": [
+        "US news",
+        "Texas"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "95a3821b1264959badd5",
+      "source_id": "bbc-world",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_campaign=rss&at_medium=RSS",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "published_at": "2026-12-23T23:54:02+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "73210c39d59a8606bfa7",
+      "source_id": "financial-times",
+      "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
+      "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
+      "summary": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
+      "published_at": "2026-12-23T23:40:38+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "2c5268513688ab0ab5fa",
+      "source_id": "financial-times",
+      "title": "US and China agree 6-month extension to trade truce",
+      "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+      "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
+      "published_at": "2026-12-23T23:07:50+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "d78b6b74da554270d653",
+      "source_id": "standard",
+      "title": "Standardrätsel H 11476",
+      "url": "https://www.derstandard.at/story/3000000355377/standardraetsel-h-11476?ref=rss",
+      "summary": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Quizkultur-Rätsel des STANDARD",
+      "published_at": "2026-12-23T23:01:00+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "574f442dda45a80e8d14",
+      "source_id": "bbc-world",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_campaign=rss&at_medium=RSS",
+      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "published_at": "2026-12-23T23:00:52+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "82653620e79ae66a02e7",
+      "source_id": "bbc-world",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_campaign=rss&at_medium=RSS",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "published_at": "2026-12-23T23:00:48+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "854f1a944ffe2228f3b9",
+      "source_id": "bbc-world",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_campaign=rss&at_medium=RSS",
+      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "published_at": "2026-12-23T22:54:43+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "7049890b8b3363cadf36",
+      "source_id": "fox-politics",
+      "title": "DOJ sues Rhode Island injection site over allegations it allows pregnant women to use heroin",
+      "url": "https://www.foxnews.com/politics/doj-sues-rhode-island-injection-site-allegations-allows-pregnant-women-use-heroin",
+      "summary": "The Department of Justice is fighting to shut down the nation's first state-sanctioned drug injection site in Rhode Island. According to a DOJ filing, a federal investigator called the Providence Overdose Prevention Center on Nov. 10 posing as a pregnant woman and asked a worker, \"I’m pregnant, can I bring drugs and use? The worker responded, \"Yes.\" The DOJ alleges the worker confirmed the woman could use heroin even if she were visibly pregnant, adding the center would rather have a pregnant person in a safe space. When pressed on whether heroin, fentanyl and crack cocaine were permitted insi",
+      "published_at": "2026-12-23T22:54:33+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "db68aab4-3cb7-55a7-b10d-928420eb5f78",
+        "fnc",
+        "Fox News",
+        "fox-news/politics",
+        "fox-news/politics/justice-department",
+        "fox-news/us/us-regions/northeast/rhode-island",
+        "fox-news/topic/opioid-crisis",
+        "fox-news/us/crime/drugs",
+        "fox-news/health",
+        "fox-news/politics/judiciary/state-and-local"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "7907e1e46fc7f9c2de1e",
+      "source_id": "guardian-us",
+      "title": "US and China agree to extend trade truce for another six months",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+      "summary": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in January 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire. The Busan agreement, first struck in October 2025 following a bilateral meeting between Donald Trump and Xi Jinping in South Korea, saw Washington and Beijing agree to keep the tariff rate low and ease export restrictions, such as on China’s rare earth products. Continue reading...",
+      "published_at": "2026-12-23T22:48:12+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "Léonie Chao-Fong",
+      "categories": [
+        "Trump administration",
+        "China",
+        "International trade",
+        "Trump tariffs",
+        "US politics",
+        "US news",
+        "Business",
+        "World news",
+        "Donald Trump"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "ec356b518f801bd79686",
+      "source_id": "standard",
+      "title": "Afghanistan flog Luftangriffe auf angebliches IS-Ziel in Pakistan",
+      "url": "https://www.derstandard.at/story/3000000355840/afghanistan-flog-luftangriffe-auf-angebliches-is-ziel-in-pakistan?ref=rss",
+      "summary": "Die Anlage in Nord-Waziristan wurde laut Taliban vom pakistanischen Geheimdienst und Kämpfern des \"Islamsichen Staates\" genutzt",
+      "published_at": "2026-12-23T22:28:52+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "057b7501c8f7c55809b4",
+      "source_id": "guardian-us",
+      "title": "Ohio governor calls for sweeping changes to child protection services",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
+      "summary": "Move follows review of case of family of 16 siblings rescued from apparent extended captivity under squalid conditions Governor Mike DeWine recommended sweeping changes to Ohio’s child protective system on Wednesday after a review found that three counties fielded more than a dozen child welfare complaints about a family of 16 siblings rescued from apparent extended captivity under squalid conditions. The report issued by the department of children and youth was extensively redacted to shield personal information on individual children, but DeWine said it found that state screening, assessment",
+      "published_at": "2026-12-23T22:23:20+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "Associated Press",
+      "categories": [
+        "Ohio",
+        "US news",
+        "Children"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "833502dc30469589890e",
+      "source_id": "standard",
+      "title": "US-Bundesrichter durchkreuzt Pläne zur Abschiebung von Somaliern",
+      "url": "https://www.derstandard.at/story/3000000355839/us-bundesrichter-durchkreuzt-pl228ne-zur-abschiebung-von-somaliern?ref=rss",
+      "summary": "Somalische Flüchtlinge ohne dauerhaften Aufenthalt dürfen bis 8. Jänner nicht abgeschoben werden",
+      "published_at": "2026-12-23T22:15:01+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "c46b1abf9e3d649ad8b1",
+      "source_id": "fox-politics",
+      "title": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
+      "url": "https://www.foxnews.com/politics/trump-blocks-newsoms-green-agenda-climate-tax-californias-gas-price-battle-continues",
+      "summary": "FIRST ON FOX: President Donald Trump signed two resolutions into law Wednesday, striking down California’s green energy climate mandates championed by Democratic Gov. Gavin Newsom, according to the bills' sponsor. Republicans say the laws could spare U.S. businesses and consumers an estimated $4.8 billion in regulatory compliance costs. The measures target California Air Resources Board (CARB) regulations governing commercial harbor craft and vessels docked at the state's ports, which Republicans criticize as costly environmental mandates. The signing, which the White House confirmed to Fox Ne",
+      "published_at": "2026-12-23T22:11:54+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "a29c546b-dab5-5e3d-9e1f-b5eff18cb9cc",
+        "fnc",
+        "Fox News",
+        "fox-news/politics",
+        "fox-news/politics/regulation",
+        "fox-news/us/us-regions/west/california",
+        "fox-news/environment",
+        "fox-news/us/congress",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "5d66a86abec01860cc1a",
+      "source_id": "bbc-uk",
+      "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_campaign=rss&at_medium=RSS",
+      "summary": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
+      "published_at": "2026-12-23T22:00:01+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "8427cbebc4dc1c85043c",
+      "source_id": "standard",
+      "title": "17-Jähriger fuhr in Deutschland 150 Kilometer auf Zugkupplung mit",
+      "url": "https://www.derstandard.at/story/3000000355838/17-j228hriger-f228hrt-in-deutschland-150-kilometer-auf-zug-kupplung-mit?ref=rss",
+      "summary": "Gegen den Jugendlichen wird nun wegen Erschleichen von Leistungen und Verstoß gegen das Waffengesetz ermittelt. Er hatte ein Taschenmesser dabei",
+      "published_at": "2026-12-23T21:47:57+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "3929b2f6cffc4fab981d",
+      "source_id": "guardian-us",
+      "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+      "summary": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded Millions of Californians are bracing for a major high tide event over the holiday weekend, with the potential for severe flooding in coastal areas. The so-called “king tides” are due to arrive just as a cold snap sweeps across the region, bringing some of the coldest temperatures San Francisco has ever recorded. Incoming rain, forecast to begin in the Bay Area starting on Christmas Eve, could also exacerbate flooding. Continue reading...",
+      "published_at": "2026-12-23T21:46:48+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "Cecilia Nowell",
+      "categories": [
+        "California",
+        "San Francisco",
+        "Extreme weather",
+        "West Coast",
+        "Environment",
+        "Oceans",
+        "US news"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "21684ce9d000b78bd509",
+      "source_id": "orf",
+      "title": "USA und China einigen sich auf Verlängerung von Handelspakt",
+      "url": "https://orf.at/stories/3451914/",
+      "summary": "",
+      "published_at": "2026-12-23T21:45:24+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Wirtschaft"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "9788aef7b14747cbaa1e",
+      "source_id": "orf",
+      "title": "Brasilien: Anschläge um Lulas Amtseinführung geplant",
+      "url": "https://orf.at/stories/3451913/",
+      "summary": "",
+      "published_at": "2026-12-23T21:42:51+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "f92fd745e003efcd771e",
+      "source_id": "orf",
+      "title": "USA: Richter setzt Abschiebung von Somaliern aus",
+      "url": "https://orf.at/stories/3451911/",
+      "summary": "",
+      "published_at": "2026-12-23T21:38:59+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "8ba6d144c6dd15f45fde",
+      "source_id": "orf",
+      "title": "F: Festnahme nach Cyberangriff auf Journalistendatenbank",
+      "url": "https://orf.at/stories/3451910/",
+      "summary": "",
+      "published_at": "2026-12-23T21:36:36+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Chronik"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "d59366d33e2b7b7aa78c",
+      "source_id": "guardian-us",
+      "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
+      "summary": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with Trump More than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from receiving treatment at hospitals in East Jerusalem and the occupied West Bank. Their letter, led by Senator Peter Welch and seen exclusively by the Guardian, confronts Eisenkot less than two weeks into the job with a ban inherited from Benjamin Netanyahu, and presses him to break with it publicly. It had been delivered a day after Eisenkot met Do",
+      "published_at": "2026-12-23T21:29:06+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "Joseph Gedeon in Washington",
+      "categories": [
+        "Democrats",
+        "Gadi Eisenkot",
+        "US foreign policy",
+        "Gaza",
+        "Israel",
+        "US news"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "ee3f248c3c71f7ec801d",
+      "source_id": "standard",
+      "title": "Zehnjähriger in Tirol von Skifahrer übersehen und gerammt",
+      "url": "https://www.derstandard.at/story/3000000355837/zehnj228hriger-in-tirol-bei-ski-crash-verletzt?ref=rss",
+      "summary": "Der 41-Jährige hatte bei einem Sprung den Buben übersehen. Dieser wurde ins Krankenhaus Hall eingeliefert",
+      "published_at": "2026-12-23T21:28:06+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
     {
       "id": "51b7817f84b6ad8172ce",
       "source_id": "standard",
@@ -434,6 +1010,21 @@
       ],
       "language": "de",
       "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "696a2ec735e8d6121c30",
+      "source_id": "bbc-world",
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_campaign=rss&at_medium=RSS",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "published_at": "2026-12-23T19:55:03+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
       "category": "World"
     },
     {
@@ -4927,6 +5518,21 @@
       "summary": "Armin Papperger bought more shares in 2026 even as the defence group suffered a series of setbacks",
       "published_at": "2026-12-23T05:00:04+00:00",
       "fetched_at": "2026-12-23T07:20:52.577436+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "a7e7803850e68a33948f",
+      "source_id": "financial-times",
+      "title": "Why it takes 36 months to build a Patriot interceptor",
+      "url": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1",
+      "summary": "Lockheed is ‘on a war footing’ to boost missile supplies after Iran war depletes stocks",
+      "published_at": "2026-12-23T05:00:04+00:00",
+      "fetched_at": "2026-12-24T02:43:31.643560+00:00",
       "date_estimated": false,
       "author": "financial-times",
       "categories": [],
@@ -25638,587 +26244,1149 @@
       "language": "en",
       "country": "US",
       "category": "Politics"
-    },
-    {
-      "id": "2fa55efe0ec091c85f56",
-      "source_id": "standard",
-      "title": "2500 Kilometer die Donau runter: „Aufgeben ist keine Option“",
-      "url": "https://www.derstandard.at/story/3000000354710/2500-kilometer-die-donau-runter-aufgeben-ist-keine-option?ref=rss",
-      "summary": "Der Mensch kann auf vielen Wegen seine Mobilitätsbedürfnisse ausleben. Schwimmen, paddeln, segeln: Christof Spratter wollte zum 50er das Schwarze Meer sehen",
-      "published_at": "2026-12-19T10:00:27+00:00",
-      "fetched_at": "2026-12-19T15:29:35.486339+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "457e455af7ec22f5f2fb",
-      "source_id": "standard",
-      "title": "Welche Lieder machen euch glücklich?",
-      "url": "https://www.derstandard.at/story/3000000354224/welche-lieder-machen-euch-gluecklich?ref=rss",
-      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
-      "published_at": "2026-12-19T10:00:00+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "fc11b2ccc260df31f57b",
-      "source_id": "standard",
-      "title": "„Nur Ja heißt Ja“: Sporrer hat Entwurf für neues Sexualstrafrecht fertig",
-      "url": "https://www.derstandard.at/story/3000000355130/nur-ja-heisst-ja-sporrer-hat-entwurf-fuer-neues-sexualstrafrecht-fertig?ref=rss",
-      "summary": "Justizministerin Anna Sporrer will das Gesetzespaket in Kürze in Begutachtung schicken. Bei der elektronischen Überwachung von Gefährdern besteht noch Klärungsbedarf",
-      "published_at": "2026-12-19T09:57:53+00:00",
-      "fetched_at": "2026-12-19T15:29:35.486339+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "ab7c089a3f4d6ed5e1e5",
-      "source_id": "standard",
-      "title": "Debatte um Kostüm: China sagt Premiere von neuem \"Dune\"-Film ab",
-      "url": "https://www.derstandard.at/story/3000000355133/kost252m-debatte-china-sagt-premiere-von-neuem-dune-film-ab?ref=rss",
-      "summary": "Hauptdarsteller Timothée Chalamet trägt ein vom Dalai Lama inspiriertes Kostüm – Absage aber ohne offiziellen Grund",
-      "published_at": "2026-12-19T09:56:27+00:00",
-      "fetched_at": "2026-12-19T15:29:35.486339+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "f8ac7ca9a5ee94a70ecf",
-      "source_id": "standard",
-      "title": "Entwarnung nach Brand in Rüstungsbetrieb nahe Straßburg",
-      "url": "https://www.derstandard.at/story/3000000355132/einwohner-von-des-franzoesischen-molsheim-wegen-brand-in-ruestungsbetrieb-zu-quarantaene-aufgerufen?ref=rss",
-      "summary": "In einer Fabrik des französischen Rüstungs- und Luftfahrtherstellers Safran im Elsass ist ein Feuer ausgebrochen. Es gibt drei Verletzte",
-      "published_at": "2026-12-19T09:53:04+00:00",
-      "fetched_at": "2026-12-20T01:58:54.895614+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "fd522281923bc30cf4bf",
-      "source_id": "standard",
-      "title": "Steu/Kindl gewinnen beim Rodel-Weltcup in Yanqing nach Tausendstelkrimi",
-      "url": "https://www.derstandard.at/story/3000000355129/steukindl-gewinnen-beim-rodel-weltcup-in-yanqing-nach-tausendstelkrimi?ref=rss",
-      "summary": "Das Duo feierte den siebenten gemeinsamen Sieg. Müller/Frauscher und Gatt/Schöpf auf den Plätzen drei und vier",
-      "published_at": "2026-12-19T09:44:45+00:00",
-      "fetched_at": "2026-12-19T15:29:35.486339+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "3911f30b11489eddf5b6",
-      "source_id": "bbc-uk",
-      "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
-      "url": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_campaign=rss&at_medium=RSS",
-      "summary": "It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.",
-      "published_at": "2026-12-19T09:38:37+00:00",
-      "fetched_at": "2026-12-19T15:29:35.486339+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "e5e40f1cb47da21e86ed",
-      "source_id": "orf",
-      "title": "Insiderwette auf Maduro-Sturz: US-Elitesoldat verurteilt",
-      "url": "https://orf.at/stories/3451490/",
-      "summary": "",
-      "published_at": "2026-12-19T09:26:08+00:00",
-      "fetched_at": "2026-12-19T15:29:35.486339+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "2220226a939c6d1e4711",
-      "source_id": "standard",
-      "title": "Einfach Danke sagen: Neue Bücher über Höflichkeit und die Kraft des Denkens",
-      "url": "https://www.derstandard.at/story/3000000354319/einfach-danke-sagen-neue-buecher-ueber-hoeflichkeit-und-die-kraft-des-denkens?ref=rss",
-      "summary": "In vier neuen Büchern wird unterschiedlich nachgedacht, was es mit unseren Werten, Tugenden und Ethik auf sich hat. Gerade recht zur Weihnachtszeit!",
-      "published_at": "2026-12-19T09:26:00+00:00",
-      "fetched_at": "2026-12-19T15:29:35.486339+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "aa0c88fe4cc696b1d02f",
-      "source_id": "orf",
-      "title": "Debatte über Kostüm: China-Premiere von „Dune“ abgesagt",
-      "url": "https://orf.at/stories/3451489/",
-      "summary": "",
-      "published_at": "2026-12-19T09:17:36+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Kultur"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "3adff17ca80253678b48",
-      "source_id": "standard",
-      "title": "Der Streit um die Reform des britischen Oberhauses hat begonnen",
-      "url": "https://www.derstandard.at/story/3000000355077/der-streit-um-die-reform-des-britischen-oberhauses-hat-begonnen?ref=rss",
-      "summary": "Auch König Charles schaltete sich in Debatte ein, was prompt zu verfassungsrechtlichen Bedenken führte",
-      "published_at": "2026-12-19T09:13:26+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "26beb24d8b1d7ac60112",
-      "source_id": "standard",
-      "title": "Vancouver Whitecaps gewinnen mit Thomas Müller erstmals Titel in der Major League Soccer",
-      "url": "https://www.derstandard.at/story/3000000355127/vancouver-whitecaps-gewinnen-mit-thomas-mueller-erstmals-titel-in-der-major-league-soccer?ref=rss",
-      "summary": "Das kanadische Team setzte sich im Finale im heimischen BC Place vor Whitecaps-Rekordkulisse von 54.260 Zuschauern gegen New England Revolution knapp durch",
-      "published_at": "2026-12-19T09:09:24+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "4c4d263d1510aef8156a",
-      "source_id": "standard",
-      "title": "Staatsschutz hält Messenger-Überwachung weiterhin für alternativlos",
-      "url": "https://www.derstandard.at/story/3000000355126/messenger-220berwachung-dsn-sieht-keine-alternative?ref=rss",
-      "summary": "Nach dem Richterspruch des VfGH arbeitet die DSN bereits an einer Nachfolgeregelung",
-      "published_at": "2026-12-19T09:08:29+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "6a14f625523da9e98919",
-      "source_id": "standard",
-      "title": "Die Latschenkiefer ist Österreichs Baum des Jahres 2027",
-      "url": "https://www.derstandard.at/story/3000000355128/die-latschenkiefer-ist-214sterreichs-baum-des-jahres-2027?ref=rss",
-      "summary": "Die robuste Gebirgsbaumart prägt Österreichs Alpenraum, Minister Totschnig lobte bei der Kür ihre Widerstandsfähigkeit",
-      "published_at": "2026-12-19T09:06:11+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "5ab0e15d7b6f7efe1241",
-      "source_id": "standard",
-      "title": "Wie 3D-Druck den Betonbau revolutionieren könnte",
-      "url": "https://www.derstandard.at/story/3000000353541/wie-3d-druck-den-betonbau-revolutionieren-koennte?ref=rss",
-      "summary": "Weniger Material, weniger CO₂: Forscherin Nina Sam untersucht, wie sich mit 3D-gedrucktem Beton ressourcenschonender bauen lässt",
-      "published_at": "2026-12-19T09:05:00+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "99f6a0356f5ba003039a",
-      "source_id": "standard",
-      "title": "Wo man in Wien richtig guten Panettone bekommt",
-      "url": "https://www.derstandard.at/story/3000000354245/wo-man-in-wien-richtig-guten-panettone-bekommt?ref=rss",
-      "summary": "Wir haben uns in Wien umgeschaut",
-      "published_at": "2026-12-19T09:03:00+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "990d42d3a59035483212",
-      "source_id": "fox-politics",
-      "title": "WATCH: Inside ICE’s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
-      "url": "https://www.foxnews.com/politics/watch-inside-ice-hunt-criminal-illegal-aliens-agents-bust-child-predator-freed-dc-suburb",
-      "summary": "EXCLUSIVE: Immigration and Customs Enforcement (ICE) agents took Fox News Digital inside an operation to arrest a criminal illegal alien who was released from jail by officials in a blue Washington, D.C. suburb. While larger busts and round-ups splashed headlines in the year after President Donald Trump retook office, operations like the one on Friday continue to advance the White House's agenda to remove all those in the U.S. illegally — with a specific focus on those who have broken laws while on U.S. soil. Neri Elizio Gonzalez-Ordonez, a 38-year-old previously deported Guatemalan national, ",
-      "published_at": "2026-12-19T09:00:58+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "5a3e1ef7-2eef-5a04-8997-06c3a3ce2459",
-        "fnc",
-        "Fox News",
-        "fox-news/politics",
-        "fox-news/us/immigration",
-        "fox-news/us/immigration/deportation",
-        "fox-news/us/us-regions/southeast/virginia",
-        "fox-news/us/immigration/migrant-crime",
-        "fox-news/us/immigration/illegal-immigrants",
-        "fox-news/politics/executive/homeland-security"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "a662bddbb161fea9af9f",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham just handed us a big Christmas gift - and he expects YOU to pay for it",
-      "url": "https://www.express.co.uk/news/politics/2275468/andy-burnham-just-handed-big-christmas-gift-expects-you-to-pay",
-      "summary": "The PM has unveiled his Christmas gift to the nation. The bill comes later.",
-      "published_at": "2026-12-19T09:00:00+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "Harvey Jones",
-      "categories": [
-        "Politics",
-        "Labour Party",
-        "Taxes",
-        "Economy",
-        "Andy Burnham",
-        "Labour",
-        "economic growth",
-        "tax and spending"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "463c20fb55005ad3cf43",
-      "source_id": "orf",
-      "title": "Messengerüberwachung für DSN ohne Alternative",
-      "url": "https://orf.at/stories/3451484/",
-      "summary": "",
-      "published_at": "2026-12-19T08:59:43+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Inland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "b999b292cb845cfa31fb",
-      "source_id": "standard",
-      "title": "US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors",
-      "url": "https://www.derstandard.at/story/3000000355125/us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors?ref=rss",
-      "summary": "Um die erwartete Nachfrage zu bedienen, soll die Produktion im oberösterreichischen Steyr im kommenden Jahr von zuletzt rund 1200 auf etwa 3000 Motoren hochgefahren werden",
-      "published_at": "2026-12-19T08:58:45+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "e86761cc9d8c26d9b2ff",
-      "source_id": "standard",
-      "title": "Weitere Schlauchboote aus Libyen erreichen nach Bootsunglück vom Vortag Lampedusa",
-      "url": "https://www.derstandard.at/story/3000000355124/nach-bootsungl252ck-vor-lampedusa-weitere-ank252nfte-auf-der-insel?ref=rss",
-      "summary": "Innenminister Matteo Piantedosi reiste zur weiteren politischen Abstimmung nach Lampedusa. In der dortigen Erstaufnahmeeinrichtung halten sich derzeit 315 Migranten auf",
-      "published_at": "2026-12-19T08:54:10+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "3601627051b7581e487f",
-      "source_id": "standard",
-      "title": "Oklahoma nutzt nach Posse um Trump-Veto neues Epstein-Gesetz und klagt Justizministerium",
-      "url": "https://www.derstandard.at/story/3000000355121/oklahoma-nutzt-nach-posse-um-trump-veto-neues-epstein-gesetz-und-klagt-justizministerium?ref=rss",
-      "summary": "Der Bundesstaat argumentiert mit bisher nicht geklärten Verbrechen gegen Frauen aus Oklahoma. Trump sagt nach der Niederlage rund um sein Veto, er sei \"beliebter als je zuvor\"",
-      "published_at": "2026-12-19T08:32:04+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "55b0e343db9d12d78093",
-      "source_id": "standard",
-      "title": "Pöltl verletzt sich bei Sieg Torontos gegen Golden State",
-      "url": "https://www.derstandard.at/story/3000000355123/poeltl-verletzt-sich-bei-sieg-torontos-gegen-golden-state?ref=rss",
-      "summary": "Für den Center war die Partie damit bereits zur Halbzeit zu Ende. Bis dahin hatte er acht Punkte und fünf Rebounds erzielt",
-      "published_at": "2026-12-19T08:28:16+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "db69aaa3c63a0dc88ba5",
-      "source_id": "standard",
-      "title": "80-jähriger Kärntner drehte auf A2 um und fuhr in Tunnel",
-      "url": "https://www.derstandard.at/story/3000000355122/80-j228hriger-k228rntner-drehte-auf-a2-um-und-fuhr-in-tunnel?ref=rss",
-      "summary": "Die Röhre wurde automatisch gesperrt, der Pkw-Lenker stoppte dann vor einer roter Ampel, zu einem Unfall kam es nicht. Der Mann hatte offenbar die Orientierung verloren",
-      "published_at": "2026-12-19T08:24:22+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "7bc9963174b17cc79c0d",
-      "source_id": "bbc-uk",
-      "title": "Church gave 'cult' priest licence to abuse, says victim",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o?at_campaign=rss&at_medium=RSS",
-      "summary": "Women who were part of the Nine O'Clock Service \"cult\" say Chris Brain could have been stopped sooner.",
-      "published_at": "2026-12-19T08:24:04+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "1dbda7d31e945ed83e82",
-      "source_id": "standard",
-      "title": "Freiheitsentzug in Kinder-WGs: Justizministerium drückt weiter aufs Tempo",
-      "url": "https://www.derstandard.at/story/3000000354996/freiheitsentzug-in-kinder-wgs-justizministerium-drueckt-weiter-aufs-tempo?ref=rss",
-      "summary": "Die geplante Regelung, um \"Systemsprenger\" mit krimineller Vorgeschichte festzuhalten, sei auch auf andere Kinder anwendbar, fürchten Kritiker. Das Ministerium verweist auf das kommende Begutachtungsverfahren",
-      "published_at": "2026-12-19T08:21:09+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "dac10ba414856f94630a",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham and King Charles's strain is 'not the first time' - 'more choppy waters'",
-      "url": "https://www.express.co.uk/news/politics/2275510/andy-burnham-king-charless-strain",
-      "summary": "A royal expert claims that there could be more clashes between Buckingham Palace and No. 10 on the way.",
-      "published_at": "2026-12-19T08:19:00+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "Holly Kintuka",
-      "categories": [
-        "Politics",
-        "King Charles III",
-        "House of Lords",
-        "Buckingham Palace",
-        "Andy Burnham",
-        "King Charles",
-        "House of Lords reform",
-        "Buckingham Palace and Government relations",
-        "house of lords changes",
-        "andy burnham charles"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "4ad1933d0dc5ecaa3f1c",
-      "source_id": "bbc-world",
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_campaign=rss&at_medium=RSS",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "published_at": "2026-12-19T08:04:25+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "7a5d5f681c76263fe0da",
-      "source_id": "guardian-us",
-      "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/19/angry-bird-wounded-bear-trump-putin-world-war",
-      "summary": "Two thin-skinned autocrats, both increasingly unpredictable. It’s a recipe for a chaotic world where any misstep could mean global war Not so much a lame duck as an angry bird. The British ambassador to Washington’s candid assessment of Donald Trump, revealed in a leaked cable home, is in some ways grimly amusing: a portrait of a man flapping and squawking as power drains away from him, still constitutionally incapable of hearing the message midterm voters tried to send him. Yet the consequences are far from funny. The president’s inner circle seek to double down rather than back down, Christi",
-      "published_at": "2026-12-19T08:00:32+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "Gaby Hinsliff",
-      "categories": [
-        "Donald Trump",
-        "Vladimir Putin",
-        "Nato",
-        "Europe",
-        "Ukraine",
-        "Russia",
-        "Andy Burnham"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "9ae1006da09e1ad7ba2e",
-      "source_id": "guardian-uk-politics",
-      "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
-      "summary": "Prime minister Andy Burnham has a large Commons majority but his plans to establish a British senate face political and constitutional hurdles Can a British prime minister actually just abolish the 700-year-old House of Lords? Andy Burnham said he’s ready to “run through treacle” to make sure this happens. But Burnham needs parliament to pass a law and his proposal has already sparked a rare and extraordinary intervention from King Charles, with Buckingham Palace publicly weighing in on it. The palace is asking how the changes would work and how the Lords’ expertise and scrutiny would be prote",
-      "published_at": "2026-12-19T08:00:30+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "Aletha Adu Political correspondent",
-      "categories": [
-        "UK news",
-        "House of Lords",
-        "Andy Burnham",
-        "Labour",
-        "Politics",
-        "King Charles III",
-        "Monarchy"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "c44ee018dcf107140052",
-      "source_id": "standard",
-      "title": "Hitze, Dürre, Tote: Das heurige Jahr war extrem. Wie reagiert die Politik?",
-      "url": "https://www.derstandard.at/story/3000000354993/hitze-duerre-tote-das-heurige-jahr-war-extrem-wie-reagiert-die-politik?ref=rss",
-      "summary": "Die Klimakrise kostet Menschenleben und Geld. Kein Jahr hat das klarer gemacht als 2026. Trotzdem führen jene Parteien die Umfragen an, die die Klimapolitik blockieren",
-      "published_at": "2026-12-19T08:00:00+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "b68ef46b2384efb30b89",
-      "source_id": "standard",
-      "title": "Das sind die zehn besten Weine des Jahres",
-      "url": "https://www.derstandard.at/story/3000000354719/das-sind-die-zehn-besten-weine-des-jahres?ref=rss",
-      "summary": "Weinexperte Robert Stark hat für uns seine persönlich interessantesten Weinkreationen aus ganz Europa zusammengesucht",
-      "published_at": "2026-12-19T08:00:00+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "9ba40a2d26ff3a658d9d",
-      "source_id": "standard",
-      "title": "Eure Geschichten vom Segeln!",
-      "url": "https://www.derstandard.at/story/3000000354016/eure-geschichten-vom-segeln?ref=rss",
-      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
-      "published_at": "2026-12-19T08:00:00+00:00",
-      "fetched_at": "2026-12-21T05:51:28.602569+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "978fb667acf8cb695ebe",
-      "source_id": "standard",
-      "title": "Trinkgeldvorschläge bei Kartenzahlungen in Deutschland unbeliebt",
-      "url": "https://www.derstandard.at/story/3000000355120/trinkgeld-vorschl228ge-bei-kartenzahlungen-unbeliebt?ref=rss",
-      "summary": "Laut einer Umfrage von YouGov gibt jeder Vierte wegen der Funktion weniger Trinkgeld. Rund neun Prozent der Befragten geben üblicherweise kein Trinkgeld",
-      "published_at": "2026-12-19T07:58:15+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "1af9788de20a548ae42b",
-      "source_id": "standard",
-      "title": "Regierung: Neustart im Kleinen gegen die Unzufriedenheit",
-      "url": "https://www.derstandard.at/story/3000000355038/regierung-neustart-im-kleinen-gegen-die-unzufriedenheit?ref=rss",
-      "summary": "Die Regierung braucht ein Betriebssystem für die zweite Halbzeit. Energiepreise, Standort und Arbeitsplätze im Fokus.",
-      "published_at": "2026-12-19T07:53:46+00:00",
-      "fetched_at": "2026-12-19T09:23:46.473320+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
     }
   ],
   "stories": [
+    {
+      "id": "story-4ff8cecbc8d1105e2186",
+      "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "overview": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T01:50:32+00:00",
+      "updated_at": "2026-12-24T01:50:32+00:00",
+      "article_ids": [
+        "e9972babfb417a1a5969"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5bf320f165e4507cde55",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "overview": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T01:46:12+00:00",
+      "updated_at": "2026-12-24T01:46:12+00:00",
+      "article_ids": [
+        "d9819bef01ff2ef4cbd3"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-d8744097f5da09224b7b",
+      "title": "China’s year of the robot",
+      "overview": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T01:00:07+00:00",
+      "updated_at": "2026-12-24T01:00:07+00:00",
+      "article_ids": [
+        "cbd3a1cee5163f625345"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a16d6defb07af35a4358",
+      "title": "Tokyo’s dying nightlife",
+      "overview": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T01:00:07+00:00",
+      "updated_at": "2026-12-24T01:00:07+00:00",
+      "article_ids": [
+        "deb4e259ad18213f2eab"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [
+        {
+          "category": "Rates and inflation",
+          "sector": "Broad market",
+          "symbols": [
+            "SPY"
+          ],
+          "mechanism": "Interest rates and inflation affect financing costs, discount rates and spending.",
+          "positive": "Lower borrowing costs may support investment and demand.",
+          "negative": "Persistent inflation or tighter policy may increase financing pressure.",
+          "horizon": "Weeks to months; timing uncertain",
+          "uncertainty": "Magnitude, policy details, timing and existing market expectations are uncertain. Scenarios may not materialise.",
+          "article_ids": [
+            "deb4e259ad18213f2eab"
+          ],
+          "matches": {
+            "SPY": "Available reporting mentions “inflation”; this links to the configured Broad market exposure, not proof of a price effect."
+          }
+        }
+      ],
+      "ai": null
+    },
+    {
+      "id": "story-83a72ac9269fc1e1a1c4",
+      "title": "Venezuelan man shot by ICE in Texas released from federal custody",
+      "overview": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debate Federal authorities have released a Venezuelan man who was shot by an ICE agent during a September traffic stop in north Austin, Texas. “Wilber Rafael Garces Perez has finally been released and is free in time for Christmas,” his lawyer Kate Lincoln-Goldfinch wrote Wednesday on social media. “He is looking forward to being home and spending the holidays with his loved ones.” Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T00:56:48+00:00",
+      "updated_at": "2026-12-24T00:56:48+00:00",
+      "article_ids": [
+        "0749c65ec0f1a7e173ff"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e2d92428adc4d74dedf5",
+      "title": "The Papers: 'A fistful of memories and 'Have more babies'",
+      "overview": "A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T00:56:26+00:00",
+      "updated_at": "2026-12-24T00:56:26+00:00",
+      "article_ids": [
+        "4dc12a77fb0d3553f26b"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9aec6cab1fc376cfd738",
+      "title": "US and China agree to extend trade truce for another six months",
+      "overview": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in January 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire. The Busan agreement, first struck in October 2025 following a bilateral meeting between Donald Trump and Xi Jinping in South Korea, saw Washington and Beijing agree to keep the tariff rate low and ease export restrictions, such as on China’s rare earth products. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T22:48:12+00:00",
+      "updated_at": "2026-12-24T00:39:29+00:00",
+      "article_ids": [
+        "7907e1e46fc7f9c2de1e",
+        "2c5268513688ab0ab5fa",
+        "9f4e8558e28759c21b84"
+      ],
+      "publisher_count": 3,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 2
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 2
+      },
+      "category": "Politics",
+      "countries": [
+        "UK",
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [
+        "agree",
+        "china",
+        "extend",
+        "months",
+        "six",
+        "trade",
+        "truce"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [
+        {
+          "category": "Trade policy",
+          "sector": "Trade-sensitive sectors",
+          "symbols": [],
+          "mechanism": "Import duties can change input costs, consumer prices and competitive conditions.",
+          "positive": "Protected domestic suppliers may face less import competition.",
+          "negative": "Importers may face higher costs and weaker demand.",
+          "horizon": "Weeks to months; timing uncertain",
+          "uncertainty": "Magnitude, policy details, timing and existing market expectations are uncertain. Scenarios may not materialise.",
+          "article_ids": [
+            "7907e1e46fc7f9c2de1e"
+          ],
+          "matches": {}
+        }
+      ],
+      "ai": null
+    },
+    {
+      "id": "story-1abeff87b4c2ae70fa94",
+      "title": "Solving homelessness ‘gets to the heart of what Christmas is all about’, says Burnham in festive message",
+      "overview": "‘At the heart of the Christmas story is a family looking for somewhere to stay,’ says PM",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T00:01:00+00:00",
+      "updated_at": "2026-12-24T00:01:46+00:00",
+      "article_ids": [
+        "420cf8481de4f2e93865",
+        "3a0d10212f0535377f8d"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [
+        "burnham",
+        "christmas",
+        "heart",
+        "homelessness",
+        "message"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b5c14e9c48d5f6abed72",
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "overview": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T00:00:08+00:00",
+      "updated_at": "2026-12-24T00:00:08+00:00",
+      "article_ids": [
+        "a42b1b564f83bdead6fd"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c3cae80b28f402924aab",
+      "title": "Three people killed after warehouse under construction in Texas collapses",
+      "overview": "Collapse happened near Laredo, on the border with Mexico, and three additional people were injured A warehouse under construction in Texas collapsed on Wednesday, killing three people and injuring three others, authorities said. The collapse happened near Laredo, on the border with Mexico, shortly before 11am, the Webb county sheriff’s office said in a news release. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T23:56:22+00:00",
+      "updated_at": "2026-12-23T23:56:22+00:00",
+      "article_ids": [
+        "b25efb73da4e2ac22139"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a59d49efd7cf8d7846fe",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+      "overview": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite in October over suspected unauthorised drone use. The restrictions had sparked a dispute involving Ukrainian president ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T19:28:27+00:00",
+      "updated_at": "2026-12-23T23:54:02+00:00",
+      "article_ids": [
+        "3bbccb90d12761bc87cf",
+        "95a3821b1264959badd5"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK",
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [
+        "drone",
+        "spacex",
+        "starlink",
+        "ukraine",
+        "use"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-baf6b055cb8386367238",
+      "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
+      "overview": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T23:40:38+00:00",
+      "updated_at": "2026-12-23T23:40:38+00:00",
+      "article_ids": [
+        "73210c39d59a8606bfa7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-498feaf7d9d5382eac69",
+      "title": "Standardrätsel H 11476",
+      "overview": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Quizkultur-Rätsel des STANDARD",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T23:01:00+00:00",
+      "updated_at": "2026-12-23T23:01:00+00:00",
+      "article_ids": [
+        "d78b6b74da554270d653"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-8a4f14acaf2deec67419",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "overview": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T23:00:52+00:00",
+      "updated_at": "2026-12-23T23:00:52+00:00",
+      "article_ids": [
+        "574f442dda45a80e8d14"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-be43616e228c6c0ef4b9",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "overview": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T23:00:48+00:00",
+      "updated_at": "2026-12-23T23:00:48+00:00",
+      "article_ids": [
+        "82653620e79ae66a02e7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9ef67cca89851642d619",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "overview": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T22:54:43+00:00",
+      "updated_at": "2026-12-23T22:54:43+00:00",
+      "article_ids": [
+        "854f1a944ffe2228f3b9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c1dbd5f57b33d8078d25",
+      "title": "DOJ sues Rhode Island injection site over allegations it allows pregnant women to use heroin",
+      "overview": "The Department of Justice is fighting to shut down the nation's first state-sanctioned drug injection site in Rhode Island. According to a DOJ filing, a federal investigator called the Providence Overdose Prevention Center on Nov. 10 posing as a pregnant woman and asked a worker, \"I’m pregnant, can I bring drugs and use? The worker responded, \"Yes.\" The DOJ alleges the worker confirmed the woman could use heroin even if she were visibly pregnant, adding the center would rather have a pregnant person in a safe space. When pressed on whether heroin, fentanyl and crack cocaine were permitted insi",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T22:54:33+00:00",
+      "updated_at": "2026-12-23T22:54:33+00:00",
+      "article_ids": [
+        "7049890b8b3363cadf36"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-ab94c9697bd5795a40ce",
+      "title": "Afghanistan flog Luftangriffe auf angebliches IS-Ziel in Pakistan",
+      "overview": "Die Anlage in Nord-Waziristan wurde laut Taliban vom pakistanischen Geheimdienst und Kämpfern des \"Islamsichen Staates\" genutzt",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T22:28:52+00:00",
+      "updated_at": "2026-12-23T22:28:52+00:00",
+      "article_ids": [
+        "ec356b518f801bd79686"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-d4054e3a33b1fd7dd71e",
+      "title": "Ohio governor calls for sweeping changes to child protection services",
+      "overview": "Move follows review of case of family of 16 siblings rescued from apparent extended captivity under squalid conditions Governor Mike DeWine recommended sweeping changes to Ohio’s child protective system on Wednesday after a review found that three counties fielded more than a dozen child welfare complaints about a family of 16 siblings rescued from apparent extended captivity under squalid conditions. The report issued by the department of children and youth was extensively redacted to shield personal information on individual children, but DeWine said it found that state screening, assessment",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T22:23:20+00:00",
+      "updated_at": "2026-12-23T22:23:20+00:00",
+      "article_ids": [
+        "057b7501c8f7c55809b4"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4ec80ce769b20f089744",
+      "title": "US-Bundesrichter durchkreuzt Pläne zur Abschiebung von Somaliern",
+      "overview": "Somalische Flüchtlinge ohne dauerhaften Aufenthalt dürfen bis 8. Jänner nicht abgeschoben werden",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T22:15:01+00:00",
+      "updated_at": "2026-12-23T22:15:01+00:00",
+      "article_ids": [
+        "833502dc30469589890e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a3085923fa8faf635e85",
+      "title": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
+      "overview": "FIRST ON FOX: President Donald Trump signed two resolutions into law Wednesday, striking down California’s green energy climate mandates championed by Democratic Gov. Gavin Newsom, according to the bills' sponsor. Republicans say the laws could spare U.S. businesses and consumers an estimated $4.8 billion in regulatory compliance costs. The measures target California Air Resources Board (CARB) regulations governing commercial harbor craft and vessels docked at the state's ports, which Republicans criticize as costly environmental mandates. The signing, which the White House confirmed to Fox Ne",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T22:11:54+00:00",
+      "updated_at": "2026-12-23T22:11:54+00:00",
+      "article_ids": [
+        "c46b1abf9e3d649ad8b1"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9a92e09e65ef2c0a3d03",
+      "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+      "overview": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T22:00:01+00:00",
+      "updated_at": "2026-12-23T22:00:01+00:00",
+      "article_ids": [
+        "5d66a86abec01860cc1a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-20cac656112645b67bd8",
+      "title": "17-Jähriger fuhr in Deutschland 150 Kilometer auf Zugkupplung mit",
+      "overview": "Gegen den Jugendlichen wird nun wegen Erschleichen von Leistungen und Verstoß gegen das Waffengesetz ermittelt. Er hatte ein Taschenmesser dabei",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T21:47:57+00:00",
+      "updated_at": "2026-12-23T21:47:57+00:00",
+      "article_ids": [
+        "8427cbebc4dc1c85043c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-07c231765e1a9c8de585",
+      "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+      "overview": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded Millions of Californians are bracing for a major high tide event over the holiday weekend, with the potential for severe flooding in coastal areas. The so-called “king tides” are due to arrive just as a cold snap sweeps across the region, bringing some of the coldest temperatures San Francisco has ever recorded. Incoming rain, forecast to begin in the Bay Area starting on Christmas Eve, could also exacerbate flooding. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T21:46:48+00:00",
+      "updated_at": "2026-12-23T21:46:48+00:00",
+      "article_ids": [
+        "3929b2f6cffc4fab981d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-71570f3b6687579ba461",
+      "title": "USA und China einigen sich auf Verlängerung von Handelspakt",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T21:45:24+00:00",
+      "updated_at": "2026-12-23T21:45:24+00:00",
+      "article_ids": [
+        "21684ce9d000b78bd509"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b8969719f84ffa0e3d48",
+      "title": "Brasilien: Anschläge um Lulas Amtseinführung geplant",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T21:42:51+00:00",
+      "updated_at": "2026-12-23T21:42:51+00:00",
+      "article_ids": [
+        "9788aef7b14747cbaa1e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7e82181070edab8bf021",
+      "title": "USA: Richter setzt Abschiebung von Somaliern aus",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T21:38:59+00:00",
+      "updated_at": "2026-12-23T21:38:59+00:00",
+      "article_ids": [
+        "f92fd745e003efcd771e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-62c49be91f2d28672702",
+      "title": "F: Festnahme nach Cyberangriff auf Journalistendatenbank",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T21:36:36+00:00",
+      "updated_at": "2026-12-23T21:36:36+00:00",
+      "article_ids": [
+        "8ba6d144c6dd15f45fde"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-229299e8b868d6838843",
+      "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+      "overview": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with Trump More than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from receiving treatment at hospitals in East Jerusalem and the occupied West Bank. Their letter, led by Senator Peter Welch and seen exclusively by the Guardian, confronts Eisenkot less than two weeks into the job with a ban inherited from Benjamin Netanyahu, and presses him to break with it publicly. It had been delivered a day after Eisenkot met Do",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T21:29:06+00:00",
+      "updated_at": "2026-12-23T21:29:06+00:00",
+      "article_ids": [
+        "d59366d33e2b7b7aa78c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7621cb18bd901abb3305",
+      "title": "Zehnjähriger in Tirol von Skifahrer übersehen und gerammt",
+      "overview": "Der 41-Jährige hatte bei einem Sprung den Buben übersehen. Dieser wurde ins Krankenhaus Hall eingeliefert",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T21:28:06+00:00",
+      "updated_at": "2026-12-23T21:28:06+00:00",
+      "article_ids": [
+        "ee3f248c3c71f7ec801d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-47a0015c7cd8e8977a53",
       "title": "Cyberangriff auf IT-Dienstleister der Uni Wien",
@@ -26658,6 +27826,42 @@
       "ai": null
     },
     {
+      "id": "story-0f1dbb6da874ad4f6c8c",
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "overview": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T19:55:03+00:00",
+      "updated_at": "2026-12-23T19:55:03+00:00",
+      "article_ids": [
+        "696a2ec735e8d6121c30"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-dd78c6b968208920d9a5",
       "title": "Ärzte ohne Grenzen ortet schwere Missstände in italienischen Abschiebezentren",
       "overview": "Laut der NGO ist die Zahl der Selbstverletzungen hoch, die Versorgung bei psychischen Problemen \"völlig unzureichend\". Sie fordert die Schließung der Zentren",
@@ -26827,42 +28031,6 @@
       "category": "Business",
       "countries": [
         "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a59d49efd7cf8d7846fe",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-      "overview": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite in October over suspected unauthorised drone use. The restrictions had sparked a dispute involving Ukrainian president ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-23T19:28:27+00:00",
-      "updated_at": "2026-12-23T19:28:27+00:00",
-      "article_ids": [
-        "3bbccb90d12761bc87cf"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
       ],
       "language": "en",
       "common_terms": [],
@@ -35898,6 +37066,42 @@
       "updated_at": "2026-12-23T05:00:13+00:00",
       "article_ids": [
         "b16a2b9802870974e45d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a027304029dfa5a772ed",
+      "title": "Why it takes 36 months to build a Patriot interceptor",
+      "overview": "Lockheed is ‘on a war footing’ to boost missile supplies after Iran war depletes stocks",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-23T05:00:04+00:00",
+      "updated_at": "2026-12-23T05:00:04+00:00",
+      "article_ids": [
+        "a7e7803850e68a33948f"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -69309,38 +70513,33 @@
     },
     {
       "id": "story-f95a10abe4672966e4fc",
-      "title": "„Nur Ja heißt Ja“: Sporrer hat Entwurf für neues Sexualstrafrecht fertig",
-      "overview": "Justizministerin Anna Sporrer will das Gesetzespaket in Kürze in Begutachtung schicken. Bei der elektronischen Überwachung von Gefährdern besteht noch Klärungsbedarf",
+      "title": "Entwurf für neues Sexualstrafrecht steht",
+      "overview": "",
       "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:57:53+00:00",
+      "first_published": "2026-12-20T07:18:41+00:00",
       "updated_at": "2026-12-20T07:18:41+00:00",
       "article_ids": [
-        "fc11b2ccc260df31f57b",
         "40d6622596d01586bdd4"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
-        "left": 1,
+        "left": 0,
         "centre": 0,
         "right": 0,
         "unknown": 1
       },
       "publisher_counts": {
-        "left": 1,
+        "left": 0,
         "centre": 0,
         "right": 0,
         "unknown": 1
       },
-      "category": "Politics",
+      "category": "World",
       "countries": [
         "AT"
       ],
       "language": "de",
-      "common_terms": [
-        "entwurf",
-        "neues",
-        "sexualstrafrecht"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -75491,38 +76690,33 @@
     },
     {
       "id": "story-174ff8191a1c4cc0e476",
-      "title": "Insiderwette auf Maduro-Sturz: US-Elitesoldat verurteilt",
-      "overview": "",
+      "title": "US-Soldat, der mit Insiderwissen auf Maduro-Sturz wettete, in New York verurteilt",
+      "overview": "Der 38-Jährige zählt zu mehreren Menschen, die verdächtigt werden, Insiderwissen aus der Trump-Regierung zu Geld gemacht zu haben. Sein Strafmaß wird später festgelegt",
       "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:26:08+00:00",
+      "first_published": "2026-12-19T11:15:44+00:00",
       "updated_at": "2026-12-19T11:15:44+00:00",
       "article_ids": [
-        "e5e40f1cb47da21e86ed",
         "a4a55a7b661eea2603f7"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 1
+        "unknown": 0
       },
       "publisher_counts": {
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 1
+        "unknown": 0
       },
-      "category": "World",
+      "category": "Politics",
       "countries": [
         "AT"
       ],
       "language": "de",
-      "common_terms": [
-        "maduro",
-        "sturz",
-        "verurteilt"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -76177,1165 +77371,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-bb5f011cd7f0354d91cd",
-      "title": "2500 Kilometer die Donau runter: „Aufgeben ist keine Option“",
-      "overview": "Der Mensch kann auf vielen Wegen seine Mobilitätsbedürfnisse ausleben. Schwimmen, paddeln, segeln: Christof Spratter wollte zum 50er das Schwarze Meer sehen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T10:00:27+00:00",
-      "updated_at": "2026-12-19T10:00:27+00:00",
-      "article_ids": [
-        "2fa55efe0ec091c85f56"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-fca9844917429df5d7cc",
-      "title": "Welche Lieder machen euch glücklich?",
-      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T10:00:00+00:00",
-      "updated_at": "2026-12-19T10:00:00+00:00",
-      "article_ids": [
-        "457e455af7ec22f5f2fb"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-cca11a82d948cdc0ab28",
-      "title": "Debatte über Kostüm: China-Premiere von „Dune“ abgesagt",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:17:36+00:00",
-      "updated_at": "2026-12-19T09:56:27+00:00",
-      "article_ids": [
-        "aa0c88fe4cc696b1d02f",
-        "ab7c089a3f4d6ed5e1e5"
-      ],
-      "publisher_count": 2,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "china",
-        "debatte",
-        "dune",
-        "kostüm",
-        "premiere"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0f2f8d1220c06e1725f6",
-      "title": "Entwarnung nach Brand in Rüstungsbetrieb nahe Straßburg",
-      "overview": "In einer Fabrik des französischen Rüstungs- und Luftfahrtherstellers Safran im Elsass ist ein Feuer ausgebrochen. Es gibt drei Verletzte",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:53:04+00:00",
-      "updated_at": "2026-12-19T09:53:04+00:00",
-      "article_ids": [
-        "f8ac7ca9a5ee94a70ecf"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-f58f5581a1d1d92ae267",
-      "title": "Steu/Kindl gewinnen beim Rodel-Weltcup in Yanqing nach Tausendstelkrimi",
-      "overview": "Das Duo feierte den siebenten gemeinsamen Sieg. Müller/Frauscher und Gatt/Schöpf auf den Plätzen drei und vier",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:44:45+00:00",
-      "updated_at": "2026-12-19T09:44:45+00:00",
-      "article_ids": [
-        "fd522281923bc30cf4bf"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7f5a6361cd216045ef8f",
-      "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
-      "overview": "It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:38:37+00:00",
-      "updated_at": "2026-12-19T09:38:37+00:00",
-      "article_ids": [
-        "3911f30b11489eddf5b6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-312ac432d078e533e51a",
-      "title": "Einfach Danke sagen: Neue Bücher über Höflichkeit und die Kraft des Denkens",
-      "overview": "In vier neuen Büchern wird unterschiedlich nachgedacht, was es mit unseren Werten, Tugenden und Ethik auf sich hat. Gerade recht zur Weihnachtszeit!",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:26:00+00:00",
-      "updated_at": "2026-12-19T09:26:00+00:00",
-      "article_ids": [
-        "2220226a939c6d1e4711"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-98377d28829171c15d70",
-      "title": "Der Streit um die Reform des britischen Oberhauses hat begonnen",
-      "overview": "Auch König Charles schaltete sich in Debatte ein, was prompt zu verfassungsrechtlichen Bedenken führte",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:13:26+00:00",
-      "updated_at": "2026-12-19T09:13:26+00:00",
-      "article_ids": [
-        "3adff17ca80253678b48"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-20da53511ee76d860579",
-      "title": "Vancouver Whitecaps gewinnen mit Thomas Müller erstmals Titel in der Major League Soccer",
-      "overview": "Das kanadische Team setzte sich im Finale im heimischen BC Place vor Whitecaps-Rekordkulisse von 54.260 Zuschauern gegen New England Revolution knapp durch",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:09:24+00:00",
-      "updated_at": "2026-12-19T09:09:24+00:00",
-      "article_ids": [
-        "26beb24d8b1d7ac60112"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b853d11b90b4fcd21cf8",
-      "title": "Staatsschutz hält Messenger-Überwachung weiterhin für alternativlos",
-      "overview": "Nach dem Richterspruch des VfGH arbeitet die DSN bereits an einer Nachfolgeregelung",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:08:29+00:00",
-      "updated_at": "2026-12-19T09:08:29+00:00",
-      "article_ids": [
-        "4c4d263d1510aef8156a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-596600f03214975776a7",
-      "title": "Die Latschenkiefer ist Österreichs Baum des Jahres 2027",
-      "overview": "Die robuste Gebirgsbaumart prägt Österreichs Alpenraum, Minister Totschnig lobte bei der Kür ihre Widerstandsfähigkeit",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:06:11+00:00",
-      "updated_at": "2026-12-19T09:06:11+00:00",
-      "article_ids": [
-        "6a14f625523da9e98919"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-73bd40a5df82063dcd57",
-      "title": "Wie 3D-Druck den Betonbau revolutionieren könnte",
-      "overview": "Weniger Material, weniger CO₂: Forscherin Nina Sam untersucht, wie sich mit 3D-gedrucktem Beton ressourcenschonender bauen lässt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:05:00+00:00",
-      "updated_at": "2026-12-19T09:05:00+00:00",
-      "article_ids": [
-        "5ab0e15d7b6f7efe1241"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-aea2cee19de1c215ece4",
-      "title": "Wo man in Wien richtig guten Panettone bekommt",
-      "overview": "Wir haben uns in Wien umgeschaut",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:03:00+00:00",
-      "updated_at": "2026-12-19T09:03:00+00:00",
-      "article_ids": [
-        "99f6a0356f5ba003039a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ff78d9d78022d09c2474",
-      "title": "WATCH: Inside ICE’s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
-      "overview": "EXCLUSIVE: Immigration and Customs Enforcement (ICE) agents took Fox News Digital inside an operation to arrest a criminal illegal alien who was released from jail by officials in a blue Washington, D.C. suburb. While larger busts and round-ups splashed headlines in the year after President Donald Trump retook office, operations like the one on Friday continue to advance the White House's agenda to remove all those in the U.S. illegally — with a specific focus on those who have broken laws while on U.S. soil. Neri Elizio Gonzalez-Ordonez, a 38-year-old previously deported Guatemalan national, ",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:00:58+00:00",
-      "updated_at": "2026-12-19T09:00:58+00:00",
-      "article_ids": [
-        "990d42d3a59035483212"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d240fa3f2f9b7e9b2af2",
-      "title": "Andy Burnham just handed us a big Christmas gift - and he expects YOU to pay for it",
-      "overview": "The PM has unveiled his Christmas gift to the nation. The bill comes later.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T09:00:00+00:00",
-      "updated_at": "2026-12-19T09:00:00+00:00",
-      "article_ids": [
-        "a662bddbb161fea9af9f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-95cbcebb059c14ecf1d5",
-      "title": "Messengerüberwachung für DSN ohne Alternative",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:59:43+00:00",
-      "updated_at": "2026-12-19T08:59:43+00:00",
-      "article_ids": [
-        "463c20fb55005ad3cf43"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ed46a60755d3bdd1af55",
-      "title": "US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors",
-      "overview": "Um die erwartete Nachfrage zu bedienen, soll die Produktion im oberösterreichischen Steyr im kommenden Jahr von zuletzt rund 1200 auf etwa 3000 Motoren hochgefahren werden",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:58:45+00:00",
-      "updated_at": "2026-12-19T08:58:45+00:00",
-      "article_ids": [
-        "b999b292cb845cfa31fb"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-69895490e233295b6a99",
-      "title": "Weitere Schlauchboote aus Libyen erreichen nach Bootsunglück vom Vortag Lampedusa",
-      "overview": "Innenminister Matteo Piantedosi reiste zur weiteren politischen Abstimmung nach Lampedusa. In der dortigen Erstaufnahmeeinrichtung halten sich derzeit 315 Migranten auf",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:54:10+00:00",
-      "updated_at": "2026-12-19T08:54:10+00:00",
-      "article_ids": [
-        "e86761cc9d8c26d9b2ff"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b8c9e7d2c37f8b89b7a2",
-      "title": "Oklahoma nutzt nach Posse um Trump-Veto neues Epstein-Gesetz und klagt Justizministerium",
-      "overview": "Der Bundesstaat argumentiert mit bisher nicht geklärten Verbrechen gegen Frauen aus Oklahoma. Trump sagt nach der Niederlage rund um sein Veto, er sei \"beliebter als je zuvor\"",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:32:04+00:00",
-      "updated_at": "2026-12-19T08:32:04+00:00",
-      "article_ids": [
-        "3601627051b7581e487f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-586dc5c6c3d4f955d389",
-      "title": "Pöltl verletzt sich bei Sieg Torontos gegen Golden State",
-      "overview": "Für den Center war die Partie damit bereits zur Halbzeit zu Ende. Bis dahin hatte er acht Punkte und fünf Rebounds erzielt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:28:16+00:00",
-      "updated_at": "2026-12-19T08:28:16+00:00",
-      "article_ids": [
-        "55b0e343db9d12d78093"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-98dd217f3942eaa92d9c",
-      "title": "80-jähriger Kärntner drehte auf A2 um und fuhr in Tunnel",
-      "overview": "Die Röhre wurde automatisch gesperrt, der Pkw-Lenker stoppte dann vor einer roter Ampel, zu einem Unfall kam es nicht. Der Mann hatte offenbar die Orientierung verloren",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:24:22+00:00",
-      "updated_at": "2026-12-19T08:24:22+00:00",
-      "article_ids": [
-        "db69aaa3c63a0dc88ba5"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3dd1d5713a8543e62f71",
-      "title": "Church gave 'cult' priest licence to abuse, says victim",
-      "overview": "Women who were part of the Nine O'Clock Service \"cult\" say Chris Brain could have been stopped sooner.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:24:04+00:00",
-      "updated_at": "2026-12-19T08:24:04+00:00",
-      "article_ids": [
-        "7bc9963174b17cc79c0d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-578d7e6048834b569968",
-      "title": "Freiheitsentzug in Kinder-WGs: Justizministerium drückt weiter aufs Tempo",
-      "overview": "Die geplante Regelung, um \"Systemsprenger\" mit krimineller Vorgeschichte festzuhalten, sei auch auf andere Kinder anwendbar, fürchten Kritiker. Das Ministerium verweist auf das kommende Begutachtungsverfahren",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:21:09+00:00",
-      "updated_at": "2026-12-19T08:21:09+00:00",
-      "article_ids": [
-        "1dbda7d31e945ed83e82"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d5134d604366c11cedec",
-      "title": "Andy Burnham and King Charles's strain is 'not the first time' - 'more choppy waters'",
-      "overview": "A royal expert claims that there could be more clashes between Buckingham Palace and No. 10 on the way.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:19:00+00:00",
-      "updated_at": "2026-12-19T08:19:00+00:00",
-      "article_ids": [
-        "dac10ba414856f94630a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-95a9d7c332f6b330c6f3",
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "overview": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:04:25+00:00",
-      "updated_at": "2026-12-19T08:04:25+00:00",
-      "article_ids": [
-        "4ad1933d0dc5ecaa3f1c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d25e344706b974e1414f",
-      "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
-      "overview": "Two thin-skinned autocrats, both increasingly unpredictable. It’s a recipe for a chaotic world where any misstep could mean global war Not so much a lame duck as an angry bird. The British ambassador to Washington’s candid assessment of Donald Trump, revealed in a leaked cable home, is in some ways grimly amusing: a portrait of a man flapping and squawking as power drains away from him, still constitutionally incapable of hearing the message midterm voters tried to send him. Yet the consequences are far from funny. The president’s inner circle seek to double down rather than back down, Christi",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:00:32+00:00",
-      "updated_at": "2026-12-19T08:00:32+00:00",
-      "article_ids": [
-        "7a5d5f681c76263fe0da"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-542bdb5ba3375f95e302",
-      "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
-      "overview": "Prime minister Andy Burnham has a large Commons majority but his plans to establish a British senate face political and constitutional hurdles Can a British prime minister actually just abolish the 700-year-old House of Lords? Andy Burnham said he’s ready to “run through treacle” to make sure this happens. But Burnham needs parliament to pass a law and his proposal has already sparked a rare and extraordinary intervention from King Charles, with Buckingham Palace publicly weighing in on it. The palace is asking how the changes would work and how the Lords’ expertise and scrutiny would be prote",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:00:30+00:00",
-      "updated_at": "2026-12-19T08:00:30+00:00",
-      "article_ids": [
-        "9ae1006da09e1ad7ba2e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ebf261f0e8535bb406b9",
-      "title": "Eure Geschichten vom Segeln!",
-      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:00:00+00:00",
-      "updated_at": "2026-12-19T08:00:00+00:00",
-      "article_ids": [
-        "9ba40a2d26ff3a658d9d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-66ce801367bf7394a15d",
-      "title": "Das sind die zehn besten Weine des Jahres",
-      "overview": "Weinexperte Robert Stark hat für uns seine persönlich interessantesten Weinkreationen aus ganz Europa zusammengesucht",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:00:00+00:00",
-      "updated_at": "2026-12-19T08:00:00+00:00",
-      "article_ids": [
-        "b68ef46b2384efb30b89"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-94a26c1872590d36fd5a",
-      "title": "Hitze, Dürre, Tote: Das heurige Jahr war extrem. Wie reagiert die Politik?",
-      "overview": "Die Klimakrise kostet Menschenleben und Geld. Kein Jahr hat das klarer gemacht als 2026. Trotzdem führen jene Parteien die Umfragen an, die die Klimapolitik blockieren",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T08:00:00+00:00",
-      "updated_at": "2026-12-19T08:00:00+00:00",
-      "article_ids": [
-        "c44ee018dcf107140052"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b97dbe49ab55d363a356",
-      "title": "Trinkgeldvorschläge bei Kartenzahlungen in Deutschland unbeliebt",
-      "overview": "Laut einer Umfrage von YouGov gibt jeder Vierte wegen der Funktion weniger Trinkgeld. Rund neun Prozent der Befragten geben üblicherweise kein Trinkgeld",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T07:58:15+00:00",
-      "updated_at": "2026-12-19T07:58:15+00:00",
-      "article_ids": [
-        "978fb667acf8cb695ebe"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-2d1f7f25834470ce20ee",
-      "title": "Regierung: Neustart im Kleinen gegen die Unzufriedenheit",
-      "overview": "Die Regierung braucht ein Betriebssystem für die zweite Halbzeit. Energiepreise, Standort und Arbeitsplätze im Fokus.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-19T07:53:46+00:00",
-      "updated_at": "2026-12-19T07:53:46+00:00",
-      "article_ids": [
-        "1af9788de20a548ae42b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -77460,25 +77495,25 @@
   "markets": [],
   "status": {
     "state": "ok",
-    "attempted_at": "2026-12-23T21:22:40.603096+00:00",
-    "last_success_at": "2026-12-23T21:22:40.603096+00:00",
+    "attempted_at": "2026-12-24T02:43:31.643560+00:00",
+    "last_success_at": "2026-12-24T02:43:31.643560+00:00",
     "errors": [],
     "source_results": {
-      "bbc-world": "27 entries",
+      "bbc-world": "28 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
       "bbc-business": "35 entries",
-      "orf": "25 entries",
-      "standard": "121 entries",
+      "orf": "26 entries",
+      "standard": "120 entries",
       "bbc-uk-politics": "43 entries",
       "sky-uk-politics": "not modified",
       "guardian-uk-politics": "21 entries",
       "telegraph": "not modified",
       "express-uk-politics": "10 entries",
       "telegraph-uk-politics": "not modified",
-      "bbc-uk": "32 entries",
-      "independent-uk-politics": "9 entries",
-      "financial-times": "8 entries"
+      "bbc-uk": "34 entries",
+      "independent-uk-politics": "8 entries",
+      "financial-times": "9 entries"
     },
     "market_status": "Market price data not configured",
     "ai_status": "AI enrichment not configured"
