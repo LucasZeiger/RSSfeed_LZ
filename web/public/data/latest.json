@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-24T17:48:43.814981+00:00",
+  "generated_at": "2026-12-24T23:02:59.861052+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -215,6 +215,583 @@
   ],
   "articles": [
     {
+      "id": "2e78997a3449709e6dd1",
+      "source_id": "bbc-world",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_campaign=rss&at_medium=RSS",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "published_at": "2026-12-24T22:55:49+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "3a73cfb77056b80e543c",
+      "source_id": "bbc-business",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_campaign=rss&at_medium=RSS",
+      "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "published_at": "2026-12-24T22:54:03+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-business",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "e15ab1ddac9badf1ef56",
+      "source_id": "bbc-uk",
+      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_campaign=rss&at_medium=RSS",
+      "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+      "published_at": "2026-12-24T22:28:24+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "32050d1c638ca1a1605d",
+      "source_id": "orf",
+      "title": "Papst ruft zu Frieden und Einigkeit auf",
+      "url": "https://orf.at/stories/3451959/",
+      "summary": "Papst Leo XIV. hat bei der Christmette im Petersdom die Hoffnung auf Frieden in aller Welt geäußert. „Möge dieser Friede von Weihnachten wachsen und sich heute in der ganzen Welt ausbreiten“, sagte das Oberhaupt der katholischen Kirche am Donnerstagabend im Vatikan. In seiner Predigt rief der Papst die Gläubigen zu Nächstenliebe, Demut und Hingabe auf.",
+      "published_at": "2026-12-24T22:15:15+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Religion"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "8e3ed82948043874e5bd",
+      "source_id": "financial-times",
+      "title": "Trump set to impose export controls on AI chips to China",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+      "published_at": "2026-12-24T22:09:34+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "acb1b67dc6f2709cae83",
+      "source_id": "orf",
+      "title": "Spaniens König warnt vor „Konfrontation und Spaltung“",
+      "url": "https://orf.at/stories/3451974/",
+      "summary": "",
+      "published_at": "2026-12-24T21:58:59+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "b7f51a0ae53a44132149",
+      "source_id": "guardian-us",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
+      "published_at": "2026-12-24T21:41:34+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "Keely Aouga in Washington and agencies",
+      "categories": [
+        "Donald Trump",
+        "China",
+        "Cuba",
+        "US news",
+        "AI (artificial intelligence)",
+        "Technology",
+        "US Congress",
+        "Jensen Huang",
+        "Xi Jinping",
+        "Nvidia"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "6416f47f82814b0f16d9",
+      "source_id": "bbc-world",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "published_at": "2026-12-24T21:22:33+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "8c2447a1a7f3a23e346d",
+      "source_id": "orf",
+      "title": "Außeneinsatz zur Reparatur der ISS am Heiligen Abend",
+      "url": "https://orf.at/stories/3451973/",
+      "summary": "",
+      "published_at": "2026-12-24T21:08:08+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Science"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "5e8f766bfa965a5aea9c",
+      "source_id": "bbc-world",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_campaign=rss&at_medium=RSS",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "published_at": "2026-12-24T20:56:02+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "2c03e0d5b744e52f4afc",
+      "source_id": "bbc-world",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "published_at": "2026-12-24T20:54:43+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "c3f3c0d00d6ac99a96fd",
+      "source_id": "orf",
+      "title": "Flughafen in Tripolis nach über einem Jahrzehnt wieder offen",
+      "url": "https://orf.at/stories/3451972/",
+      "summary": "",
+      "published_at": "2026-12-24T20:54:28+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Wirtschaft"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "c01119b17aba088c0551",
+      "source_id": "bbc-uk",
+      "title": "Man, 18, dies after being hit by police car",
+      "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_campaign=rss&at_medium=RSS",
+      "summary": "The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.",
+      "published_at": "2026-12-24T20:20:43+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "eb6faa6a4d0ce34a55c6",
+      "source_id": "bbc-world",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_campaign=rss&at_medium=RSS",
+      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "published_at": "2026-12-24T19:53:56+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "e1f9ff9db5bcccbf37ce",
+      "source_id": "standard",
+      "title": "Unwetter beeinträchtigt Flugverkehr an der US-Ostküste",
+      "url": "https://www.derstandard.at/story/3000000355877/unwetter-beeintraechtigt-flugverkehr-an-der-us-ostkueste?ref=rss",
+      "summary": "Auf den Flughäfen John F. Kennedy und Newark wurden teilweise Startverbote erlassen",
+      "published_at": "2026-12-24T19:17:23+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "c6ccc11d0eba2c910cc0",
+      "source_id": "bbc-world",
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_campaign=rss&at_medium=RSS",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "published_at": "2026-12-24T19:16:27+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "30dc1c8875d9f456cb84",
+      "source_id": "orf",
+      "title": "17,8 Millionen Euro gespendet",
+      "url": "https://orf.at/stories/3451955/",
+      "summary": "Auch heuer haben die Österreicherinnen und Österreicher zu Weihnachten große Hilfsbereitschaft gezeigt. Die Spendenaktion von „Licht ins Dunkel“ mit dem großen Aktionstag am 24. Dezember brachte insgesamt in diesem Jahr rund 17,8 Millionen Euro.",
+      "published_at": "2026-12-24T19:10:07+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Chronik"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "ab71de6ae63bddd00f34",
+      "source_id": "orf",
+      "title": "Waffenruhe hält weitgehend",
+      "url": "https://orf.at/stories/3451966/",
+      "summary": "Die erste der drei vereinbarten Waffenruhen zwischen der Ukraine und Russland hält laut Angaben der beiden Kriegsparteien weitgehend. Beide warfen sich jedoch gegenseitig einzelne Verstöße vor. Der ukrainische Präsident Wolodymyr Selenskyj und führende europäische Politikerinnen und Politiker forderten am Donnerstag indes, die Waffenruhe auszuweiten. Der Kreml reagierte ablehnend.",
+      "published_at": "2026-12-24T19:10:06+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "06bc7ff77c5881f0e9b0",
+      "source_id": "guardian-us",
+      "title": "Cowboys’ CeeDee Lamb vents about NFL fines: ‘If you don’t want me here just say dat’",
+      "url": "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000",
+      "summary": "Lamb says he’s paid ‘well over’ $200,000 in fines Receiver says he has been fined for every game Five-time Pro Bowler tied for NFL lead in receptions Dallas Cowboys wide receiver CeeDee Lamb feels as though he has been in the giving spirit far too often – and we’re not just talking about the holidays. Lamb, 27, took to social media to vent his frustration about routinely being fined by the NFL this season. Continue reading...",
+      "published_at": "2026-12-24T19:05:42+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "Agencies",
+      "categories": [
+        "Dallas Cowboys",
+        "NFL",
+        "Sport",
+        "US sports"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "1d383b0ce52a0da5fa85",
+      "source_id": "fox-politics",
+      "title": "How an iconic White House Christmas tradition honors fallen troops",
+      "url": "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops",
+      "summary": "A time-honored Christmas tradition at the White House will continue this year when President Donald Trump's administration pays tribute to the family of fallen heroes who made the ultimate sacrifice for their fellow Americans. Each year in the White House Blue Room, one of the three state parlors on the first floor of the president's abode, a Christmas tree is decorated in honor of Gold Star Families, those who have lost loved ones in combat. Of all the pine, spruce and firs that line the halls during the season, this one serves as the official White House Christmas tree every year. The tree, ",
+      "published_at": "2026-12-24T19:00:20+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "2fd22b85-c5fd-5d11-bc87-d253416bd4eb",
+        "fnc",
+        "Fox News",
+        "fox-news/politics/executive/white-house",
+        "fox-news/politics",
+        "fox-news/lifestyle/occasions/christmas",
+        "fox-news/politics/elections/presidential",
+        "fox-news/us/america-250",
+        "fox-news/person/melania-trump",
+        "fox-news/politics"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "58c1e28a8f75012a8e61",
+      "source_id": "guardian-us",
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+      "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. ",
+      "published_at": "2026-12-24T18:55:21+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "Associated Press",
+      "categories": [
+        "OpenAI",
+        "US news",
+        "US politics",
+        "World news",
+        "Technology",
+        "AI (artificial intelligence)"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "61419d6bf8cd84bf910b",
+      "source_id": "orf",
+      "title": "Trump will Exportkontrollgesetz für Chips unterschreiben",
+      "url": "https://orf.at/stories/3451969/",
+      "summary": "",
+      "published_at": "2026-12-24T18:41:48+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "a701a98a2a3663d893d3",
+      "source_id": "orf",
+      "title": "Kuwait meldet erneut Abwehr feindlicher Drohnen",
+      "url": "https://orf.at/stories/3451968/",
+      "summary": "",
+      "published_at": "2026-12-24T18:39:29+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "b4b964e283f401510c52",
+      "source_id": "bbc-uk",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_campaign=rss&at_medium=RSS",
+      "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "published_at": "2026-12-24T18:33:42+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "e0b688faca69059bbe8b",
+      "source_id": "fox-politics",
+      "title": "Radical city council goes too far for progressive mayor, guts police budget proposal days after chief’s murder",
+      "url": "https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder",
+      "summary": "The left-wing Minneapolis City Council overrode Democratic Mayor Jacob Frey’s veto to force through a 2027 budget slashing $10 million from the police department just weeks after the murder of a local police chief within city limits — igniting an unusual clash between the liberal mayor and a council even further to his left. The 11-2 vote puts Frey, better known for attacking federal immigration enforcement and Trump administration policies, in the rare position of defending law enforcement and rebuking his own party’s defund-the-police wing. \"A lot of these so-called cuts aren't real cuts. Ex",
+      "published_at": "2026-12-24T18:30:18+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "4ee402e9-066a-52c0-8a1f-bcbb280c0a3d",
+        "fnc",
+        "Fox News",
+        "fox-news/politics",
+        "fox-news/us/blue-city-crime",
+        "fox-news/us/minneapolis-st-paul",
+        "fox-news/us/us-regions/midwest/minnesota",
+        "fox-news/us/crime/police-and-law-enforcement",
+        "fox-news/crime",
+        "fox-news/politics"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "2f5493b9e00b22e3a66e",
+      "source_id": "standard",
+      "title": "Marlboro-Konzern will Gauloises und Co. übernehmen",
+      "url": "https://www.derstandard.at/story/3000000355876/marlboro-konzern-will-gauloises-und-co-uebernehmen?ref=rss",
+      "summary": "Ein Megadeal mit einem Volumen von rund 36 Milliarden Euro zeichnet sich ab",
+      "published_at": "2026-12-24T18:28:52+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "4e6d629c943dbac88ea9",
+      "source_id": "financial-times",
+      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+      "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "published_at": "2026-12-24T18:13:50+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "f8c1ced67a5c907605f0",
+      "source_id": "standard",
+      "title": "Türkisches Gericht lässt LGBT-Aktivisten und Journalistin frei",
+      "url": "https://www.derstandard.at/story/3000000355875/tuerkei-muss-lgbt-aktivisten-und-journalistin-freilassen?ref=rss",
+      "summary": "Tuğba Tekerek und Mitglieder der LGBT-Organisation Kaos GL verbrachten mehr als 100 Tage in Untersuchungshaft",
+      "published_at": "2026-12-24T18:07:53+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "d5c264d3a1e640308bb3",
+      "source_id": "orf",
+      "title": "Mindestens 115 Tote nach schwerem Regen in DR Kongo",
+      "url": "https://orf.at/stories/3451967/",
+      "summary": "",
+      "published_at": "2026-12-24T18:05:48+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Chronik"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "0e1c98fb58a8a20d897c",
+      "source_id": "guardian-uk-politics",
+      "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
+      "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+      "summary": "Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ response Index on Censorship said it had been blocked in Vietnam and Turkey after publishing its “tyrant of the year” list and had faced threats that it had reported to UK police. The London-based organisation published its annual list this month. It featured Vietnam’s president, Tô Lâm, and Turkey’s justice minister, Akin Gürlek, alongside nine others including the UK Home Office. Continue reading...",
+      "published_at": "2026-12-24T18:00:30+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "Geneva Abdul",
+      "categories": [
+        "Censorship",
+        "World news",
+        "Home Office",
+        "Politics",
+        "Turkey",
+        "Vietnam"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "7ff73545fb4409035790",
+      "source_id": "standard",
+      "title": "Was wissen wir sicher über Jesus und Buddha? Vor allem die Wirkungsgeschichte",
+      "url": "https://www.derstandard.at/story/3000000355714/was-wissen-wir-sicher-ueber-jesus-und-buddha-vor-allem-die-wirkungsgeschichte?ref=rss",
+      "summary": "Eve-Marie Becker und Helwig Schmidt-Glintzer schreiben in aktuellen Büchern auf einem schmalen Grat zwischen Historizität und Hagiografie. Das aber akribisch und detailreich",
+      "published_at": "2026-12-24T18:00:00+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "474ed4de7233315e2e0d",
+      "source_id": "orf",
+      "title": "Gericht verbietet Meta Verkauf von KI-Brillen",
+      "url": "https://orf.at/stories/3451946/",
+      "summary": "In den Niederlanden hat ein Gericht dem US-Technologiekonzern Meta den Verkauf seiner KI-Brillen, auch bekannt als Smartbrillen, mit sofortiger Wirkung untersagt. Die Geräte stellten eine unzumutbare Bedrohung für die Privatsphäre dar, da sie heimliche Videoaufnahmen im großen Umfang ermöglichten, entschied das Bezirksgericht Amsterdam in einer einstweiligen Verfügung am Donnerstag.",
+      "published_at": "2026-12-24T17:59:36+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Wirtschaft"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "75e70dd0d940b748ebb4",
+      "source_id": "fox-politics",
+      "title": "Ro Khanna pushes ‘America’s next New Deal’ with $25 minimum wage as he weighs presidential bid: report",
+      "url": "https://www.foxnews.com/politics/ro-khanna-pushes-americas-next-new-deal-25-minimum-wage-weighs-presidential-bid-report",
+      "summary": "Rep. Ro Khanna, D-Calif., is pushing an economic platform with a $25 minimum hourly wage, universal healthcare and taxes on billionaires' fortunes as he weighs running for the 2028 Democratic presidential nomination, a report said. Khanna said earlier this month that he plans to use the current holiday season to decide whether to launch a 2028 presidential campaign and enter what is expected to be a crowded Democratic primary field. He indicated he is leaning toward a run and making a personal decision before the 120th Congress convenes on Jan. 3. \"It’s time for America’s next New Deal,\" Khann",
+      "published_at": "2026-12-24T17:55:54+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "a85faad7-b6c5-5e06-a8ae-f81d8f14bc56",
+        "fnc",
+        "Fox News",
+        "fox-news/us/democratic-party",
+        "fox-news/democrats",
+        "fox-news/politics/elections",
+        "fox-news/politics",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
       "id": "855590a6aba0428ebc79",
       "source_id": "bbc-uk",
       "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
@@ -222,6 +799,21 @@
       "summary": "More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.",
       "published_at": "2026-12-24T17:40:07+00:00",
       "fetched_at": "2026-12-24T17:48:43.814981+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "89af1aa042b31afe12f8",
+      "source_id": "bbc-uk",
+      "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
+      "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_campaign=rss&at_medium=RSS",
+      "summary": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
+      "published_at": "2026-12-24T17:34:32+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
       "date_estimated": false,
       "author": "bbc-uk",
       "categories": [],
@@ -569,6 +1161,21 @@
       "language": "en",
       "country": "UK",
       "category": "World"
+    },
+    {
+      "id": "ee5b40193441eb5733e7",
+      "source_id": "financial-times",
+      "title": "Former BP boss lined up as chair of trading house Mercuria",
+      "url": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+      "summary": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
+      "published_at": "2026-12-24T16:27:17+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
     },
     {
       "id": "fb83b9f8840b433d65fa",
@@ -3182,6 +3789,21 @@
       "category": "Politics"
     },
     {
+      "id": "7ece94c0840e97c2475a",
+      "source_id": "bbc-uk",
+      "title": "The snow art Christmas scenes that have taken over part of Glasgow",
+      "url": "https://www.bbc.co.uk/news/articles/c3177gj5471ro?at_campaign=rss&at_medium=RSS",
+      "summary": "Lisa Good has created snow art for the windows of more than two dozen shops and homes in the Shawlands area.",
+      "published_at": "2026-12-24T06:04:42+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
       "id": "1a2de8e33124b83c4d12",
       "source_id": "bbc-uk",
       "title": "Anger over HS2 construction work on Christmas Day",
@@ -3309,6 +3931,21 @@
       "summary": "Party’s popularity with Christians comes after decades of ceding the faith’s voters to Republicans",
       "published_at": "2026-12-24T05:00:09+00:00",
       "fetched_at": "2026-12-24T10:37:10.383213+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "a1fe832f5568d9af64d7",
+      "source_id": "financial-times",
+      "title": "Inside Moderna’s cancer vaccine factory",
+      "url": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1",
+      "summary": "The US drugmaker’s oncology ambitions are sky-high. Can it pull them off?",
+      "published_at": "2026-12-24T05:00:09+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
       "date_estimated": false,
       "author": "financial-times",
       "categories": [],
@@ -3551,6 +4188,21 @@
       "language": "en",
       "country": "UK",
       "category": "World"
+    },
+    {
+      "id": "9ed754a4867ac1f4eb54",
+      "source_id": "financial-times",
+      "title": "Is this the end for Nvidia in China?",
+      "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+      "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+      "published_at": "2026-12-24T01:04:15+00:00",
+      "fetched_at": "2026-12-24T23:02:59.861052+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
     },
     {
       "id": "cbd3a1cee5163f625345",
@@ -25473,646 +26125,1210 @@
       "language": "de",
       "country": "AT",
       "category": "Politics"
-    },
-    {
-      "id": "8ebafeff3cb966ce8cbd",
-      "source_id": "orf",
-      "title": "Venedig kann Eintrittsgebühr für Tagestouristen erhöhen",
-      "url": "https://orf.at/stories/3451561/",
-      "summary": "",
-      "published_at": "2026-12-20T08:53:22+00:00",
-      "fetched_at": "2026-12-20T15:17:59.322500+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Wirtschaft"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "a6e82d88061f8d506175",
-      "source_id": "standard",
-      "title": "Pogačar beim Training am Berg schneller als die Polizei erlaubt",
-      "url": "https://www.derstandard.at/story/3000000355183/pogacar-bam-berg-schneller-als-die-polizei-erlaubt?ref=rss",
-      "summary": "UAE-Profi überschritt bei Saisonvorbereitung in Spanien Tempolimit und wurde von der Polizei gestoppt",
-      "published_at": "2026-12-20T08:50:23+00:00",
-      "fetched_at": "2026-12-20T15:17:59.322500+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "74402937a1ca6a2afc00",
-      "source_id": "bbc-uk-politics",
-      "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
-      "url": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_campaign=rss&at_medium=RSS",
-      "summary": "Carolyn Harris says that calls for the UK to devolve more powers to Wales is not party policy.",
-      "published_at": "2026-12-20T08:49:42+00:00",
-      "fetched_at": "2026-12-20T15:17:59.322500+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk-politics",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "8a7a5227ae7219dbe72d",
-      "source_id": "orf",
-      "title": "Tote vor Lampedusa: Rom verteidigt Migrationspolitik",
-      "url": "https://orf.at/stories/3451559/",
-      "summary": "",
-      "published_at": "2026-12-20T08:49:31+00:00",
-      "fetched_at": "2026-12-20T15:17:59.322500+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "0b5be7804c77d0f190ce",
-      "source_id": "financial-times",
-      "title": "Dozens injured in Israel as anti-government protests turn violent",
-      "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
-      "summary": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
-      "published_at": "2026-12-20T08:41:59+00:00",
-      "fetched_at": "2026-12-20T15:17:59.322500+00:00",
-      "date_estimated": false,
-      "author": "financial-times",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "bbc3c1c81e345b3416b3",
-      "source_id": "standard",
-      "title": "Auch Riesentorlauf der Frauen in St. Moritz abgesagt",
-      "url": "https://www.derstandard.at/story/3000000355180/auch-riesentorlauf-der-frauen-in-st-moritz-abgesagt?ref=rss",
-      "summary": "Damit konnte nur eines der drei geplanten Rennen im Oberengadin stattfinden",
-      "published_at": "2026-12-20T08:32:00+00:00",
-      "fetched_at": "2026-12-20T15:17:59.322500+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "1c67e3fa3f0c9e5d9251",
-      "source_id": "standard",
-      "title": "Krim-Brücke von Ukraine mit Drohnen und Raketen angegriffen",
-      "url": "https://www.derstandard.at/jetzt/livebericht/3000000355167/krim-bruecke-von-ukraine-mit-drohnen-und-raketen-angegriffen?ref=rss",
-      "summary": "US-Geheimdienste vermuten laut einem Bericht Russland hinter der Explosionsserie in Serbien. Rumänien schoss eine Drohne im eigenen Luftraum ab",
-      "published_at": "2026-12-20T08:15:04+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "e4404352f28988d8da05",
-      "source_id": "express-uk-politics",
-      "title": "Andy Burnham forced to slap down attacks on King from his own government",
-      "url": "https://www.express.co.uk/news/politics/2275665/andy-burnham-king-house-of-lords",
-      "summary": "The PM has called for a stop to \"unauthorised briefings\" against the King.",
-      "published_at": "2026-12-20T08:14:00+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "Katie Harris",
-      "categories": [
-        "Politics",
-        "King Charles III",
-        "House of Lords",
-        "Andy Burnham",
-        "King Charles",
-        "House of Lords reform"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "928129a638c87b311423",
-      "source_id": "standard",
-      "title": "Jordanien richtet neun wegen Terrorakten verurteilte Männer hin",
-      "url": "https://www.derstandard.at/story/3000000355177/jordanien-richtet-neun-m228nner-hin-verurteilt-wegen-terrorakten?ref=rss",
-      "summary": "Drei Männer sind wegen eines tödlichen Anschlags auf eine Kirche im Oktober gehängt worden",
-      "published_at": "2026-12-20T08:07:05+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "82488f1cebf8ffb0c9d7",
-      "source_id": "standard",
-      "title": "Zu Besuch im Tageshospiz: Prost, auf das Leben!",
-      "url": "https://www.derstandard.at/story/3000000352405/zu-besuch-im-tageshospiz-prost-auf-das-leben?ref=rss",
-      "summary": "Im Tageshospiz verbringen unheilbar kranke Menschen einen Tag außerhalb ihrer eigenen vier Wände, werden betreut und finden Gesellschaft. Der Tod ist hier kein Tabu, aber auch nicht ständig Thema",
-      "published_at": "2026-12-20T08:00:00+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "e2d062f3d11e5d0166e1",
-      "source_id": "standard",
-      "title": "Manufaktur Weihnachtsmagie: Vea Kaiser über Wichtelstreiche und gechillte Mamas",
-      "url": "https://www.derstandard.at/story/3000000354360/manufaktur-weihnachtsmagie-vea-kaiser-ueber-wichtelstreiche-und-gechillte-mamas?ref=rss",
-      "summary": "Die Schriftstellerin macht sich Gedanken, warum die schönste Zeit des Jahres trotz aller Magie und Vorfreude auf das Fest der Liebe auch sehr überfordernd sein kann",
-      "published_at": "2026-12-20T08:00:00+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "679b1372c00c2c604615",
-      "source_id": "standard",
-      "title": "4. Advent-Gewinnspiel: Hamilton Khaki Field Mechanical „Call of Duty“",
-      "url": "https://www.derstandard.at/story/3000000353503/4-advent-gewinnspiel-hamilton-khaki-field-mechanical-call-of-duty?ref=rss",
-      "summary": "Gemeinsam mit Juwelier Theuerer verlost DER STANDARD die begehrte vergriffene und hochwertige Armbanduhr von Hamilton",
-      "published_at": "2026-12-20T08:00:00+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "2e611cdf404f78e1c992",
-      "source_id": "standard",
-      "title": "Huthis melden zehn Tote bei saudi-arabischen Angriffen in Sanaa",
-      "url": "https://www.derstandard.at/story/3000000355176/huthis-melden-zehn-tote-bei-saudi-arabischen-angriffen-in-sanaa?ref=rss",
-      "summary": "Laut dem Gesundheitsministerium der Huthis sind 33 Menschen bei den Attacken auf eine Straße und eine Tankstelle in Sanaa verletzt worden",
-      "published_at": "2026-12-20T07:59:12+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "708d16627f81b6e6f66b",
-      "source_id": "standard",
-      "title": "Wie Wahrheit in Krems: Ein Katalog mit Karikaturen und Zeichnungen von Oliver Schopf",
-      "url": "https://www.derstandard.at/story/3000000354496/wie-wahrheit-in-krems-ein-katalog-mit-karikaturen-und-zeichnungen-von-oliver-schopf?ref=rss",
-      "summary": "Oliver Schopfs Zeichnungen und Karikaturen sind visuelle Zeitgeschichte. Nun ist ein Katalog seiner Werke mit Schwerpunkt auf die jüngsten Arbeiten des Künstlers erschienen",
-      "published_at": "2026-12-20T07:54:00+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "b6fed827bd0af62a9871",
-      "source_id": "express-uk-politics",
-      "title": "Fury as Andy Burnham's 10-year plan 'will cost households £4,000 each'",
-      "url": "https://www.express.co.uk/news/uk/2275659/fury-andy-burnham-10-year-plan",
-      "summary": "The Prime Minister unveiled his \"Hope for Britain\" proposals earlier this week.",
-      "published_at": "2026-12-20T07:52:00+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "Adam Toms",
-      "categories": [
-        "UK",
-        "Andy Burnham",
-        "Cost of living",
-        "Conservative Party",
-        "Hope for Britain plan",
-        "household costs",
-        "public spending"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "3469554b479b6ebd32be",
-      "source_id": "standard",
-      "title": "Hamas: Elf Tote bei israelischen Angriffen im Gazastreifen",
-      "url": "https://www.derstandard.at/story/3000000355175/hamas-beh246rden-elf-tote-bei-israelischen-angriffen-im-gazastreifen?ref=rss",
-      "summary": "Erneut starb laut dem von der Hamas kontrollierten Gesundheitsministerium ein Säugling an Unterkühlung. Die Waffenruhe wird immer wieder verletzt",
-      "published_at": "2026-12-20T07:49:15+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "cfdfd24f0998598dbeca",
-      "source_id": "bbc-business",
-      "title": "BBQ was used to heat home, fire service says",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_campaign=rss&at_medium=RSS",
-      "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
-      "published_at": "2026-12-20T07:40:58+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "bbc-business",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "7de13a66fad1bdf1fc1d",
-      "source_id": "standard",
-      "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
-      "url": "https://www.derstandard.at/story/3000000355174/melania-trump-wehrt-sich-gegen-spekulation-zu-epstein?ref=rss",
-      "summary": "Die First Lady der USA forderte den republikanischen Kongressabgeordneten Massie zu einer Entschuldigung auf",
-      "published_at": "2026-12-20T07:37:51+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "2f8a567700ce301558bc",
-      "source_id": "standard",
-      "title": "Moritz Aisslinger legt ein ideales Sachbuch über das Jahr Null als Wendepunkt vor",
-      "url": "https://www.derstandard.at/story/3000000354303/moritz-aisslinger-legt-ein-ideales-sachbuch-ueber-das-jahr-null-als-wendepunkt-vor?ref=rss",
-      "summary": "Der Journalist Moritz Aisslinger hat eine Fülle an Material über das Jahr Null, das unsere Zeitrechnung begründete, zusammengetragen",
-      "published_at": "2026-12-20T07:33:00+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "2372ddf83dd24aafc75c",
-      "source_id": "orf",
-      "title": "Viele Verletzte bei Demo gegen Regierung",
-      "url": "https://orf.at/stories/3451551/",
-      "summary": "Die Proteste gegen die neue israelische Regierung sind am Samstagabend eskaliert: Die Polizei meldete 43 verletzte Einsatzkräfte, so die BBC am Sonntag. 45 Menschen wurden festgenommen. Der abgewählte Regierungschef Benjamin Netanjahu rief seine Anhängerinnen und Anhänger dazu auf, so lange weiter zu demonstrieren, bis die Regierung gestürzt sei.",
-      "published_at": "2026-12-20T07:31:02+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "322f905592c6be0dcbc4",
-      "source_id": "bbc-uk",
-      "title": "Doctors could have saved my husband's life - but they let him die",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_campaign=rss&at_medium=RSS",
-      "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
-      "published_at": "2026-12-20T07:27:37+00:00",
-      "fetched_at": "2026-12-20T15:17:59.322500+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "0383e7d9833e25e020d6",
-      "source_id": "guardian-us",
-      "title": "Bills battle past Bears to clinch AFC East as Seahawks fight back to clip Eagles",
-      "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles",
-      "summary": "Buffalo rally from 14 points down to win 34-28 Bills secure eighth consecutive playoff berth Seahawks boost playoff hopes with 25-17 win Josh Allen threw four touchdown passes and the Bills rallied from a 14-point first-half deficit to beat the Chicago Bears 34-28 on Saturday night and clinch Buffalo’s sixth AFC East title in seven years. DJ Moore caught two touchdown passes, including a go-ahead four-yard catch to put Buffalo up 17-14 with 1:13 left in the third quarter. Khalil Shakir and Keon Coleman also scored, and the AFC-leading Bills improved to 12-2 for their best record through 14 gam",
-      "published_at": "2026-12-20T07:22:29+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "Agencies",
-      "categories": [
-        "NFL",
-        "Buffalo Bills",
-        "Chicago Bears",
-        "Philadelphia Eagles",
-        "Seattle Seahawks",
-        "Sport",
-        "US sports"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "2ed548c3d1842af105df",
-      "source_id": "standard",
-      "title": "JD Vance auf konservativer Jugendkonferenz ausgebuht",
-      "url": "https://www.derstandard.at/story/3000000355173/jd-vance-auf-konservativer-jugendkonferenz-ausgebuht?ref=rss",
-      "summary": "Vance musste seine Rede auf der Konferenz \"AmericaFest\" mehrmals unterbrechen. Das \"Wall Street Journal\" sieht eine tiefe Spaltung der Partei",
-      "published_at": "2026-12-20T07:19:43+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "40d6622596d01586bdd4",
-      "source_id": "orf",
-      "title": "Entwurf für neues Sexualstrafrecht steht",
-      "url": "https://orf.at/stories/3451553/",
-      "summary": "",
-      "published_at": "2026-12-20T07:18:41+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Inland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "ad406fed36d796b71bc4",
-      "source_id": "guardian-us",
-      "title": "US Senate sends landmark college sports overhaul to Trump’s desk",
-      "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
-      "summary": "Senate votes 71-27 to send legislation to Trump Bill restricts transfers and reins in booster spending International athletes capped at 20% from 2029 The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself. The 71-27 vote early on Sunday gives final approval to the package, sending it to Donald Trump’s desk. It caps a last-ditch scramble by lawmakers to push the legislation past critics and",
-      "published_at": "2026-12-20T07:08:51+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "Associated Press",
-      "categories": [
-        "College sports",
-        "College football",
-        "College basketball",
-        "Sport",
-        "US sports",
-        "Donald Trump",
-        "NCAA"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "8c30514dc043030c0f63",
-      "source_id": "standard",
-      "title": "2026 erstmals seit fast 30 Jahren unter 10.000 Asyl-Anträge",
-      "url": "https://www.derstandard.at/story/3000000355172/asyl-jahr-d252rfte-erstmals-seit-1997-mit-unter-10000-antr228gen-enden?ref=rss",
-      "summary": "Es gibt mehr Abschiebungen mit Asylbezug als originäre Asylanträge. Der größere Teil der Ansuchen wurde von Personen gestellt, die schon im Land waren",
-      "published_at": "2026-12-20T07:07:00+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "cfd7ad47610269f6d0a7",
-      "source_id": "express-uk-politics",
-      "title": "Sharron Davies's Olympian battle for common sense - 'My whole agenda is just the truth'",
-      "url": "https://www.express.co.uk/news/politics/2275479/sharron-daviess-olympian-battle-common",
-      "summary": "The Olympic medallist says women today are led to believe they have 'got to look like Kim Kardashian' and conform to 'regressive' stereotypes",
-      "published_at": "2026-12-20T07:01:00+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "David Williamson",
-      "categories": [
-        "Politics",
-        "House of Lords",
-        "Gender equality",
-        "Women's rights",
-        "Sharron Davies",
-        "women’s rights in sport",
-        "gender debate"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "f970b83221bf53593cd4",
-      "source_id": "guardian-uk-politics",
-      "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
-      "summary": "Defend Our Juries criticise ‘draconian’ proscription as majority of 3,034 arrests linked to support for Palestine Action Counter-terror arrests in Great Britain were six times higher than all of the EU member states combined last year owing to the proscription of Palestine Action. There were 3,034 arrests in Great Britain in 2025 and 2,279 of those were linked to support for the direct action group banned in July last year, which targeted UK entities it claims to be complicit in Israeli oppression of Palestinians. Most were of people holding signs that said: “I oppose genocide, I support Pales",
-      "published_at": "2026-12-20T07:00:02+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "Haroon Siddique Legal affairs correspondent",
-      "categories": [
-        "Palestine Action",
-        "UK news",
-        "Counter-terrorism policy",
-        "UK security and counter-terrorism",
-        "Politics"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "81d85528f561a5ad9637",
-      "source_id": "standard",
-      "title": "US-Militär: Vier Tote bei Angriff auf Schmugglerboot in der Karibik",
-      "url": "https://www.derstandard.at/story/3000000355171/us-milit228r-vier-tote-bei-angriff-auf-schmugglerboot-in-der-karibik?ref=rss",
-      "summary": "Das US-Militär hat auch ein mutmaßliches Drogenboot im Pazifik angegriffen, bei dem drei Menschen überlebten",
-      "published_at": "2026-12-20T06:47:35+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "ac18bbf59a6aa67caed5",
-      "source_id": "bbc-business",
-      "title": "The food banks relieving Christmas anxiety",
-      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_campaign=rss&at_medium=RSS",
-      "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
-      "published_at": "2026-12-20T06:47:12+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "bbc-business",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "f2414f1b2ef6e2bfb71a",
-      "source_id": "orf",
-      "title": "Russland meldet neuen ukrainischen Angriff auf Krim-Brücke",
-      "url": "https://orf.at/stories/3451550/",
-      "summary": "",
-      "published_at": "2026-12-20T06:39:43+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "7a6638420146e084f80f",
-      "source_id": "orf",
-      "title": "Mattle drängt auf Pensionsreform",
-      "url": "https://orf.at/stories/3451549/",
-      "summary": "",
-      "published_at": "2026-12-20T06:38:50+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Inland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "fb7488bb1373431c998f",
-      "source_id": "orf",
-      "title": "2026 von russischen Rückschlägen geprägt",
-      "url": "https://orf.at/stories/3451296/",
-      "summary": "Der russische Angriffskrieg gegen die Ukraine währt schon bald fünf Jahre, er hat sich längst zum Abnutzungskrieg entwickelt. Im ablaufenden Jahr konnte die Ukraine zumindest den Vormarsch der Russen aufhalten. Russland verlor laut NATO mittlerweile rund 700.000 Soldaten, und der Krieg erreicht nun auch russische Großstädte. Doch bei Kreml-Chef Wladimir Putin zeigen sich keinerlei Anzeichen auf eine baldige Friedenslösung.",
-      "published_at": "2026-12-20T06:25:47+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "7f7fd497ac172361e052",
-      "source_id": "orf",
-      "title": "US-Militär: Tote bei Angriff auf angebliches Drogenboot",
-      "url": "https://orf.at/stories/3451547/",
-      "summary": "",
-      "published_at": "2026-12-20T06:25:22+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "de7ce4e981c3265a8dc4",
-      "source_id": "orf",
-      "title": "Vance auf konservativer Jugendkonferenz ausgebuht",
-      "url": "https://orf.at/stories/3451546/",
-      "summary": "",
-      "published_at": "2026-12-20T06:22:18+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "d09f30981dd8696991da",
-      "source_id": "standard",
-      "title": "Ardo-Aus: Sozialplan soll am Montag präsentiert werden",
-      "url": "https://www.derstandard.at/story/3000000355170/ardo-aus-sozialplan-soll-am-montag-praesentiert-werden?ref=rss",
-      "summary": "Für die Sicherung der heimischen Spinatproduktion stellen das Landwirtschaftsministerium und das Land Niederösterreich zwei Millionen Euro bereit",
-      "published_at": "2026-12-20T06:21:42+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "7371e2381f442da7baa5",
-      "source_id": "orf",
-      "title": "Huthis melden zehn Tote bei saudi-arabischen Angriffen",
-      "url": "https://orf.at/stories/3451545/",
-      "summary": "",
-      "published_at": "2026-12-20T06:17:12+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "9649c13379f27e6720e7",
-      "source_id": "orf",
-      "title": "Hamas: Elf Tote bei israelischen Angriffen",
-      "url": "https://orf.at/stories/3451544/",
-      "summary": "",
-      "published_at": "2026-12-20T06:13:58+00:00",
-      "fetched_at": "2026-12-20T08:20:05.099704+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
     }
   ],
   "stories": [
+    {
+      "id": "story-c80bd0fa5bb6cb7ffa56",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "overview": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T22:55:49+00:00",
+      "updated_at": "2026-12-24T22:55:49+00:00",
+      "article_ids": [
+        "2e78997a3449709e6dd1"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9f7fbb35f47a04eb25ab",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "overview": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T22:54:03+00:00",
+      "updated_at": "2026-12-24T22:54:03+00:00",
+      "article_ids": [
+        "3a73cfb77056b80e543c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9783c481359817269a22",
+      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+      "overview": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T22:28:24+00:00",
+      "updated_at": "2026-12-24T22:28:24+00:00",
+      "article_ids": [
+        "e15ab1ddac9badf1ef56"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7a01b3cd3a7fb7385bd0",
+      "title": "Papst ruft zu Frieden und Einigkeit auf",
+      "overview": "Papst Leo XIV. hat bei der Christmette im Petersdom die Hoffnung auf Frieden in aller Welt geäußert. „Möge dieser Friede von Weihnachten wachsen und sich heute in der ganzen Welt ausbreiten“, sagte das Oberhaupt der katholischen Kirche am Donnerstagabend im Vatikan. In seiner Predigt rief der Papst die Gläubigen zu Nächstenliebe, Demut und Hingabe auf.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T22:15:15+00:00",
+      "updated_at": "2026-12-24T22:15:15+00:00",
+      "article_ids": [
+        "32050d1c638ca1a1605d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-3cb51ba38209839dd8e2",
+      "title": "Trump set to impose export controls on AI chips to China",
+      "overview": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T22:09:34+00:00",
+      "updated_at": "2026-12-24T22:09:34+00:00",
+      "article_ids": [
+        "8e3ed82948043874e5bd"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-f2aac14c11f109d53114",
+      "title": "Spaniens König warnt vor „Konfrontation und Spaltung“",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T21:58:59+00:00",
+      "updated_at": "2026-12-24T21:58:59+00:00",
+      "article_ids": [
+        "acb1b67dc6f2709cae83"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a03cc9987b3cbe725b40",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "overview": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T21:41:34+00:00",
+      "updated_at": "2026-12-24T21:41:34+00:00",
+      "article_ids": [
+        "b7f51a0ae53a44132149"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-10964db1078fc32802f3",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "overview": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T21:22:33+00:00",
+      "updated_at": "2026-12-24T21:22:33+00:00",
+      "article_ids": [
+        "6416f47f82814b0f16d9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5dcf50b6daa1ee044e9a",
+      "title": "Außeneinsatz zur Reparatur der ISS am Heiligen Abend",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T21:08:08+00:00",
+      "updated_at": "2026-12-24T21:08:08+00:00",
+      "article_ids": [
+        "8c2447a1a7f3a23e346d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-66fb61898ba92e4df8d7",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "overview": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T20:56:02+00:00",
+      "updated_at": "2026-12-24T20:56:02+00:00",
+      "article_ids": [
+        "5e8f766bfa965a5aea9c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-98bb6f08ca9ef0f476a2",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "overview": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T20:54:43+00:00",
+      "updated_at": "2026-12-24T20:54:43+00:00",
+      "article_ids": [
+        "2c03e0d5b744e52f4afc"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-75997951134a27393e22",
+      "title": "Flughafen in Tripolis nach über einem Jahrzehnt wieder offen",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T20:54:28+00:00",
+      "updated_at": "2026-12-24T20:54:28+00:00",
+      "article_ids": [
+        "c3f3c0d00d6ac99a96fd"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-2bc3b4eeb2323a762f67",
+      "title": "Man, 18, dies after being hit by police car",
+      "overview": "The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T20:20:43+00:00",
+      "updated_at": "2026-12-24T20:20:43+00:00",
+      "article_ids": [
+        "c01119b17aba088c0551"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-10f82c59d6b0fa40185e",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "overview": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T19:53:56+00:00",
+      "updated_at": "2026-12-24T19:53:56+00:00",
+      "article_ids": [
+        "eb6faa6a4d0ce34a55c6"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-35540eca6af51f04f843",
+      "title": "Unwetter beeinträchtigt Flugverkehr an der US-Ostküste",
+      "overview": "Auf den Flughäfen John F. Kennedy und Newark wurden teilweise Startverbote erlassen",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T19:17:23+00:00",
+      "updated_at": "2026-12-24T19:17:23+00:00",
+      "article_ids": [
+        "e1f9ff9db5bcccbf37ce"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-545a608df5c5aa8c86c7",
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "overview": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T19:16:27+00:00",
+      "updated_at": "2026-12-24T19:16:27+00:00",
+      "article_ids": [
+        "c6ccc11d0eba2c910cc0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e1c6c06b162e71933aea",
+      "title": "17,8 Millionen Euro gespendet",
+      "overview": "Auch heuer haben die Österreicherinnen und Österreicher zu Weihnachten große Hilfsbereitschaft gezeigt. Die Spendenaktion von „Licht ins Dunkel“ mit dem großen Aktionstag am 24. Dezember brachte insgesamt in diesem Jahr rund 17,8 Millionen Euro.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T19:10:07+00:00",
+      "updated_at": "2026-12-24T19:10:07+00:00",
+      "article_ids": [
+        "30dc1c8875d9f456cb84"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a947598165fb7ce79ac3",
+      "title": "Waffenruhe hält weitgehend",
+      "overview": "Die erste der drei vereinbarten Waffenruhen zwischen der Ukraine und Russland hält laut Angaben der beiden Kriegsparteien weitgehend. Beide warfen sich jedoch gegenseitig einzelne Verstöße vor. Der ukrainische Präsident Wolodymyr Selenskyj und führende europäische Politikerinnen und Politiker forderten am Donnerstag indes, die Waffenruhe auszuweiten. Der Kreml reagierte ablehnend.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T19:10:06+00:00",
+      "updated_at": "2026-12-24T19:10:06+00:00",
+      "article_ids": [
+        "ab71de6ae63bddd00f34"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9f1b535bf955ea55e040",
+      "title": "Cowboys’ CeeDee Lamb vents about NFL fines: ‘If you don’t want me here just say dat’",
+      "overview": "Lamb says he’s paid ‘well over’ $200,000 in fines Receiver says he has been fined for every game Five-time Pro Bowler tied for NFL lead in receptions Dallas Cowboys wide receiver CeeDee Lamb feels as though he has been in the giving spirit far too often – and we’re not just talking about the holidays. Lamb, 27, took to social media to vent his frustration about routinely being fined by the NFL this season. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T19:05:42+00:00",
+      "updated_at": "2026-12-24T19:05:42+00:00",
+      "article_ids": [
+        "06bc7ff77c5881f0e9b0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-632a7ed39176d0ffd3ad",
+      "title": "How an iconic White House Christmas tradition honors fallen troops",
+      "overview": "A time-honored Christmas tradition at the White House will continue this year when President Donald Trump's administration pays tribute to the family of fallen heroes who made the ultimate sacrifice for their fellow Americans. Each year in the White House Blue Room, one of the three state parlors on the first floor of the president's abode, a Christmas tree is decorated in honor of Gold Star Families, those who have lost loved ones in combat. Of all the pine, spruce and firs that line the halls during the season, this one serves as the official White House Christmas tree every year. The tree, ",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T19:00:20+00:00",
+      "updated_at": "2026-12-24T19:00:20+00:00",
+      "article_ids": [
+        "1d383b0ce52a0da5fa85"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-485cdd6b89f016d78847",
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "overview": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals. ",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T18:55:21+00:00",
+      "updated_at": "2026-12-24T18:55:21+00:00",
+      "article_ids": [
+        "58c1e28a8f75012a8e61"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-8c5e449f6d6e0ab2e028",
+      "title": "Trump will Exportkontrollgesetz für Chips unterschreiben",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T18:41:48+00:00",
+      "updated_at": "2026-12-24T18:41:48+00:00",
+      "article_ids": [
+        "61419d6bf8cd84bf910b"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c87cd217d15e5f5203ad",
+      "title": "Kuwait meldet erneut Abwehr feindlicher Drohnen",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T18:39:29+00:00",
+      "updated_at": "2026-12-24T18:39:29+00:00",
+      "article_ids": [
+        "a701a98a2a3663d893d3"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9c74ae7a8bd2674c1170",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "overview": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T18:33:42+00:00",
+      "updated_at": "2026-12-24T18:33:42+00:00",
+      "article_ids": [
+        "b4b964e283f401510c52"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-61a240f3500920ede170",
+      "title": "Radical city council goes too far for progressive mayor, guts police budget proposal days after chief’s murder",
+      "overview": "The left-wing Minneapolis City Council overrode Democratic Mayor Jacob Frey’s veto to force through a 2027 budget slashing $10 million from the police department just weeks after the murder of a local police chief within city limits — igniting an unusual clash between the liberal mayor and a council even further to his left. The 11-2 vote puts Frey, better known for attacking federal immigration enforcement and Trump administration policies, in the rare position of defending law enforcement and rebuking his own party’s defund-the-police wing. \"A lot of these so-called cuts aren't real cuts. Ex",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T18:30:18+00:00",
+      "updated_at": "2026-12-24T18:30:18+00:00",
+      "article_ids": [
+        "e0b688faca69059bbe8b"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a6ed23038973de756bc9",
+      "title": "Marlboro-Konzern will Gauloises und Co. übernehmen",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T16:58:55+00:00",
+      "updated_at": "2026-12-24T18:28:52+00:00",
+      "article_ids": [
+        "fb369e06f18771d58297",
+        "2f5493b9e00b22e3a66e"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "gauloises",
+        "konzern",
+        "marlboro",
+        "übernehmen"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-3b2583ef9390dc95d6c5",
+      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "overview": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T18:13:50+00:00",
+      "updated_at": "2026-12-24T18:13:50+00:00",
+      "article_ids": [
+        "4e6d629c943dbac88ea9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-1fdfd77826ff6a7fd521",
+      "title": "Türkisches Gericht lässt LGBT-Aktivisten und Journalistin frei",
+      "overview": "Tuğba Tekerek und Mitglieder der LGBT-Organisation Kaos GL verbrachten mehr als 100 Tage in Untersuchungshaft",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T18:07:53+00:00",
+      "updated_at": "2026-12-24T18:07:53+00:00",
+      "article_ids": [
+        "f8c1ced67a5c907605f0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-051e287f71368909d6fb",
+      "title": "Mindestens 115 Tote nach schwerem Regen in DR Kongo",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T18:05:48+00:00",
+      "updated_at": "2026-12-24T18:05:48+00:00",
+      "article_ids": [
+        "d5c264d3a1e640308bb3"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-899aaeb545e3339fdab0",
+      "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
+      "overview": "Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ response Index on Censorship said it had been blocked in Vietnam and Turkey after publishing its “tyrant of the year” list and had faced threats that it had reported to UK police. The London-based organisation published its annual list this month. It featured Vietnam’s president, Tô Lâm, and Turkey’s justice minister, Akin Gürlek, alongside nine others including the UK Home Office. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T18:00:30+00:00",
+      "updated_at": "2026-12-24T18:00:30+00:00",
+      "article_ids": [
+        "0e1c98fb58a8a20d897c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9d82a64528a34b7eedf1",
+      "title": "Was wissen wir sicher über Jesus und Buddha? Vor allem die Wirkungsgeschichte",
+      "overview": "Eve-Marie Becker und Helwig Schmidt-Glintzer schreiben in aktuellen Büchern auf einem schmalen Grat zwischen Historizität und Hagiografie. Das aber akribisch und detailreich",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T18:00:00+00:00",
+      "updated_at": "2026-12-24T18:00:00+00:00",
+      "article_ids": [
+        "7ff73545fb4409035790"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-1b5a6575c2001980e46a",
+      "title": "Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+      "overview": "Das Bezirksgericht Amsterdam untersagt dem Facebook- und Instagram-Konzern auch, Aufnahmen von Menschen in den Niederlanden für das Training von KI-Modellen zu nutzen",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T11:49:48+00:00",
+      "updated_at": "2026-12-24T17:59:36+00:00",
+      "article_ids": [
+        "5bcaff7533d496209a1e",
+        "474ed4de7233315e2e0d"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "brillen",
+        "gericht",
+        "meta",
+        "verbietet",
+        "verkauf"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7a6d18db2987e259373a",
+      "title": "Ro Khanna pushes ‘America’s next New Deal’ with $25 minimum wage as he weighs presidential bid: report",
+      "overview": "Rep. Ro Khanna, D-Calif., is pushing an economic platform with a $25 minimum hourly wage, universal healthcare and taxes on billionaires' fortunes as he weighs running for the 2028 Democratic presidential nomination, a report said. Khanna said earlier this month that he plans to use the current holiday season to decide whether to launch a 2028 presidential campaign and enter what is expected to be a crowded Democratic primary field. He indicated he is leaning toward a run and making a personal decision before the 120th Congress convenes on Jan. 3. \"It’s time for America’s next New Deal,\" Khann",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T17:55:54+00:00",
+      "updated_at": "2026-12-24T17:55:54+00:00",
+      "article_ids": [
+        "75e70dd0d940b748ebb4"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-f536e2a500ac5d4b6745",
       "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
@@ -26122,6 +27338,42 @@
       "updated_at": "2026-12-24T17:40:07+00:00",
       "article_ids": [
         "855590a6aba0428ebc79"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-55573f978fdfe25d29ec",
+      "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
+      "overview": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T17:34:32+00:00",
+      "updated_at": "2026-12-24T17:34:32+00:00",
+      "article_ids": [
+        "89af1aa042b31afe12f8"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -26430,42 +27682,6 @@
         "unknown": 0
       },
       "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a6ed23038973de756bc9",
-      "title": "Marlboro-Konzern will Gauloises und Co. übernehmen",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-24T16:58:55+00:00",
-      "updated_at": "2026-12-24T16:58:55+00:00",
-      "article_ids": [
-        "fb369e06f18771d58297"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
       "countries": [
         "AT"
       ],
@@ -26838,6 +28054,42 @@
         "teenager",
         "wounds"
       ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e98bb61569a4e596d8f2",
+      "title": "Former BP boss lined up as chair of trading house Mercuria",
+      "overview": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T16:27:17+00:00",
+      "updated_at": "2026-12-24T16:27:17+00:00",
+      "article_ids": [
+        "ee5b40193441eb5733e7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -29063,42 +30315,6 @@
       "updated_at": "2026-12-24T11:58:29+00:00",
       "article_ids": [
         "a356786950def16e08eb"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-1b5a6575c2001980e46a",
-      "title": "Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
-      "overview": "Das Bezirksgericht Amsterdam untersagt dem Facebook- und Instagram-Konzern auch, Aufnahmen von Menschen in den Niederlanden für das Training von KI-Modellen zu nutzen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-24T11:49:48+00:00",
-      "updated_at": "2026-12-24T11:49:48+00:00",
-      "article_ids": [
-        "5bcaff7533d496209a1e"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -32181,6 +33397,42 @@
       "ai": null
     },
     {
+      "id": "story-da09597a9fe54beccd74",
+      "title": "The snow art Christmas scenes that have taken over part of Glasgow",
+      "overview": "Lisa Good has created snow art for the windows of more than two dozen shops and homes in the Shawlands area.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T06:04:42+00:00",
+      "updated_at": "2026-12-24T06:04:42+00:00",
+      "article_ids": [
+        "7ece94c0840e97c2475a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-da28832253cd928c7496",
       "title": "Anger over HS2 construction work on Christmas Day",
       "overview": "Residents living next to an HS2 construction site in west London say they are angry work will continue on Christmas Day.",
@@ -32477,6 +33729,42 @@
       "updated_at": "2026-12-24T05:00:09+00:00",
       "article_ids": [
         "2b016b475659e8d54445"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-cf9e860cea6a2f2ff98d",
+      "title": "Inside Moderna’s cancer vaccine factory",
+      "overview": "The US drugmaker’s oncology ambitions are sky-high. Can it pull them off?",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T05:00:09+00:00",
+      "updated_at": "2026-12-24T05:00:09+00:00",
+      "article_ids": [
+        "a1fe832f5568d9af64d7"
       ],
       "publisher_count": 1,
       "article_counts": {
@@ -32996,6 +34284,42 @@
         "unknown": 1
       },
       "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-49fa5c301dd7b0d29f23",
+      "title": "Is this the end for Nvidia in China?",
+      "overview": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-24T01:04:15+00:00",
+      "updated_at": "2026-12-24T01:04:15+00:00",
+      "article_ids": [
+        "9ed754a4867ac1f4eb54"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
       "countries": [
         "UK"
       ],
@@ -49394,13 +50718,14 @@
       "ai": null
     },
     {
-      "id": "story-3d1990ad224fd336fcbf",
-      "title": "Huthis melden Tote bei Angriff auf Lager",
+      "id": "story-925aedd426f923410dc6",
+      "title": "Bericht: Vier Tote bei US-Angriff im Irak",
       "overview": "",
       "title_kind": "source_headline",
-      "first_published": "2026-12-22T15:41:20+00:00",
+      "first_published": "2026-12-21T22:24:28+00:00",
       "updated_at": "2026-12-22T15:41:20+00:00",
       "article_ids": [
+        "310e8b7ab1f79d837da8",
         "4b805f186c2b07269479"
       ],
       "publisher_count": 1,
@@ -49408,7 +50733,7 @@
         "left": 0,
         "centre": 0,
         "right": 0,
-        "unknown": 1
+        "unknown": 2
       },
       "publisher_counts": {
         "left": 0,
@@ -49421,7 +50746,11 @@
         "AT"
       ],
       "language": "de",
-      "common_terms": [],
+      "common_terms": [
+        "angriff",
+        "bei",
+        "tote"
+      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -55650,34 +56979,43 @@
       "ai": null
     },
     {
-      "id": "story-aad8b4beda9240bc728b",
-      "title": "Russland: Nach Angriff auf Krim-Brücke Verkehr gestoppt",
-      "overview": "Polens Geheimdienst will einen russischen Anschlag auf eine Lagerhalle verhindert habe",
+      "id": "story-6d0fcb03ce8030f56d7a",
+      "title": "Russland: Nach Angriff auf Brücke zur Krim Verkehr gestoppt",
+      "overview": "",
       "title_kind": "source_headline",
-      "first_published": "2026-12-22T07:26:49+00:00",
+      "first_published": "2026-12-22T05:32:25+00:00",
       "updated_at": "2026-12-22T07:26:49+00:00",
       "article_ids": [
+        "7c97053f28e619afd308",
         "77abdcabf3af398ab350"
       ],
-      "publisher_count": 1,
+      "publisher_count": 2,
       "article_counts": {
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 0
+        "unknown": 1
       },
       "publisher_counts": {
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 0
+        "unknown": 1
       },
-      "category": "Politics",
+      "category": "World",
       "countries": [
         "AT"
       ],
       "language": "de",
-      "common_terms": [],
+      "common_terms": [
+        "angriff",
+        "brücke",
+        "gestoppt",
+        "krim",
+        "nach",
+        "russland",
+        "verkehr"
+      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -56511,48 +57849,6 @@
       ],
       "language": "de",
       "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-6d0fcb03ce8030f56d7a",
-      "title": "Russland meldet neuen ukrainischen Angriff auf Krim-Brücke",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T06:39:43+00:00",
-      "updated_at": "2026-12-22T05:32:25+00:00",
-      "article_ids": [
-        "f2414f1b2ef6e2bfb71a",
-        "7c97053f28e619afd308"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 2
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "angriff",
-        "brücke",
-        "krim",
-        "russland"
-      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -58275,50 +59571,6 @@
       ],
       "language": "en",
       "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-925aedd426f923410dc6",
-      "title": "US-Militär: Tote bei Angriff auf angebliches Drogenboot",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T06:25:22+00:00",
-      "updated_at": "2026-12-21T22:24:28+00:00",
-      "article_ids": [
-        "7f7fd497ac172361e052",
-        "81d85528f561a5ad9637",
-        "310e8b7ab1f79d837da8"
-      ],
-      "publisher_count": 2,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 2
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "angriff",
-        "bei",
-        "militär",
-        "tote",
-        "vier"
-      ],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -65398,43 +66650,33 @@
     },
     {
       "id": "story-589d0fe314cb44e6b920",
-      "title": "Hamas: Elf Tote bei israelischen Angriffen",
-      "overview": "",
+      "title": "Mehrere Tote bei israelischen Angriffen im Gazastreifen",
+      "overview": "Israels Premier Eisenkot traf Mitglieder des Gaza-Friedensrats. Unicef warnt vor Gefahren für Kinder durch den Wintereinbruch",
       "title_kind": "source_headline",
-      "first_published": "2026-12-20T06:13:58+00:00",
+      "first_published": "2026-12-21T11:25:58+00:00",
       "updated_at": "2026-12-21T11:25:58+00:00",
       "article_ids": [
-        "9649c13379f27e6720e7",
-        "3469554b479b6ebd32be",
         "0399291d176c87069423"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
-        "left": 2,
+        "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 1
+        "unknown": 0
       },
       "publisher_counts": {
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 1
+        "unknown": 0
       },
-      "category": "World",
+      "category": "Politics",
       "countries": [
         "AT"
       ],
       "language": "de",
-      "common_terms": [
-        "angriffen",
-        "bei",
-        "elf",
-        "gazastreifen",
-        "hamas",
-        "israelischen",
-        "tote"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -73058,40 +74300,33 @@
     },
     {
       "id": "story-741a6affff6375270b80",
-      "title": "Venedig kann Eintrittsgebühr für Tagestouristen erhöhen",
-      "overview": "",
+      "title": "Venedig kann Eintrittsgebühr für Tagestouristen auf 20 Euro erhöhen",
+      "overview": "Der Haushaltsausschuss des italienischen Parlaments hat die Neuregelung gebilligt. 2027 sind bereits 72 kostenpflichtige Tage vorgesehen, eine automatische Erhöhung ist nicht vorgesehen",
       "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:53:22+00:00",
+      "first_published": "2026-12-20T13:47:48+00:00",
       "updated_at": "2026-12-20T13:47:48+00:00",
       "article_ids": [
-        "8ebafeff3cb966ce8cbd",
         "9d211ebea13c2567fee2"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 1
+        "unknown": 0
       },
       "publisher_counts": {
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 1
+        "unknown": 0
       },
-      "category": "World",
+      "category": "Politics",
       "countries": [
         "AT"
       ],
       "language": "de",
-      "common_terms": [
-        "eintrittsgebühr",
-        "erhöhen",
-        "kann",
-        "tagestouristen",
-        "venedig"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -74073,39 +75308,33 @@
     },
     {
       "id": "story-555b803838bbffa9c230",
-      "title": "2026 erstmals seit fast 30 Jahren unter 10.000 Asyl-Anträge",
-      "overview": "Es gibt mehr Abschiebungen mit Asylbezug als originäre Asylanträge. Der größere Teil der Ansuchen wurde von Personen gestellt, die schon im Land waren",
+      "title": "Wohl erstmals seit 1997 unter 10.000 Asylanträge",
+      "overview": "",
       "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:07:00+00:00",
+      "first_published": "2026-12-20T12:15:37+00:00",
       "updated_at": "2026-12-20T12:15:37+00:00",
       "article_ids": [
-        "8c30514dc043030c0f63",
         "41bf0335d73ce0736e90"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
-        "left": 1,
+        "left": 0,
         "centre": 0,
         "right": 0,
         "unknown": 1
       },
       "publisher_counts": {
-        "left": 1,
+        "left": 0,
         "centre": 0,
         "right": 0,
         "unknown": 1
       },
-      "category": "Politics",
+      "category": "World",
       "countries": [
         "AT"
       ],
       "language": "de",
-      "common_terms": [
-        "000",
-        "erstmals",
-        "seit",
-        "unter"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -76097,1066 +77326,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-fb56e870d27e18b08745",
-      "title": "Pogačar beim Training am Berg schneller als die Polizei erlaubt",
-      "overview": "UAE-Profi überschritt bei Saisonvorbereitung in Spanien Tempolimit und wurde von der Polizei gestoppt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:50:23+00:00",
-      "updated_at": "2026-12-20T08:50:23+00:00",
-      "article_ids": [
-        "a6e82d88061f8d506175"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-780e011370f279505e34",
-      "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
-      "overview": "Carolyn Harris says that calls for the UK to devolve more powers to Wales is not party policy.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:49:42+00:00",
-      "updated_at": "2026-12-20T08:49:42+00:00",
-      "article_ids": [
-        "74402937a1ca6a2afc00"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ba802efd4114063bd757",
-      "title": "Tote vor Lampedusa: Rom verteidigt Migrationspolitik",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:49:31+00:00",
-      "updated_at": "2026-12-20T08:49:31+00:00",
-      "article_ids": [
-        "8a7a5227ae7219dbe72d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-f28a454b6bd168a75a45",
-      "title": "Dozens injured in Israel as anti-government protests turn violent",
-      "overview": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:41:59+00:00",
-      "updated_at": "2026-12-20T08:41:59+00:00",
-      "article_ids": [
-        "0b5be7804c77d0f190ce"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-dcf098a988880a501181",
-      "title": "Auch Riesentorlauf der Frauen in St. Moritz abgesagt",
-      "overview": "Damit konnte nur eines der drei geplanten Rennen im Oberengadin stattfinden",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:32:00+00:00",
-      "updated_at": "2026-12-20T08:32:00+00:00",
-      "article_ids": [
-        "bbc3c1c81e345b3416b3"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-37cb67012dfe7413fec9",
-      "title": "Krim-Brücke von Ukraine mit Drohnen und Raketen angegriffen",
-      "overview": "US-Geheimdienste vermuten laut einem Bericht Russland hinter der Explosionsserie in Serbien. Rumänien schoss eine Drohne im eigenen Luftraum ab",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:15:04+00:00",
-      "updated_at": "2026-12-20T08:15:04+00:00",
-      "article_ids": [
-        "1c67e3fa3f0c9e5d9251"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e2c372fa11656335e0ef",
-      "title": "Andy Burnham forced to slap down attacks on King from his own government",
-      "overview": "The PM has called for a stop to \"unauthorised briefings\" against the King.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:14:00+00:00",
-      "updated_at": "2026-12-20T08:14:00+00:00",
-      "article_ids": [
-        "e4404352f28988d8da05"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-42aba8c89e91fe663555",
-      "title": "Jordanien richtet neun wegen Terrorakten verurteilte Männer hin",
-      "overview": "Drei Männer sind wegen eines tödlichen Anschlags auf eine Kirche im Oktober gehängt worden",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:07:05+00:00",
-      "updated_at": "2026-12-20T08:07:05+00:00",
-      "article_ids": [
-        "928129a638c87b311423"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7f19f4fba567b4f6fb47",
-      "title": "4. Advent-Gewinnspiel: Hamilton Khaki Field Mechanical „Call of Duty“",
-      "overview": "Gemeinsam mit Juwelier Theuerer verlost DER STANDARD die begehrte vergriffene und hochwertige Armbanduhr von Hamilton",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:00:00+00:00",
-      "updated_at": "2026-12-20T08:00:00+00:00",
-      "article_ids": [
-        "679b1372c00c2c604615"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-4c8310100f8ba80f78ab",
-      "title": "Zu Besuch im Tageshospiz: Prost, auf das Leben!",
-      "overview": "Im Tageshospiz verbringen unheilbar kranke Menschen einen Tag außerhalb ihrer eigenen vier Wände, werden betreut und finden Gesellschaft. Der Tod ist hier kein Tabu, aber auch nicht ständig Thema",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:00:00+00:00",
-      "updated_at": "2026-12-20T08:00:00+00:00",
-      "article_ids": [
-        "82488f1cebf8ffb0c9d7"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-19d66e32b2ea6093a68e",
-      "title": "Manufaktur Weihnachtsmagie: Vea Kaiser über Wichtelstreiche und gechillte Mamas",
-      "overview": "Die Schriftstellerin macht sich Gedanken, warum die schönste Zeit des Jahres trotz aller Magie und Vorfreude auf das Fest der Liebe auch sehr überfordernd sein kann",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T08:00:00+00:00",
-      "updated_at": "2026-12-20T08:00:00+00:00",
-      "article_ids": [
-        "e2d062f3d11e5d0166e1"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7b84c8b26f192eacbcc5",
-      "title": "Huthis melden zehn Tote bei saudi-arabischen Angriffen",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T06:17:12+00:00",
-      "updated_at": "2026-12-20T07:59:12+00:00",
-      "article_ids": [
-        "7371e2381f442da7baa5",
-        "2e611cdf404f78e1c992"
-      ],
-      "publisher_count": 2,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "angriffen",
-        "arabischen",
-        "bei",
-        "huthis",
-        "melden",
-        "saudi",
-        "tote",
-        "zehn"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-85f7508ee5aaa081c2a1",
-      "title": "Wie Wahrheit in Krems: Ein Katalog mit Karikaturen und Zeichnungen von Oliver Schopf",
-      "overview": "Oliver Schopfs Zeichnungen und Karikaturen sind visuelle Zeitgeschichte. Nun ist ein Katalog seiner Werke mit Schwerpunkt auf die jüngsten Arbeiten des Künstlers erschienen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:54:00+00:00",
-      "updated_at": "2026-12-20T07:54:00+00:00",
-      "article_ids": [
-        "708d16627f81b6e6f66b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-10779e868f2f7f4f0ef9",
-      "title": "Fury as Andy Burnham's 10-year plan 'will cost households £4,000 each'",
-      "overview": "The Prime Minister unveiled his \"Hope for Britain\" proposals earlier this week.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:52:00+00:00",
-      "updated_at": "2026-12-20T07:52:00+00:00",
-      "article_ids": [
-        "b6fed827bd0af62a9871"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-38077c7762492521bc43",
-      "title": "BBQ was used to heat home, fire service says",
-      "overview": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:40:58+00:00",
-      "updated_at": "2026-12-20T07:40:58+00:00",
-      "article_ids": [
-        "cfdfd24f0998598dbeca"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-6c8df60ee9169b518387",
-      "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
-      "overview": "Die First Lady der USA forderte den republikanischen Kongressabgeordneten Massie zu einer Entschuldigung auf",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:37:51+00:00",
-      "updated_at": "2026-12-20T07:37:51+00:00",
-      "article_ids": [
-        "7de13a66fad1bdf1fc1d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-368ba08b544357629eff",
-      "title": "Moritz Aisslinger legt ein ideales Sachbuch über das Jahr Null als Wendepunkt vor",
-      "overview": "Der Journalist Moritz Aisslinger hat eine Fülle an Material über das Jahr Null, das unsere Zeitrechnung begründete, zusammengetragen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:33:00+00:00",
-      "updated_at": "2026-12-20T07:33:00+00:00",
-      "article_ids": [
-        "2f8a567700ce301558bc"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e091707c65c1b7d5fc83",
-      "title": "Viele Verletzte bei Demo gegen Regierung",
-      "overview": "Die Proteste gegen die neue israelische Regierung sind am Samstagabend eskaliert: Die Polizei meldete 43 verletzte Einsatzkräfte, so die BBC am Sonntag. 45 Menschen wurden festgenommen. Der abgewählte Regierungschef Benjamin Netanjahu rief seine Anhängerinnen und Anhänger dazu auf, so lange weiter zu demonstrieren, bis die Regierung gestürzt sei.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:31:02+00:00",
-      "updated_at": "2026-12-20T07:31:02+00:00",
-      "article_ids": [
-        "2372ddf83dd24aafc75c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-6a560c4885375974da1c",
-      "title": "Doctors could have saved my husband's life - but they let him die",
-      "overview": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:27:37+00:00",
-      "updated_at": "2026-12-20T07:27:37+00:00",
-      "article_ids": [
-        "322f905592c6be0dcbc4"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-45684a3893aa5447a22a",
-      "title": "Bills battle past Bears to clinch AFC East as Seahawks fight back to clip Eagles",
-      "overview": "Buffalo rally from 14 points down to win 34-28 Bills secure eighth consecutive playoff berth Seahawks boost playoff hopes with 25-17 win Josh Allen threw four touchdown passes and the Bills rallied from a 14-point first-half deficit to beat the Chicago Bears 34-28 on Saturday night and clinch Buffalo’s sixth AFC East title in seven years. DJ Moore caught two touchdown passes, including a go-ahead four-yard catch to put Buffalo up 17-14 with 1:13 left in the third quarter. Khalil Shakir and Keon Coleman also scored, and the AFC-leading Bills improved to 12-2 for their best record through 14 gam",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:22:29+00:00",
-      "updated_at": "2026-12-20T07:22:29+00:00",
-      "article_ids": [
-        "0383e7d9833e25e020d6"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-4945fb43494b1249d285",
-      "title": "Vance auf konservativer Jugendkonferenz ausgebuht",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T06:22:18+00:00",
-      "updated_at": "2026-12-20T07:19:43+00:00",
-      "article_ids": [
-        "de7ce4e981c3265a8dc4",
-        "2ed548c3d1842af105df"
-      ],
-      "publisher_count": 2,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "ausgebuht",
-        "jugendkonferenz",
-        "konservativer",
-        "vance"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-f95a10abe4672966e4fc",
-      "title": "Entwurf für neues Sexualstrafrecht steht",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:18:41+00:00",
-      "updated_at": "2026-12-20T07:18:41+00:00",
-      "article_ids": [
-        "40d6622596d01586bdd4"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-bbd12792af95f3b978a7",
-      "title": "US Senate sends landmark college sports overhaul to Trump’s desk",
-      "overview": "Senate votes 71-27 to send legislation to Trump Bill restricts transfers and reins in booster spending International athletes capped at 20% from 2029 The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself. The 71-27 vote early on Sunday gives final approval to the package, sending it to Donald Trump’s desk. It caps a last-ditch scramble by lawmakers to push the legislation past critics and",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:08:51+00:00",
-      "updated_at": "2026-12-20T07:08:51+00:00",
-      "article_ids": [
-        "ad406fed36d796b71bc4"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-389e7333f2541cc756bf",
-      "title": "Sharron Davies's Olympian battle for common sense - 'My whole agenda is just the truth'",
-      "overview": "The Olympic medallist says women today are led to believe they have 'got to look like Kim Kardashian' and conform to 'regressive' stereotypes",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:01:00+00:00",
-      "updated_at": "2026-12-20T07:01:00+00:00",
-      "article_ids": [
-        "cfd7ad47610269f6d0a7"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0f90032b1620a4028625",
-      "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
-      "overview": "Defend Our Juries criticise ‘draconian’ proscription as majority of 3,034 arrests linked to support for Palestine Action Counter-terror arrests in Great Britain were six times higher than all of the EU member states combined last year owing to the proscription of Palestine Action. There were 3,034 arrests in Great Britain in 2025 and 2,279 of those were linked to support for the direct action group banned in July last year, which targeted UK entities it claims to be complicit in Israeli oppression of Palestinians. Most were of people holding signs that said: “I oppose genocide, I support Pales",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T07:00:02+00:00",
-      "updated_at": "2026-12-20T07:00:02+00:00",
-      "article_ids": [
-        "f970b83221bf53593cd4"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ce609511ca7c2feb3e1d",
-      "title": "The food banks relieving Christmas anxiety",
-      "overview": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T06:47:12+00:00",
-      "updated_at": "2026-12-20T06:47:12+00:00",
-      "article_ids": [
-        "ac18bbf59a6aa67caed5"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ee5a4e9a83263b7faed1",
-      "title": "Mattle drängt auf Pensionsreform",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T06:38:50+00:00",
-      "updated_at": "2026-12-20T06:38:50+00:00",
-      "article_ids": [
-        "7a6638420146e084f80f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-2288f826dc953a69f774",
-      "title": "2026 von russischen Rückschlägen geprägt",
-      "overview": "Der russische Angriffskrieg gegen die Ukraine währt schon bald fünf Jahre, er hat sich längst zum Abnutzungskrieg entwickelt. Im ablaufenden Jahr konnte die Ukraine zumindest den Vormarsch der Russen aufhalten. Russland verlor laut NATO mittlerweile rund 700.000 Soldaten, und der Krieg erreicht nun auch russische Großstädte. Doch bei Kreml-Chef Wladimir Putin zeigen sich keinerlei Anzeichen auf eine baldige Friedenslösung.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T06:25:47+00:00",
-      "updated_at": "2026-12-20T06:25:47+00:00",
-      "article_ids": [
-        "fb7488bb1373431c998f"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0364da4bedd04dae3e66",
-      "title": "Ardo-Aus: Sozialplan soll am Montag präsentiert werden",
-      "overview": "Für die Sicherung der heimischen Spinatproduktion stellen das Landwirtschaftsministerium und das Land Niederösterreich zwei Millionen Euro bereit",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T06:21:42+00:00",
-      "updated_at": "2026-12-20T06:21:42+00:00",
-      "article_ids": [
-        "d09f30981dd8696991da"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -77281,25 +77450,25 @@
   "markets": [],
   "status": {
     "state": "ok",
-    "attempted_at": "2026-12-24T17:48:43.814981+00:00",
-    "last_success_at": "2026-12-24T17:48:43.814981+00:00",
+    "attempted_at": "2026-12-24T23:02:59.861052+00:00",
+    "last_success_at": "2026-12-24T23:02:59.861052+00:00",
     "errors": [],
     "source_results": {
       "bbc-world": "25 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
-      "bbc-business": "35 entries",
-      "orf": "30 entries",
-      "standard": "121 entries",
+      "bbc-business": "34 entries",
+      "orf": "31 entries",
+      "standard": "120 entries",
       "bbc-uk-politics": "37 entries",
       "sky-uk-politics": "not modified",
       "guardian-uk-politics": "21 entries",
       "telegraph": "not modified",
       "express-uk-politics": "10 entries",
       "telegraph-uk-politics": "not modified",
-      "bbc-uk": "28 entries",
-      "independent-uk-politics": "8 entries",
-      "financial-times": "10 entries"
+      "bbc-uk": "31 entries",
+      "independent-uk-politics": "7 entries",
+      "financial-times": "9 entries"
     },
     "market_status": "Market price data not configured",
     "ai_status": "AI enrichment not configured"

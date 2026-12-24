@@ -1,14 +1,30 @@
 {
-  "collected_at": "2026-12-24T17:48:43.814981+00:00",
+  "collected_at": "2026-12-24T23:02:59.861052+00:00",
   "scope": "UK publisher editions, articles from the 24 hours before collection",
   "articles": [
     {
-      "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
-      "excerpt": "More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.",
-      "publisher": "BBC UK News",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "excerpt": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "publisher": "BBC World",
       "editorial_label": "unknown",
-      "published_at": "2026-12-24T17:40:07+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-24T22:55:49+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Trump set to impose export controls on AI chips to China",
+      "excerpt": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-24T22:09:34+00:00",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
+      "excerpt": "Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ response Index on Censorship said it had been blocked in Vietnam and Turkey after publishing its “tyrant of the year” list and had faced threats that it had reported to UK police. The London-based organisation published its annual list this month. It featured Vietnam’s president, Tô Lâm, and",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-24T18:00:30+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list"
     },
     {
       "title": "Andy Burnham just got torn to shreds - one of his closest friends is laughing at him",
@@ -27,22 +43,6 @@
       "url": "https://www.independent.co.uk/news/uk/politics/christmas-poll-farage-burnham-pantomime-b3108230.html"
     },
     {
-      "title": "Democrats say they will oppose any US military action in Cuba",
-      "excerpt": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-24T16:33:57+00:00",
-      "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
-      "excerpt": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and requested that its representatives not engage with them. The insight into the party’s hostile view of the sector comes as charities and NGOs ha",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-24T16:00:27+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist"
-    },
-    {
       "title": "What your nativity role says about your politics",
       "excerpt": "👉 Click here to listen to Electoral Dysfunction on your podcast app 👈",
       "publisher": "Sky News UK Politics",
@@ -59,12 +59,28 @@
       "url": "https://www.telegraph.co.uk/global-health/women-and-girls/fortune-tellers-studying-the-stars-to-pick-caesarean-date/"
     },
     {
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "excerpt": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-      "publisher": "BBC World",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "excerpt": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "publisher": "BBC Business",
       "editorial_label": "unknown",
-      "published_at": "2026-12-24T17:33:06+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-24T22:54:03+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "excerpt": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-24T18:13:50+00:00",
+      "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+      "excerpt": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and requested that its representatives not engage with them. The insight into the party’s hostile view of the sector comes as charities and NGOs ha",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-24T16:00:27+00:00",
+      "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist"
     },
     {
       "title": "Al Carns issues heartbreaking update on the theft of his war medals days before Xmas",
@@ -83,12 +99,20 @@
       "url": "https://www.independent.co.uk/news/uk/politics/ben-wallace-putin-moscow-ukraine-war-b3108056.html"
     },
     {
-      "title": "Russia and Ukraine largely observe holiday ceasefire",
-      "excerpt": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
+      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+      "excerpt": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+      "publisher": "BBC UK News",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-24T22:28:24+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Democrats say they will oppose any US military action in Cuba",
+      "excerpt": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-24T14:02:45+00:00",
-      "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
+      "published_at": "2026-12-24T16:33:57+00:00",
+      "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1"
     },
     {
       "title": "Make it easier for women to have babies, says Bridget Phillipson",
@@ -97,14 +121,6 @@
       "editorial_label": "left",
       "published_at": "2026-12-24T14:25:57+00:00",
       "url": "https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates"
-    },
-    {
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "excerpt": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-24T17:14:35+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_campaign=rss&at_medium=RSS"
     },
     {
       "title": "Fury as fears grow camp for 1,256 migrants in tiny UK village could cost £1 BILLION",
@@ -123,12 +139,20 @@
       "url": "https://www.independent.co.uk/news/uk/politics/javier-milei-donald-trump-falklands-argentina-uk-b3108124.html"
     },
     {
-      "title": "Embattled asset managers notch up record dealmaking streak",
-      "excerpt": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "excerpt": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "publisher": "BBC World",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-24T21:22:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Former BP boss lined up as chair of trading house Mercuria",
+      "excerpt": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-24T13:00:08+00:00",
-      "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1"
+      "published_at": "2026-12-24T16:27:17+00:00",
+      "url": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1"
     },
     {
       "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
@@ -137,14 +161,6 @@
       "editorial_label": "left",
       "published_at": "2026-12-24T14:00:26+00:00",
       "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules"
-    },
-    {
-      "title": "Belgium's king uses Christmas message to call for end to political crisis",
-      "excerpt": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-24T16:58:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_campaign=rss&at_medium=RSS"
     },
     {
       "title": "POLL: Is Andy Burnham taking his job seriously enough? Have your say",
@@ -163,36 +179,20 @@
       "url": "https://www.independent.co.uk/news/uk/home-news/al-carns-plea-medals-watches-burgled-b3108016.html"
     },
     {
-      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
-      "excerpt": "Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "excerpt": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "publisher": "BBC World",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-24T20:56:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Russia and Ukraine largely observe holiday ceasefire",
+      "excerpt": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
       "publisher": "Financial Times",
       "editorial_label": "unknown",
-      "published_at": "2026-12-24T07:17:24+00:00",
-      "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Nigel Farage to be given taxpayer-funded armed security",
-      "excerpt": "Move is first time Reform UK leader will have armed protection and comes after he repeatedly said he faced serious threats Nigel Farage will be protected by taxpayer-funded armed security after he repeatedly said he faced serious threats. The new provision will be the first time that the Reform UK leader will receive armed protection. Continue reading...",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-24T12:02:41+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security"
-    },
-    {
-      "title": "Tube strike on New Year's Eve called off",
-      "excerpt": "The day of industrial action by the TSSA union would have affected services on the Piccadilly line.",
-      "publisher": "BBC UK News",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-24T16:51:34+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "Andy Burnham appoints former teacher to lead Brexit reversal talks with Brussels",
-      "excerpt": "",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-24T10:22:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2276792/andy-burnham-appoints-former-teacher"
+      "published_at": "2026-12-24T14:02:45+00:00",
+      "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
     }
   ]
 }
