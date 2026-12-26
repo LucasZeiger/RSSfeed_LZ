@@ -1,24 +1,26 @@
 {
-  "state": "ok",
-  "attempted_at": "2026-12-26T03:06:28.328870+00:00",
+  "state": "partial",
+  "attempted_at": "2026-12-26T10:15:05.298063+00:00",
   "last_success_at": "2026-12-26T03:06:28.328870+00:00",
-  "errors": [],
+  "errors": [
+    "express-uk-politics: HTTPStatusError; previous articles retained"
+  ],
   "source_results": {
-    "bbc-world": "23 entries",
+    "bbc-world": "25 entries",
     "guardian-us": "33 entries",
-    "fox-politics": "25 entries",
-    "bbc-business": "34 entries",
-    "orf": "24 entries",
-    "standard": "121 entries",
+    "fox-politics": "not modified",
+    "bbc-business": "33 entries",
+    "orf": "23 entries",
+    "standard": "120 entries",
     "bbc-uk-politics": "31 entries",
     "sky-uk-politics": "not modified",
     "guardian-uk-politics": "21 entries",
     "telegraph": "not modified",
-    "express-uk-politics": "10 entries",
+    "express-uk-politics": "failed",
     "telegraph-uk-politics": "not modified",
-    "bbc-uk": "25 entries",
-    "independent-uk-politics": "3 entries",
-    "financial-times": "8 entries"
+    "bbc-uk": "28 entries",
+    "independent-uk-politics": "4 entries",
+    "financial-times": "10 entries"
   },
   "market_status": "Market price data not configured",
   "ai_status": "AI enrichment not configured"
