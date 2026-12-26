@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-25T23:01:55.402225+00:00",
+  "generated_at": "2026-12-26T03:06:28.328870+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -214,6 +214,206 @@
     }
   ],
   "articles": [
+    {
+      "id": "649b26c52808dd680777",
+      "source_id": "bbc-world",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_campaign=rss&at_medium=RSS",
+      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+      "published_at": "2026-12-26T02:46:24+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "e174017146ded7f4004f",
+      "source_id": "fox-politics",
+      "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+      "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
+      "summary": "The Department of Justice rebuked Rep. Robert Garcia, D-Calif., on Christmas Eve over his demand for additional Jeffrey Epstein records, telling the incoming House Oversight Committee chairman he has visited the department’s unredacted reading room only twice in the past 11 months. In a Dec. 24 letter, Associate Attorney General Stanley E. Woodward Jr. pushed back against Garcia’s assertion that the administration is withholding documents in violation of federal law. Woodward argued Garcia’s claim that Oversight Democrats have \"used every tool at our disposal to uncover the truth about Jeffrey",
+      "published_at": "2026-12-26T02:42:18+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "b69c2f17-4b2b-5fbf-9d40-5d6797072071",
+        "fnc",
+        "Fox News",
+        "fox-news/person/jeffrey-epstein",
+        "fox-news/politics/justice-department",
+        "fox-news/person/donald-trump",
+        "fox-news/us/congress",
+        "fox-news/politics",
+        "fox-news/politics",
+        "article"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "1f437d0626ba9437ded8",
+      "source_id": "financial-times",
+      "title": "The wild year in the world’s hottest stock market",
+      "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+      "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+      "published_at": "2026-12-26T02:00:09+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "c89ad27cde10fe376394",
+      "source_id": "guardian-us",
+      "title": "‘You don’t even dream about that’: LeBron and Bronny James become first father and son to face off in NBA",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+      "summary": "Jameses are first father and son to face off in NBA LeBron scores 24 as Sixers rout Lakers 126-104 ‘You don’t even dream about that type of stuff’ LeBron James has played on Christmas Day a record 21 times, but not until Friday had he looked up to find his own son guarding him. The father won the game and the son won the duel. James had 24 points, 12 rebounds and six assists as his Philadelphia 76ers routed the Lakers 126-104, but missed a fourth-quarter fadeaway with Bronny James defending. Continue reading...",
+      "published_at": "2026-12-26T01:58:23+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "Agencies",
+      "categories": [
+        "LeBron James",
+        "Philadelphia 76ers",
+        "Los Angeles Lakers",
+        "NBA",
+        "Basketball",
+        "Sport",
+        "US sports"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "77423a07b2bafa45193a",
+      "source_id": "bbc-uk",
+      "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_campaign=rss&at_medium=RSS",
+      "summary": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+      "published_at": "2026-12-26T00:07:34+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "ccdeb8c69fa3d073c443",
+      "source_id": "express-uk-politics",
+      "title": "Andy Burnham's Boxing hangover as households face grim 2027 and jobs bloodbath",
+      "url": "https://www.express.co.uk/news/politics/2276448/andy-burnhams-boxing-hangover-households",
+      "summary": "Labour's chaos under Keir Starmer and Rachel Reeves continues to stifle the economy, according to a major new report",
+      "published_at": "2026-12-26T00:05:00+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "Martyn Brown",
+      "categories": [
+        "Politics",
+        "Cost of living",
+        "Economy",
+        "Employment",
+        "Andy Burnham",
+        "Rachel Reeves",
+        "Keir Starmer",
+        "UK economic growth",
+        "cost of living",
+        "unemployment"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "29980b17ee83706bd381",
+      "source_id": "independent-uk-politics",
+      "title": "Labour MPs fear government will drop manifesto pledge to ban trail hunting",
+      "url": "https://www.independent.co.uk/news/uk/politics/boxing-day-hunt-labour-burnham-b3108476.html",
+      "summary": "Campaigners say loopholes have left the practice largely unchanged since it was banned 20 years ago",
+      "published_at": "2026-12-26T00:01:38+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "Harry Taylor",
+      "categories": [
+        "UK Politics",
+        "UK"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "d643a2875a17993e0ef7",
+      "source_id": "bbc-uk",
+      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+      "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_campaign=rss&at_medium=RSS",
+      "summary": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
+      "published_at": "2026-12-26T00:00:55+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "931ec368a5151c2dc2d2",
+      "source_id": "bbc-uk",
+      "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+      "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_campaign=rss&at_medium=RSS",
+      "summary": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+      "published_at": "2026-12-26T00:00:32+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "f23e1e594b4d6f8a2daa",
+      "source_id": "bbc-uk",
+      "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+      "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_campaign=rss&at_medium=RSS",
+      "summary": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.",
+      "published_at": "2026-12-25T23:50:51+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "865a3e53317f946a4ac6",
+      "source_id": "orf",
+      "title": "Explosionen in Kiew gemeldet",
+      "url": "https://orf.at/stories/3452034/",
+      "summary": "Kurz nach dem Ende einer zweitägigen Waffenruhe zwischen der Ukraine und Russland sind aus der ukrainischen Hauptstadt Kiew Explosionen gemeldet worden. „Explosionen in Kiew. Die Hauptstadt wird mit ballistischen Raketen angegriffen. Bleiben Sie in Schutzräumen!“, schrieb der Bürgermeister der Hauptstadt, Vitali Klitschko, am Freitag kurz vor Mitternacht auf Telegram.",
+      "published_at": "2026-12-25T23:28:41+00:00",
+      "fetched_at": "2026-12-26T03:06:28.328870+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
     {
       "id": "c38c5f8867fbe6aef7d1",
       "source_id": "financial-times",
@@ -25810,203 +26010,405 @@
       "language": "de",
       "country": "AT",
       "category": "World"
-    },
-    {
-      "id": "5a563b5ddbda1df19274",
-      "source_id": "guardian-us",
-      "title": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie",
-      "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-sunday-football-scores",
-      "summary": "Giants hold NFC East edge with win over Browns Jaguars, missing Lawrence, clinch AFC South Saints rally to end Buccaneers’ playoff hopes The Steelers and Ravens added perhaps the oddest chapter to one of the NFL’s most bitter rivalries, playing to a disjointed tie in Pittsburgh. The Steelers (8-5-1) remained a half game behind Cincinnati (9-5) for first place in the AFC North after the offense spoiled another spectacular performance by their defense. TJ Watt finished with three sacks for Pittsburgh, and the Steelers held Baltimore (4-9-1) to 235 total yards, but it wasn’t enough to move Pittsb",
-      "published_at": "2026-12-20T22:08:55+00:00",
-      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
-      "date_estimated": false,
-      "author": "Agencies",
-      "categories": [
-        "NFL",
-        "Sport",
-        "US sports"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "980cfa89829b35d0e1c2",
-      "source_id": "standard",
-      "title": "Geburtstagskind Mbappé schießt Real mit Doppelpack zum Sieg",
-      "url": "https://www.derstandard.at/story/3000000355256/geburtstagskind-mbappe-schiesst-real-mit-doppelpack-zum-sieg?ref=rss",
-      "summary": "Die Königlichen gewannen 3:0 bei Aufsteiger Deportivo A Coruña und verkürzten den Rückstand auf Tabellenführer Barcelona wieder auf acht Punkte",
-      "published_at": "2026-12-20T22:05:25+00:00",
-      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "7c6eae989518bacfff6a",
-      "source_id": "express-uk-politics",
-      "title": "Kemi Badenoch sends huge warning to Andy Burnham over blackouts this winter",
-      "url": "https://www.express.co.uk/news/politics/2275735/kemi-badenoch-andy-burnham-blackouts",
-      "summary": "The Conservative leader has written to the PM after he failed to rule out blackouts",
-      "published_at": "2026-12-20T22:00:00+00:00",
-      "fetched_at": "2026-12-21T05:51:28.602569+00:00",
-      "date_estimated": false,
-      "author": "Katie Harris",
-      "categories": [
-        "Politics",
-        "Kemi Badenoch",
-        "Andy Burnham",
-        "winter blackouts",
-        "energy security"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "28740f30fed7278e7965",
-      "source_id": "express-uk-politics",
-      "title": "Nigel Farage pledges to ban visas from five countries in 'migrant crime emergency'",
-      "url": "https://www.express.co.uk/news/politics/2275725/nigel-farage-reform-visa-ban",
-      "summary": "The Reform UK leader warned Britain is facing a \"migrant crime emergency\"",
-      "published_at": "2026-12-20T22:00:00+00:00",
-      "fetched_at": "2026-12-21T05:51:28.602569+00:00",
-      "date_estimated": false,
-      "author": "Katie Harris",
-      "categories": [
-        "Politics",
-        "Nigel Farage",
-        "Reform UK"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "44fff4d76e4b7a56c36d",
-      "source_id": "fox-politics",
-      "title": "Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center",
-      "url": "https://www.foxnews.com/politics/attorney-cancel-andrew-jackson-leads-group-gave-1m-obama-presidential-center",
-      "summary": "A prominent Chicago attorney who helped spearhead the push to remove former President Andrew Jackson’s name from the historic park that is home to the Obama Presidential Center chairs a foundation that has donated $1 million to the facility, records reviewed by Fox News Digital show. Graham Grady, board chair of the Lloyd A. Fry Foundation, cited the impending opening of the center as a reason to rename the park in honor of the Rev. Jesse Jackson, while condemning Andrew Jackson’s slave ownership and accusing him of having little regard for Black Americans or Native Americans. \"Now, how are yo",
-      "published_at": "2026-12-20T21:55:45+00:00",
-      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "d0b73485-5387-5336-bffa-40afd9d8a658",
-        "fnc",
-        "Fox News",
-        "fox-news/politics",
-        "fox-news/us/chicago",
-        "fox-news/news-events/fox-news-investigates",
-        "fox-news/politics/finance/investigations",
-        "fox-news/person/barack-obama",
-        "fox-news/entertainment/events/charity",
-        "fox-news/politics"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "4c20a0f4532665f7cf3c",
-      "source_id": "orf",
-      "title": "SpaceX sagt Starship-Start ab",
-      "url": "https://orf.at/stories/3451604/",
-      "summary": "",
-      "published_at": "2026-12-20T21:54:07+00:00",
-      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Wirtschaft"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "63980dea5f2f0ff3123a",
-      "source_id": "orf",
-      "title": "Somalia: Regierungsgegner erobern wichtige Stadt",
-      "url": "https://orf.at/stories/3451602/",
-      "summary": "",
-      "published_at": "2026-12-20T21:20:40+00:00",
-      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "4e28934e257cba61d2b7",
-      "source_id": "standard",
-      "title": "Iran schließt wegen Energieengpässen Behörden und Schulen",
-      "url": "https://www.derstandard.at/story/3000000355253/iran-schlie223t-wegen-energieengp228sse-beh246rden-und-schulen?ref=rss",
-      "summary": "Einen Tag lang bleiben alle Regierungseinrichtungen, Behörden und Schulen geschlossen. Es gibt erhebliche Engpässe von Erdgas",
-      "published_at": "2026-12-20T21:18:42+00:00",
-      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "8d54ae5dce290ddee277",
-      "source_id": "standard",
-      "title": "Beau Greaves mit Comeback-Sieg bei Darts-WM, auch Luke Littler steht in Runde drei",
-      "url": "https://www.derstandard.at/story/3000000355255/beau-greaves-dreht-02-rueckstand-und-steht-in-runde-drei-der-darts-wm?ref=rss",
-      "summary": "Die Engländerin gewann gegen den Deutschen Gabriel Clemens nach 0:2-Satzrückstand. Titelverteidiger Luke Littler hatte gegen den US-Amerikaner Adam Seveda kaum Mühe",
-      "published_at": "2026-12-20T21:14:05+00:00",
-      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "c7e96bc4ebd50988c5b9",
-      "source_id": "standard",
-      "title": "Behörden: Säugling im Gazastreifen an Unterkühlung gestorben",
-      "url": "https://www.derstandard.at/story/3000000355254/nahost-beh246rden-s228ugling-im-gazastreifen-an-unterk252hlung-gestorben?ref=rss",
-      "summary": "Das 38 Tage alte Mädchen war das vierte Baby, das seit November erfroren ist. Große Teile der Bevölkerung leben in Zelten oder anderen provisorischen Unterkünften",
-      "published_at": "2026-12-20T21:14:03+00:00",
-      "fetched_at": "2026-12-20T23:40:38.975597+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "c08fc8fa69d638b20cc9",
-      "source_id": "bbc-world",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_campaign=rss&at_medium=RSS",
-      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-      "published_at": "2026-12-20T21:06:14+00:00",
-      "fetched_at": "2026-12-21T05:51:28.602569+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
     }
   ],
   "stories": [
+    {
+      "id": "story-f810b7529cdc8b83a7d3",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "overview": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-26T02:46:24+00:00",
+      "updated_at": "2026-12-26T02:46:24+00:00",
+      "article_ids": [
+        "649b26c52808dd680777"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-97857d85477c8e45ea05",
+      "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+      "overview": "The Department of Justice rebuked Rep. Robert Garcia, D-Calif., on Christmas Eve over his demand for additional Jeffrey Epstein records, telling the incoming House Oversight Committee chairman he has visited the department’s unredacted reading room only twice in the past 11 months. In a Dec. 24 letter, Associate Attorney General Stanley E. Woodward Jr. pushed back against Garcia’s assertion that the administration is withholding documents in violation of federal law. Woodward argued Garcia’s claim that Oversight Democrats have \"used every tool at our disposal to uncover the truth about Jeffrey",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-26T02:42:18+00:00",
+      "updated_at": "2026-12-26T02:42:18+00:00",
+      "article_ids": [
+        "e174017146ded7f4004f"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5d4a83426ae9f436fb05",
+      "title": "The wild year in the world’s hottest stock market",
+      "overview": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-26T02:00:09+00:00",
+      "updated_at": "2026-12-26T02:00:09+00:00",
+      "article_ids": [
+        "1f437d0626ba9437ded8"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-cbe4f7d095f0846655d9",
+      "title": "‘You don’t even dream about that’: LeBron and Bronny James become first father and son to face off in NBA",
+      "overview": "Jameses are first father and son to face off in NBA LeBron scores 24 as Sixers rout Lakers 126-104 ‘You don’t even dream about that type of stuff’ LeBron James has played on Christmas Day a record 21 times, but not until Friday had he looked up to find his own son guarding him. The father won the game and the son won the duel. James had 24 points, 12 rebounds and six assists as his Philadelphia 76ers routed the Lakers 126-104, but missed a fourth-quarter fadeaway with Bronny James defending. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-26T01:58:23+00:00",
+      "updated_at": "2026-12-26T01:58:23+00:00",
+      "article_ids": [
+        "c89ad27cde10fe376394"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c055e2d0854906f3c439",
+      "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+      "overview": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-26T00:07:34+00:00",
+      "updated_at": "2026-12-26T00:07:34+00:00",
+      "article_ids": [
+        "77423a07b2bafa45193a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c2b147b05d60a14acc15",
+      "title": "Andy Burnham's Boxing hangover as households face grim 2027 and jobs bloodbath",
+      "overview": "Labour's chaos under Keir Starmer and Rachel Reeves continues to stifle the economy, according to a major new report",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-26T00:05:00+00:00",
+      "updated_at": "2026-12-26T00:05:00+00:00",
+      "article_ids": [
+        "ccdeb8c69fa3d073c443"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-8a912ea704c1a1e092ff",
+      "title": "Labour MPs fear government will drop manifesto pledge to ban trail hunting",
+      "overview": "Campaigners say loopholes have left the practice largely unchanged since it was banned 20 years ago",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-26T00:01:38+00:00",
+      "updated_at": "2026-12-26T00:01:38+00:00",
+      "article_ids": [
+        "29980b17ee83706bd381"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-889098d7d2fbbb6247b2",
+      "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+      "overview": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-26T00:00:55+00:00",
+      "updated_at": "2026-12-26T00:00:55+00:00",
+      "article_ids": [
+        "d643a2875a17993e0ef7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4f318c74a73e2d6f3691",
+      "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+      "overview": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-26T00:00:32+00:00",
+      "updated_at": "2026-12-26T00:00:32+00:00",
+      "article_ids": [
+        "931ec368a5151c2dc2d2"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b89b4be9fba5ed892db9",
+      "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+      "overview": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-25T23:50:51+00:00",
+      "updated_at": "2026-12-25T23:50:51+00:00",
+      "article_ids": [
+        "f23e1e594b4d6f8a2daa"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-85754a3587d4b29e82ce",
+      "title": "Explosionen in Kiew gemeldet",
+      "overview": "Kurz nach dem Ende einer zweitägigen Waffenruhe zwischen der Ukraine und Russland sind aus der ukrainischen Hauptstadt Kiew Explosionen gemeldet worden. „Explosionen in Kiew. Die Hauptstadt wird mit ballistischen Raketen angegriffen. Bleiben Sie in Schutzräumen!“, schrieb der Bürgermeister der Hauptstadt, Vitali Klitschko, am Freitag kurz vor Mitternacht auf Telegram.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-25T23:28:41+00:00",
+      "updated_at": "2026-12-25T23:28:41+00:00",
+      "article_ids": [
+        "865a3e53317f946a4ac6"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-abed9974c0130365037d",
       "title": "Finland says downed object was probably a Russian cruise missile",
@@ -76928,402 +77330,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-f847267578251afa7928",
-      "title": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie",
-      "overview": "Giants hold NFC East edge with win over Browns Jaguars, missing Lawrence, clinch AFC South Saints rally to end Buccaneers’ playoff hopes The Steelers and Ravens added perhaps the oddest chapter to one of the NFL’s most bitter rivalries, playing to a disjointed tie in Pittsburgh. The Steelers (8-5-1) remained a half game behind Cincinnati (9-5) for first place in the AFC North after the offense spoiled another spectacular performance by their defense. TJ Watt finished with three sacks for Pittsburgh, and the Steelers held Baltimore (4-9-1) to 235 total yards, but it wasn’t enough to move Pittsb",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T22:08:55+00:00",
-      "updated_at": "2026-12-20T22:08:55+00:00",
-      "article_ids": [
-        "5a563b5ddbda1df19274"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e0e579d82553c2c2db3d",
-      "title": "Geburtstagskind Mbappé schießt Real mit Doppelpack zum Sieg",
-      "overview": "Die Königlichen gewannen 3:0 bei Aufsteiger Deportivo A Coruña und verkürzten den Rückstand auf Tabellenführer Barcelona wieder auf acht Punkte",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T22:05:25+00:00",
-      "updated_at": "2026-12-20T22:05:25+00:00",
-      "article_ids": [
-        "980cfa89829b35d0e1c2"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-08d4ae3e4b3acd496889",
-      "title": "Nigel Farage pledges to ban visas from five countries in 'migrant crime emergency'",
-      "overview": "The Reform UK leader warned Britain is facing a \"migrant crime emergency\"",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T22:00:00+00:00",
-      "updated_at": "2026-12-20T22:00:00+00:00",
-      "article_ids": [
-        "28740f30fed7278e7965"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-9640790442f855a1fdff",
-      "title": "Kemi Badenoch sends huge warning to Andy Burnham over blackouts this winter",
-      "overview": "The Conservative leader has written to the PM after he failed to rule out blackouts",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T22:00:00+00:00",
-      "updated_at": "2026-12-20T22:00:00+00:00",
-      "article_ids": [
-        "7c6eae989518bacfff6a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-32e7608e608aabd68002",
-      "title": "Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center",
-      "overview": "A prominent Chicago attorney who helped spearhead the push to remove former President Andrew Jackson’s name from the historic park that is home to the Obama Presidential Center chairs a foundation that has donated $1 million to the facility, records reviewed by Fox News Digital show. Graham Grady, board chair of the Lloyd A. Fry Foundation, cited the impending opening of the center as a reason to rename the park in honor of the Rev. Jesse Jackson, while condemning Andrew Jackson’s slave ownership and accusing him of having little regard for Black Americans or Native Americans. \"Now, how are yo",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T21:55:45+00:00",
-      "updated_at": "2026-12-20T21:55:45+00:00",
-      "article_ids": [
-        "44fff4d76e4b7a56c36d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-a192dc0a3b6a198a88a3",
-      "title": "SpaceX sagt Starship-Start ab",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T21:54:07+00:00",
-      "updated_at": "2026-12-20T21:54:07+00:00",
-      "article_ids": [
-        "4c20a0f4532665f7cf3c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-48620d3e3472205e2cc3",
-      "title": "Somalia: Regierungsgegner erobern wichtige Stadt",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T21:20:40+00:00",
-      "updated_at": "2026-12-20T21:20:40+00:00",
-      "article_ids": [
-        "63980dea5f2f0ff3123a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-64eb405f314a47310a95",
-      "title": "Iran schließt wegen Energieengpässen Behörden und Schulen",
-      "overview": "Einen Tag lang bleiben alle Regierungseinrichtungen, Behörden und Schulen geschlossen. Es gibt erhebliche Engpässe von Erdgas",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T21:18:42+00:00",
-      "updated_at": "2026-12-20T21:18:42+00:00",
-      "article_ids": [
-        "4e28934e257cba61d2b7"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-711a97b5dc203a04c3e7",
-      "title": "Beau Greaves mit Comeback-Sieg bei Darts-WM, auch Luke Littler steht in Runde drei",
-      "overview": "Die Engländerin gewann gegen den Deutschen Gabriel Clemens nach 0:2-Satzrückstand. Titelverteidiger Luke Littler hatte gegen den US-Amerikaner Adam Seveda kaum Mühe",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T21:14:05+00:00",
-      "updated_at": "2026-12-20T21:14:05+00:00",
-      "article_ids": [
-        "8d54ae5dce290ddee277"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0200021385813bf5a4b1",
-      "title": "Behörden: Säugling im Gazastreifen an Unterkühlung gestorben",
-      "overview": "Das 38 Tage alte Mädchen war das vierte Baby, das seit November erfroren ist. Große Teile der Bevölkerung leben in Zelten oder anderen provisorischen Unterkünften",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T21:14:03+00:00",
-      "updated_at": "2026-12-20T21:14:03+00:00",
-      "article_ids": [
-        "c7e96bc4ebd50988c5b9"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-dd92e646ed5de82047a1",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "overview": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-20T21:06:14+00:00",
-      "updated_at": "2026-12-20T21:06:14+00:00",
-      "article_ids": [
-        "c08fc8fa69d638b20cc9"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -77448,8 +77454,8 @@
   "markets": [],
   "status": {
     "state": "ok",
-    "attempted_at": "2026-12-25T23:01:55.402225+00:00",
-    "last_success_at": "2026-12-25T23:01:55.402225+00:00",
+    "attempted_at": "2026-12-26T03:06:28.328870+00:00",
+    "last_success_at": "2026-12-26T03:06:28.328870+00:00",
     "errors": [],
     "source_results": {
       "bbc-world": "23 entries",
@@ -77464,8 +77470,8 @@
       "telegraph": "not modified",
       "express-uk-politics": "10 entries",
       "telegraph-uk-politics": "not modified",
-      "bbc-uk": "24 entries",
-      "independent-uk-politics": "2 entries",
+      "bbc-uk": "25 entries",
+      "independent-uk-politics": "3 entries",
       "financial-times": "8 entries"
     },
     "market_status": "Market price data not configured",

@@ -1,7 +1,7 @@
 {
   "state": "ok",
-  "attempted_at": "2026-12-25T23:01:55.402225+00:00",
-  "last_success_at": "2026-12-25T23:01:55.402225+00:00",
+  "attempted_at": "2026-12-26T03:06:28.328870+00:00",
+  "last_success_at": "2026-12-26T03:06:28.328870+00:00",
   "errors": [],
   "source_results": {
     "bbc-world": "23 entries",
@@ -16,8 +16,8 @@
     "telegraph": "not modified",
     "express-uk-politics": "10 entries",
     "telegraph-uk-politics": "not modified",
-    "bbc-uk": "24 entries",
-    "independent-uk-politics": "2 entries",
+    "bbc-uk": "25 entries",
+    "independent-uk-politics": "3 entries",
     "financial-times": "8 entries"
   },
   "market_status": "Market price data not configured",
