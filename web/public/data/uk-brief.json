@@ -1,14 +1,78 @@
 {
-  "collected_at": "2026-12-28T01:18:49.211125+00:00",
+  "collected_at": "2026-12-28T09:55:40.237938+00:00",
   "scope": "UK publisher editions, articles from the 24 hours before collection",
   "articles": [
     {
-      "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
-      "excerpt": "A first look at what is dominating Monday's front page headlines.",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "excerpt": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "publisher": "BBC World",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-28T09:53:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Trump says US has launched ‘precision strike’ on Cuba",
+      "excerpt": "Cuban government says attack ‘violates international law’",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-28T09:44:00+00:00",
+      "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Andy Burnham urged to condemn Donald Trump’s 'illegal' Cuba strike by furious MPs",
+      "excerpt": "The Prime Minister is facing demands to condemnd a US strike on Cuba.",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-28T09:33:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2277428/andy-burnham-condemn-donald-trumps"
+    },
+    {
+      "title": "Early official tally confirms student candidate Saicic won Serbia presidency",
+      "excerpt": "Early official results have confirmed a sweeping victory for chemistry academic Radomir Saicic in an early presidential election in Serbia",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-28T09:30:59+00:00",
+      "url": "https://www.independent.co.uk/news/uk/politics/aleksandar-vucic-serbia-belgrade-socialist-party-russia-b3109032.html"
+    },
+    {
+      "title": "From data centres to destructive toddlers: Edith Pritchett’s week in Venn diagrams – cartoon",
+      "excerpt": "Continue reading...",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-28T06:00:12+00:00",
+      "url": "https://www.theguardian.com/lifeandstyle/picture/2026/dec/28/edith-pritchett-week-in-venn-diagrams-cartoon"
+    },
+    {
+      "title": "Arsenal look anything but champions in stodgy draw with Crystal Palace",
+      "excerpt": "Arsenal look anything but champions in stodgy draw with Crystal Palace",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-27T22:45:55+00:00",
+      "url": "https://www.telegraph.co.uk/football/2026/12/27/crystal-palace-vs-arsenal-live-score-latest-premier-league/"
+    },
+    {
+      "title": "Five remarkable stories we heard this year - from surprise sisters to epic journeys",
+      "excerpt": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
       "publisher": "BBC UK News",
       "editorial_label": "unknown",
-      "published_at": "2026-12-28T00:53:17+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-28T09:35:53+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+      "excerpt": "Former prime minister vows to try again next month despite facing death sentence",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-28T08:27:54+00:00",
+      "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Kemi Badenoch keeps skewering Andy Burnham - that's why she's come out on top this year",
+      "excerpt": "OPINION - DUNCAN BARKES: Britain is facing challenges like never before",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-28T07:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2276529/kemis-best-placed-take-fight"
     },
     {
       "title": "Andy Burnham must stand up to tech billionaires over AI, union chief warns",
@@ -27,36 +91,36 @@
       "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
     },
     {
+      "title": "Marcus Rashford shows why United would be mad to let him go",
+      "excerpt": "Marcus Rashford shows why United would be mad to let him go",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-27T20:15:55+00:00",
+      "url": "https://www.telegraph.co.uk/football/2026/12/27/man-utd-vs-nottingham-forest-live-score-premier-league/"
+    },
+    {
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "excerpt": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+      "publisher": "BBC UK News",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-28T09:09:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "US attack targets Cuba’s drone and missile programme, Trump says",
+      "excerpt": "President said ‘precision strike’ overnight destroyed military facility and naval shipyard in Havana",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-28T08:22:18+00:00",
+      "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5"
+    },
+    {
       "title": "Black market cigarettes cost taxpayers £3.9billion a year, damning report claims",
       "excerpt": "Almost a third of cigarettes smoked in Britain are illegal, costing taxpayers £3.9billion a year, a damning new report claims",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
       "published_at": "2026-12-28T00:01:00+00:00",
       "url": "https://www.express.co.uk/news/politics/2277262/illegal-cigarettes-cost-taxpayer-billion-hmrc"
-    },
-    {
-      "title": "Trump says China export controls bill will become law without his signature",
-      "excerpt": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-27T23:35:47+00:00",
-      "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Arsenal look anything but champions in stodgy draw with Crystal Palace",
-      "excerpt": "Arsenal look anything but champions in stodgy draw with Crystal Palace",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-27T22:45:55+00:00",
-      "url": "https://www.telegraph.co.uk/football/2026/12/27/crystal-palace-vs-arsenal-live-score-latest-premier-league/"
-    },
-    {
-      "title": "You don't need a receipt - your rights to return Christmas presents",
-      "excerpt": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "publisher": "BBC Business",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-28T00:45:30+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_campaign=rss&at_medium=RSS"
     },
     {
       "title": "‘Bold’ reforms needed to tackle violence against women and girls, victims’ commissioner warns Burnham",
@@ -75,36 +139,36 @@
       "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal"
     },
     {
+      "title": "Hat-trick hero Joao Pedro injured again after Coventry return",
+      "excerpt": "Hat-trick hero Joao Pedro injured again after Coventry return",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-27T18:09:57+00:00",
+      "url": "https://www.telegraph.co.uk/football/2026/12/27/coventry-city-vs-chelsea-live-score-latest-premier-league/"
+    },
+    {
+      "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
+      "excerpt": "Meg Draper was 18 when she died from meningitis while at university in October 2025.",
+      "publisher": "BBC UK News",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-28T07:20:50+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+      "excerpt": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-28T05:54:20+00:00",
+      "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1"
+    },
+    {
       "title": "Andy Burnham to introduce major rule change for drinks on April 6",
       "excerpt": "The new rules look set to come into force in the spring in a major change for retailers.",
       "publisher": "Daily Express Politics",
       "editorial_label": "right",
       "published_at": "2026-12-27T23:00:00+00:00",
       "url": "https://www.express.co.uk/news/politics/2277386/andy-burnham-energy-drinks"
-    },
-    {
-      "title": "US builds up military presence near Cuba as speculation of strike mounts",
-      "excerpt": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-27T20:13:52+00:00",
-      "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Marcus Rashford shows why United would be mad to let him go",
-      "excerpt": "Marcus Rashford shows why United would be mad to let him go",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-27T20:15:55+00:00",
-      "url": "https://www.telegraph.co.uk/football/2026/12/27/man-utd-vs-nottingham-forest-live-score-premier-league/"
-    },
-    {
-      "title": "Greaves makes history with win to reach last 16",
-      "excerpt": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-      "publisher": "BBC UK News",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-27T23:45:03+00:00",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_campaign=rss&at_medium=RSS"
     },
     {
       "title": "Labour in reach of winning majority at general election, new poll suggests",
@@ -123,76 +187,12 @@
       "url": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall"
     },
     {
-      "title": "Labour will leave your family £670 worse off in 2027 - and 4p off gherkins won't save you",
-      "excerpt": "4p off a jar of gherkins won't fix the cost of living. Tory deputy chairman Matt Vickers on the £670 hit coming in 2027",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-27T19:01:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2277349/labour-2027-cost-of-living-matt-vickers"
-    },
-    {
-      "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
-      "excerpt": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-27T19:00:00+00:00",
-      "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Hat-trick hero Joao Pedro injured again after Coventry return",
-      "excerpt": "Hat-trick hero Joao Pedro injured again after Coventry return",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-27T18:09:57+00:00",
-      "url": "https://www.telegraph.co.uk/football/2026/12/27/coventry-city-vs-chelsea-live-score-latest-premier-league/"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "excerpt": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "publisher": "BBC Business",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-27T22:57:46+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-      "excerpt": "No 10 says it has no record of receiving petitions promoted by the party, which has been reported to the ICO Reform UK has been reported to the data rights watchdog over claims it has harvested data from online petitions in advance of a general election. Downing Street said it had no record of receiving any of the dozens of petitions that have been promoted over the last two years by the party and",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-27T14:00:54+00:00",
-      "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions"
-    },
-    {
-      "title": "Families face £700 cost-of-living squeeze in 2027 despite Andy Burnham's pledge",
-      "excerpt": "Dearer food, higher energy bills and rising taxes could leave families more than £700 a year worse off in 2027, Tory analysis warns",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-27T19:01:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2277342/families-cost-of-living-squeeze-2027"
-    },
-    {
-      "title": "AI debt insurance cost surges to record level",
-      "excerpt": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-27T17:00:00+00:00",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1"
-    },
-    {
       "title": "All-action Atkinson papers over England cracks",
       "excerpt": "All-action Atkinson papers over England cracks",
       "publisher": "The Telegraph",
       "editorial_label": "right",
       "published_at": "2026-12-27T18:03:24+00:00",
       "url": "https://www.telegraph.co.uk/cricket/2026/12/27/south-africa-vs-england-second-test-day-two-updates-live/"
-    },
-    {
-      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-      "excerpt": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-      "publisher": "BBC UK News",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-27T21:11:37+00:00",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_campaign=rss&at_medium=RSS"
     }
   ]
 }
