@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-28T20:53:07.553890+00:00",
+  "generated_at": "2026-12-29T03:45:40.418004+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -215,6 +215,283 @@
   ],
   "articles": [
     {
+      "id": "b06df847dc192bdc2d6d",
+      "source_id": "bbc-uk",
+      "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_campaign=rss&at_medium=RSS",
+      "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+      "published_at": "2026-12-29T03:21:17+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "f9309a41572aeb8e9175",
+      "source_id": "bbc-uk-politics",
+      "title": "Special educational needs reform rollout 'patchy', minister says",
+      "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_campaign=rss&at_medium=RSS",
+      "summary": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
+      "published_at": "2026-12-29T03:11:34+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk-politics",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "f9ff34648f20f7c9d677",
+      "source_id": "financial-times",
+      "title": "The six leaders running Cuba",
+      "url": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+      "summary": "Communist regime’s complex power structure has hampered negotiations with the US",
+      "published_at": "2026-12-29T02:22:58+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "211ccb617de062ca71cd",
+      "source_id": "financial-times",
+      "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+      "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+      "summary": "CSI 300 index on track for its biggest annual slide since the pandemic",
+      "published_at": "2026-12-29T01:00:01+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "5d9b5f63aa39eab0615c",
+      "source_id": "bbc-world",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_campaign=rss&at_medium=RSS",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "published_at": "2026-12-29T00:08:40+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "f5192c3335fa25c54179",
+      "source_id": "bbc-world",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_campaign=rss&at_medium=RSS",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "published_at": "2026-12-29T00:02:30+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "328dfac0f751e5107372",
+      "source_id": "independent-uk-politics",
+      "title": "12 things to look out for in UK politics in 2027",
+      "url": "https://www.independent.co.uk/news/uk/politics/uk-politics-2027-burnham-ai-general-election-defence-b3109174.html",
+      "summary": "Next year is shaping up to offer its own share of challenges for Prime Minister Andy Burnham as he grapples with several thorny issues",
+      "published_at": "2026-12-29T00:01:47+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "David Lynch",
+      "categories": [
+        "UK Politics",
+        "UK"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "d8a0a097c1ac40fa8a82",
+      "source_id": "orf",
+      "title": "UNO-Sicherheitsrat tagt am Dienstag",
+      "url": "https://orf.at/stories/3452241/",
+      "summary": "Der UNO-Sicherheitsrat kommt nach dem US-Militärschlag auf Kuba am Dienstag zu einer Dringlichkeitssitzung zusammen. Das Treffen werde um 10.00 Uhr Ortszeit (16.00 Uhr MEZ) stattfinden, teilte die russische Vertretung bei den Vereinten Nationen am Montag mit. Kubas Verbündete Russland und China hatten die Sitzung wegen des aus ihrer Sicht rechtswidrigen US-Militäreinsatzes beantragt. Der Angriff wird international scharf kritisiert.",
+      "published_at": "2026-12-28T23:26:03+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "68c39620d53aea6d487c",
+      "source_id": "guardian-us",
+      "title": "What does Donald Trump want from Cuba after US attack? – video explainer",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/28/donald-trump-cuba-video-explainer",
+      "summary": "Donald Trump said the US military launched a 'precision strike' against Cuba and destroyed military facilities and offensive drones, marking the most dramatic escalation between Washington and Havana in many decades. The Guardian's Tom Phillips explains what Trump wants from Cuba – and what might come next Continue reading...",
+      "published_at": "2026-12-28T23:08:48+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "Tom Phillips, Elena Morresi, Hazel Tang, John Farrell",
+      "categories": [
+        "US military",
+        "Cuba",
+        "Donald Trump",
+        "US news"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "f5a8a0c1eccd01b71735",
+      "source_id": "standard",
+      "title": "Standardrätsel L 11478",
+      "url": "https://www.derstandard.at/story/3000000355822/standardraetsel-l-11478?ref=rss",
+      "summary": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Quizkultur-Rätsel des STANDARD",
+      "published_at": "2026-12-28T23:01:00+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "3c8613563a60b3db733f",
+      "source_id": "guardian-us",
+      "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+      "summary": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously Donald Trump signed a major veterans benefits package into law on Monday that will extend benefits and compensation for approximately 59,000 medically retired, combat-injured veterans, their families and caregivers. The Major Richard Star Take Care of America’s Veterans Act allows combat-wounded, medically retired veterans to receive retirement pay and disability compensation simultaneously. Previously, combat-injured retirees with under 20 years of service had to give up a portion of their mil",
+      "published_at": "2026-12-28T22:58:25+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "Keely Aouga and agency",
+      "categories": [
+        "US military",
+        "Donald Trump",
+        "US politics",
+        "US news"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "9995d554758308fc98f4",
+      "source_id": "orf",
+      "title": "Ermittlungen nach Hauseinsturz in Leverkusen",
+      "url": "https://orf.at/stories/3452263/",
+      "summary": "",
+      "published_at": "2026-12-28T22:22:27+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Chronik"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "b6bf866e57188e28a30a",
+      "source_id": "bbc-uk",
+      "title": "I travelled six hours a day to watch my husband die",
+      "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_campaign=rss&at_medium=RSS",
+      "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+      "published_at": "2026-12-28T21:34:45+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "364f307587a6a1d5c007",
+      "source_id": "bbc-uk",
+      "title": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
+      "url": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_campaign=rss&at_medium=RSS",
+      "summary": "Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.",
+      "published_at": "2026-12-28T21:34:38+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "b2e5feca0440f26b3a2d",
+      "source_id": "standard",
+      "title": "Israels Militär richtet neuen Robotik-Zweig ein",
+      "url": "https://www.derstandard.at/story/3000000356182/israels-milit228r-richtet-neuen-robotik-zweig-ein?ref=rss",
+      "summary": "Neue Einheit soll Millionen Drohnen und Roboter bis 2028 einsetzen. Ziel ist die Transformation von Kampfeinsätzen",
+      "published_at": "2026-12-28T21:30:34+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "9dbf43459f199a7a31a7",
+      "source_id": "independent-uk-politics",
+      "title": "Jeremy Corbyn addresses London crowd gathering to protest against US attack on Cuba",
+      "url": "https://www.independent.co.uk/news/uk/politics/usa-trump-cuba-attacks-london-protests-corbyn-b3109313.html",
+      "summary": "Crowds waved flags, held signs and chanted ‘hands off Cuba’ and ‘British Government take a stand, US troops off Cuban land’ on Whitehall",
+      "published_at": "2026-12-28T21:18:32+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "Jordan Reynolds",
+      "categories": [
+        "UK Politics",
+        "UK"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "Politics"
+    },
+    {
+      "id": "a0894feefb92776978b2",
+      "source_id": "orf",
+      "title": "Allianz gegen Böller nimmt nächsten Anlauf",
+      "url": "https://orf.at/stories/3452232/",
+      "summary": "Die „Allianz gegen Böller“ hat am Montag bei einem Pressegespräch erneut ein österreichweites Verkaufsverbot von Feuerwerkskörpern der Kategorie F2 für Privatpersonen gefordert. Das bestehende Pyrotechnikgesetz in Österreich werde zu Silvester nicht eingehalten und könne kaum kontrolliert werden, so der ehemalige grüne Gesundheitsminister Rudolf Anschober, Mitgründer der Allianz. Die Wirtschaftskammer ist unterdessen skeptisch. Ein Verbot stärke den Schwarzmarkt.",
+      "published_at": "2026-12-28T21:12:18+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Inland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
       "id": "a3b3cb82f8402b7a1fa1",
       "source_id": "standard",
       "title": "Linke Demo gegen \"US-Imperialismus\" in Wien",
@@ -306,6 +583,21 @@
       ],
       "language": "de",
       "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "667283a4624f89f00776",
+      "source_id": "bbc-uk",
+      "title": "Former fetish club site could reopen as church",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo?at_campaign=rss&at_medium=RSS",
+      "summary": "Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.",
+      "published_at": "2026-12-28T19:53:59+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
       "category": "World"
     },
     {
@@ -1206,6 +1498,21 @@
       "category": "Politics"
     },
     {
+      "id": "02f06d565d303ff68d95",
+      "source_id": "bbc-uk",
+      "title": "Brilliant Bedingham leaves England needing history",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_campaign=rss&at_medium=RSS",
+      "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+      "published_at": "2026-12-28T16:06:35+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
       "id": "00afa93b49a1afe790e8",
       "source_id": "fox-politics",
       "title": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
@@ -1344,6 +1651,21 @@
       "category": "Business"
     },
     {
+      "id": "b57918043982df9503e9",
+      "source_id": "bbc-uk",
+      "title": "Sunderland great Kerr dies aged 79",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_campaign=rss&at_medium=RSS",
+      "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+      "published_at": "2026-12-28T15:41:22+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
       "id": "3b72f9b251ca0985f199",
       "source_id": "orf",
       "title": "Trump sieht Kuba als „direkte Bedrohung“",
@@ -1401,6 +1723,21 @@
       ],
       "language": "de",
       "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "49c43695e2232cccd739",
+      "source_id": "bbc-uk",
+      "title": "Hibs hit with double stand closure over pyro displays",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_campaign=rss&at_medium=RSS",
+      "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+      "published_at": "2026-12-28T15:30:19+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
       "category": "World"
     },
     {
@@ -2698,6 +3035,21 @@
       "category": "Politics"
     },
     {
+      "id": "8276b53ec9bc725704a0",
+      "source_id": "standard",
+      "title": "Wasser als Anlagethema: Investieren in das \"Blaue Gold\"",
+      "url": "https://www.derstandard.at/story/3000000349550/wasser-als-anlagethema-investieren-in-das-blaue-gold?ref=rss",
+      "summary": "Anleger investierten zuletzt Unsummen in die KI-Revolution – zu Lasten der Zukunftsbranche Wasserwirtschaft. Dabei könnte die Diskrepanz zwischen Investitionsbedarf und Börsenbewertung lukrativ sein",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
       "id": "12d367648b9a967a8e81",
       "source_id": "bbc-world",
       "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
@@ -2820,6 +3172,21 @@
       "language": "de",
       "country": "AT",
       "category": "World"
+    },
+    {
+      "id": "fdecc542802c07094049",
+      "source_id": "standard",
+      "title": "Totschnig sieht Handlungsbedarf bei EU-Agrarbudget und Klimawandel",
+      "url": "https://www.derstandard.at/story/3000000356076/totschnig-sieht-handlungsbedarf-bei-eu-agrarbudget-und-klimawandel?ref=rss",
+      "summary": "Landwirtschaftsminister: \"Bauern müssen sich mehr an Klimawandel anpassen\" – Stärkste Dürre in Österreich seit 1843 – Viele Fragezeichen bei EU-Agrarbudget",
+      "published_at": "2026-12-28T10:09:04+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
     },
     {
       "id": "50a41d5ee3f7ac4e824f",
@@ -6071,6 +6438,21 @@
       "summary": "Als ein Bandenkrieg droht, die Stadt zu erschüttern, geraten die Ermittler zunehmend unter Druck – zu sehen auf Canal+",
       "published_at": "2026-12-27T16:00:00+00:00",
       "fetched_at": "2026-12-27T20:44:28.139580+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "3360c7ea9e40cecd176d",
+      "source_id": "standard",
+      "title": "Paketzustellung: Probleme, Ärgernisse und Positives",
+      "url": "https://www.derstandard.at/story/3000000355741/paketzustellung-probleme-aergernisse-und-positives?ref=rss",
+      "summary": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "published_at": "2026-12-27T16:00:00+00:00",
+      "fetched_at": "2026-12-29T03:45:40.418004+00:00",
       "date_estimated": false,
       "author": "standard",
       "categories": [],
@@ -25615,437 +25997,631 @@
       "language": "en",
       "country": "UK",
       "category": "Politics"
-    },
-    {
-      "id": "18c722d5776e0763c39e",
-      "source_id": "standard",
-      "title": "Erwin Wurm schoss für \"Willkommen Österreich\" Foto von Rubey und Schwarz als Weihnachtswitz",
-      "url": "https://www.derstandard.at/story/3000000355662/erwin-wurm-schoss-fuer-willkommen-oesterreich-foto-von-rubey-und-schwarz-als-weihnachtswitz?ref=rss",
-      "summary": "Wurms Arbeit für Stermann und Grissemann wird bei \"Licht ins Dunkel\" versteigert",
-      "published_at": "2026-12-22T21:58:49+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "bd911dc722a8c698a64b",
-      "source_id": "orf",
-      "title": "Heftige Raketenangriffe: Große Teile Kiews ohne Strom",
-      "url": "https://orf.at/stories/3451814/",
-      "summary": "",
-      "published_at": "2026-12-22T21:58:46+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "c88e19b9c386c91bd45c",
-      "source_id": "standard",
-      "title": "\"NYT\": Ursache von Explosionskatastrophe in Serbien offenbar Drohnen",
-      "url": "https://www.derstandard.at/story/3000000355663/explosionskatastrophe-in-serbien-nyt-wohl-drohnen-ursache?ref=rss",
-      "summary": "Die Beweislage ist laut Bericht noch vorläufig, deute aber auf eine Beteiligung des russischen Militärgeheimdienstes GRU hin",
-      "published_at": "2026-12-22T21:56:56+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "67198e0854c6c76c17e7",
-      "source_id": "bbc-uk",
-      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_campaign=rss&at_medium=RSS",
-      "summary": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
-      "published_at": "2026-12-22T21:55:49+00:00",
-      "fetched_at": "2026-12-23T07:20:52.577436+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "060f36861064b9b55ab5",
-      "source_id": "orf",
-      "title": "„NYT“: Explosion in Baric offenbar durch russische Drohnen",
-      "url": "https://orf.at/stories/3451813/",
-      "summary": "",
-      "published_at": "2026-12-22T21:48:46+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "90761a69ea6d140bb50d",
-      "source_id": "bbc-business",
-      "title": "Share Energy set to increase electricity prices by 21%",
-      "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_campaign=rss&at_medium=RSS",
-      "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
-      "published_at": "2026-12-22T21:37:36+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "bbc-business",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "011cd5750204d2a0ad37",
-      "source_id": "fox-politics",
-      "title": "Trump admin cuts red tape for newlyweds with free tool to simplify last name changes",
-      "url": "https://www.foxnews.com/politics/trump-admin-cuts-red-tape-newlyweds-free-tool-simplify-last-name-changes",
-      "summary": "The Trump administration is giving newlyweds one less thing to worry about after saying \"I do,\" launching a free online tool it says cuts through government red tape to simplify changing their last names. The White House on Tuesday touted the new service, available through America.gov, which launched Monday in 21 states and allows eligible newlyweds to update their Social Security records without visiting an office in person. \"Changing your name after marriage should be an exciting milestone, not an overwhelming exercise in navigating government bureaucracy,\" White House spokesperson Taylor Ro",
-      "published_at": "2026-12-22T21:17:30+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "0832f081-0863-5cd8-b088-e5cc75a22a0a",
-        "fnc",
-        "Fox News",
-        "fox-news/politics",
-        "fox-news/person/donald-trump",
-        "fox-news/politics/executive/white-house",
-        "fox-news/politics/executive/social-security",
-        "fox-news/us",
-        "fox-news/us/education/administration",
-        "fox-news/politics"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "48af8f6269a8a9bbe2c5",
-      "source_id": "guardian-us",
-      "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
-      "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
-      "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation Public lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially reducing already spread-thin parks staff and further hampering the government’s ability to regulate logging, mining, grazing and oil and gas drilling. Doug Burgum, the interior secretary, launched a sweeping reorganization of frontline agencies that oversee national parks, wildlife conservati",
-      "published_at": "2026-12-22T21:15:51+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "Gabrielle Canon and agencies",
-      "categories": [
-        "Trump administration",
-        "Environment",
-        "US news",
-        "West Coast",
-        "US politics",
-        "Public lands",
-        "National parks"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "647f14ec67f7ae663893",
-      "source_id": "standard",
-      "title": "Rapper 50 Cent für Drogenvergehen begnadigt",
-      "url": "https://www.derstandard.at/story/3000000355661/rapper-50-cent-f252r-drogenvergehen-begnadigt?ref=rss",
-      "summary": "Der 51-jährige Rapper war vor rund 30 Jahren wegen des Besitzes und des versuchten Verkaufs von Drogen zu einer mehrere Monate langen Haftstrafe verurteilt worden",
-      "published_at": "2026-12-22T21:01:54+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "81a707f81547b4750f8c",
-      "source_id": "orf",
-      "title": "Nvidia-Chef Huang plant Nachfolge und bildet Übergangsteam",
-      "url": "https://orf.at/stories/3451811/",
-      "summary": "",
-      "published_at": "2026-12-22T21:00:44+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Wirtschaft"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "305e94bd4f65ee0c61e9",
-      "source_id": "orf",
-      "title": "Drogenvergehen vor 30 Jahren: Rapper 50 Cent begnadigt",
-      "url": "https://orf.at/stories/3451810/",
-      "summary": "",
-      "published_at": "2026-12-22T20:59:02+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Chronik"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "5e471f3cf727bcb6f123",
-      "source_id": "standard",
-      "title": "Nvidia-Chef Huang plant Nachfolge im Falle von Ausfall",
-      "url": "https://www.derstandard.at/story/3000000355660/nvidia-chef-huang-plant-nachfolge-und-bildet-220bergangsteam?ref=rss",
-      "summary": "Der Finanzchef und die Leitern für Vertrieb und Lieferketten sollen bei einem möglichen Ausfall Huangs die Führung des Konzerns übernehmen",
-      "published_at": "2026-12-22T20:57:06+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "664b75cb2fd0fa5183f1",
-      "source_id": "orf",
-      "title": "IWF billigt weitere Milliardenhilfen für Ukraine",
-      "url": "https://orf.at/stories/3451809/",
-      "summary": "",
-      "published_at": "2026-12-22T20:55:08+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "a3e8f08bebfb24a3f8e4",
-      "source_id": "fox-politics",
-      "title": "Senators at odds over congressional stock trading ban as fight spills into new Congress: 'Totally corrupt'",
-      "url": "https://www.foxnews.com/politics/senators-odds-congressional-stock-trading-ban-fight-spills-new-congress-totally-corrupt",
-      "summary": "Senators are weighing how far Congress should go in cracking down on lawmakers' personal investments after a fight over the scope of a congressional stock trading ban pushed the issue into the hands of the new Congress. \"I have supported a ban on stock trading consistently for years,\" Sen. Richard Blumenthal, D-Conn., told Fox News Digital. \"A ban not only for members of Congress, but also for their families. And I'm going to push as aggressively as possible for a complete ban when we reconvene on January 3rd.\" Sen. Jeff Merkley, D-Ore., blocked a GOP-led effort to pass a revised Senate versio",
-      "published_at": "2026-12-22T20:50:23+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "7fa9ec3e-ac1d-551b-b099-c35c71169732",
-        "fnc",
-        "Fox News",
-        "fox-news/us/congress",
-        "fox-news/politics",
-        "fox-news/politics/state-and-local/legislation",
-        "fox-news/politics/finance/financial-regulation",
-        "fox-news/politics/senate",
-        "fox-news/us/economy",
-        "fox-news/world/united-nations/reform"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "a5c29387f52d44840e61",
-      "source_id": "fox-politics",
-      "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
-      "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-      "summary": "Somali nationals with refugee status have until Feb. 15 to leave the U.S. voluntarily or face immediate deportation, Department of Homeland Security Secretary Markwayne Mullin announced Tuesday on X. \"The Department of Homeland Security is taking decisive action to begin removal operations of ALL Somali nationals with refugee status,\" Mullin wrote. \"Somali nationals with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, OR face immediate deportation and removal.\" Mullin directed those eligible to self-deport using the CBP Home app. The announcement ",
-      "published_at": "2026-12-22T20:48:42+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "ab3ee16b-13f7-5c9e-801e-06c864d11d63",
-        "fnc",
-        "Fox News",
-        "fox-news/politics/executive/homeland-security",
-        "fox-news/person/markwayne-mullin",
-        "fox-news/us/somali-immigrant-community",
-        "fox-news/us/immigration",
-        "fox-news/politics",
-        "fox-news/politics",
-        "article"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "525eae13db74679e0f40",
-      "source_id": "standard",
-      "title": "Anthropics KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "url": "https://www.derstandard.at/story/3000000355659/anthropics-ki-agenten-t228uschen-entwickler-h228ufiger-als-gedacht?ref=rss",
-      "summary": "Laut einer Studie des Forschungsinstituts METR versuchten vom Model 4 gesteuerte Agenten in bestimmten Situationen Beweise für ihren Betrug zu verbergen",
-      "published_at": "2026-12-22T20:38:07+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "8b153fd9b9769f7148f0",
-      "source_id": "orf",
-      "title": "Weihnachten aktiviert den Spieltrieb",
-      "url": "https://orf.at/stories/3451278/",
-      "summary": "Für die Spielwarenbranche ist Weihnachten die wichtigste Zeit im Jahr. Und tatsächlich darf man dort trotz zurückhaltender Konsumstimmung mit einem ganz guten Geschäft rechnen. Die Branche profitiert auch davon, dass nicht nur Kinder, sondern auch Erwachsene ihre Liebe zum Spielen wiederentdecken. Das zeigt sich nicht nur beim Gaming: In der ganzen Handelsbranche setzt man auf den Spieltrieb der Konsumenten.",
-      "published_at": "2026-12-22T20:33:51+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Wirtschaft"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "51a5a3b3447ea1fd5246",
-      "source_id": "orf",
-      "title": "Hackerangriff auf Journalistendatenbank in Frankreich",
-      "url": "https://orf.at/stories/3451807/",
-      "summary": "",
-      "published_at": "2026-12-22T20:29:25+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "IT"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "1944c9d362b9a3e39c3f",
-      "source_id": "orf",
-      "title": "Anthropic-KI täuscht Entwickler häufiger als gedacht",
-      "url": "https://orf.at/stories/3451806/",
-      "summary": "",
-      "published_at": "2026-12-22T20:27:38+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "IT"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "7e45fa348d37f9459e58",
-      "source_id": "financial-times",
-      "title": "Hong Kong’s Jimmy Lai hospitalised",
-      "url": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
-      "summary": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
-      "published_at": "2026-12-22T20:27:21+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "financial-times",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Business"
-    },
-    {
-      "id": "b0ef971e1f3c02d1cfb3",
-      "source_id": "bbc-uk-politics",
-      "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
-      "url": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_campaign=rss&at_medium=RSS",
-      "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
-      "published_at": "2026-12-22T20:27:10+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk-politics",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "5d4f34666357f70cd84c",
-      "source_id": "standard",
-      "title": "Erstmals beide Stufen gefangen: Starship von SpaceX landet erfolgreich in Texas",
-      "url": "https://www.derstandard.at/story/3000000355658/erstmals-beide-stufen-gefangen-starship-von-spacex-landet-erfolgreich-in-texas?ref=rss",
-      "summary": "Space-X-Chef Musk will Weltraumstarts durch vollständig wiederverwendbare Raumfahrzeuge kostengünstiger machen",
-      "published_at": "2026-12-22T20:16:04+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "29d0d36e5e53c31fdc37",
-      "source_id": "fox-politics",
-      "title": "Trump closes out 2026 with more than 3 million illegal alien departures, White House says",
-      "url": "https://www.foxnews.com/politics/trump-closes-out-2026-more-than-3-million-illegal-alien-departures-white-house-says",
-      "summary": "EXCLUSIVE: The White House says more than 3 million illegal immigrants have left the U.S. since President Donald Trump returned to office, as the administration closes out 2026 touting progress on one of his flagship campaign promises. The administration told Fox News Digital it has deported nearly 1.3 million illegal immigrants and arrested nearly 1.4 million since January 2025, while an estimated 2.2 million have voluntarily left the country. \"This Christmas season, Americans can rejoice that as a result of President Trump’s immigration policies more than 3 million illegal aliens have left t",
-      "published_at": "2026-12-22T20:13:53+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "5a369d84-b871-5d29-8ca6-d82b7867e953",
-        "fnc",
-        "Fox News",
-        "fox-news/person/donald-trump",
-        "fox-news/politics/executive/white-house",
-        "fox-news/us/immigration/illegal-immigrants",
-        "fox-news/politics/executive/homeland-security",
-        "fox-news/us/immigration",
-        "fox-news/us/immigration/deportation",
-        "fox-news/politics"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "6e5caecfa90db143814e",
-      "source_id": "bbc-world",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_campaign=rss&at_medium=RSS",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "published_at": "2026-12-22T20:13:34+00:00",
-      "fetched_at": "2026-12-23T00:32:34.769694+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
     }
   ],
   "stories": [
+    {
+      "id": "story-9010655175f12da0368f",
+      "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+      "overview": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-29T03:21:17+00:00",
+      "updated_at": "2026-12-29T03:21:17+00:00",
+      "article_ids": [
+        "b06df847dc192bdc2d6d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-cc6784e3831cb70b38e4",
+      "title": "Special educational needs reform rollout 'patchy', minister says",
+      "overview": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-29T03:11:34+00:00",
+      "updated_at": "2026-12-29T03:11:34+00:00",
+      "article_ids": [
+        "f9309a41572aeb8e9175"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-f970417c83cdcc6b2ce3",
+      "title": "The six leaders running Cuba",
+      "overview": "Communist regime’s complex power structure has hampered negotiations with the US",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-29T02:22:58+00:00",
+      "updated_at": "2026-12-29T02:22:58+00:00",
+      "article_ids": [
+        "f9ff34648f20f7c9d677"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4b69bb12c0df0591bd75",
+      "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+      "overview": "CSI 300 index on track for its biggest annual slide since the pandemic",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-29T01:00:01+00:00",
+      "updated_at": "2026-12-29T01:00:01+00:00",
+      "article_ids": [
+        "211ccb617de062ca71cd"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-0707ff68203e438a2593",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "overview": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-29T00:08:40+00:00",
+      "updated_at": "2026-12-29T00:08:40+00:00",
+      "article_ids": [
+        "5d9b5f63aa39eab0615c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-7d3a33e09bae0bac95b5",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "overview": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-29T00:02:30+00:00",
+      "updated_at": "2026-12-29T00:02:30+00:00",
+      "article_ids": [
+        "f5192c3335fa25c54179"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-237c28ca97d32361bba6",
+      "title": "12 things to look out for in UK politics in 2027",
+      "overview": "Next year is shaping up to offer its own share of challenges for Prime Minister Andy Burnham as he grapples with several thorny issues",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-29T00:01:47+00:00",
+      "updated_at": "2026-12-29T00:01:47+00:00",
+      "article_ids": [
+        "328dfac0f751e5107372"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-46ef2ddbb76bd47173c5",
+      "title": "UNO-Sicherheitsrat tagt am Dienstag",
+      "overview": "Der UNO-Sicherheitsrat kommt nach dem US-Militärschlag auf Kuba am Dienstag zu einer Dringlichkeitssitzung zusammen. Das Treffen werde um 10.00 Uhr Ortszeit (16.00 Uhr MEZ) stattfinden, teilte die russische Vertretung bei den Vereinten Nationen am Montag mit. Kubas Verbündete Russland und China hatten die Sitzung wegen des aus ihrer Sicht rechtswidrigen US-Militäreinsatzes beantragt. Der Angriff wird international scharf kritisiert.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T23:26:03+00:00",
+      "updated_at": "2026-12-28T23:26:03+00:00",
+      "article_ids": [
+        "d8a0a097c1ac40fa8a82"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-a3513d3874220aef323f",
+      "title": "What does Donald Trump want from Cuba after US attack? – video explainer",
+      "overview": "Donald Trump said the US military launched a 'precision strike' against Cuba and destroyed military facilities and offensive drones, marking the most dramatic escalation between Washington and Havana in many decades. The Guardian's Tom Phillips explains what Trump wants from Cuba – and what might come next Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T23:08:48+00:00",
+      "updated_at": "2026-12-28T23:08:48+00:00",
+      "article_ids": [
+        "68c39620d53aea6d487c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-0828756bb5c7283c8d07",
+      "title": "Standardrätsel L 11478",
+      "overview": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Quizkultur-Rätsel des STANDARD",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T23:01:00+00:00",
+      "updated_at": "2026-12-28T23:01:00+00:00",
+      "article_ids": [
+        "f5a8a0c1eccd01b71735"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b7fd2538b0c6522954da",
+      "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+      "overview": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously Donald Trump signed a major veterans benefits package into law on Monday that will extend benefits and compensation for approximately 59,000 medically retired, combat-injured veterans, their families and caregivers. The Major Richard Star Take Care of America’s Veterans Act allows combat-wounded, medically retired veterans to receive retirement pay and disability compensation simultaneously. Previously, combat-injured retirees with under 20 years of service had to give up a portion of their mil",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T22:58:25+00:00",
+      "updated_at": "2026-12-28T22:58:25+00:00",
+      "article_ids": [
+        "3c8613563a60b3db733f"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b6160fa8ecc8efa2bd9c",
+      "title": "Mindestens ein Toter und viele Vermisste nach Hauseinsturz in Leverkusen",
+      "overview": "Mindestens vier Personen wurden verletzt, die Suche nach weiteren verschütteten Personen läuft noch. Zuvor sollen der Polizei in der Nacht Explosionsgeräusche gemeldet worden sein",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T05:48:17+00:00",
+      "updated_at": "2026-12-28T22:22:27+00:00",
+      "article_ids": [
+        "98da03f6d5e66b387805",
+        "9995d554758308fc98f4"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "hauseinsturz",
+        "leverkusen",
+        "nach"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-d269e3a36eaa5caa6628",
+      "title": "I travelled six hours a day to watch my husband die",
+      "overview": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T21:34:45+00:00",
+      "updated_at": "2026-12-28T21:34:45+00:00",
+      "article_ids": [
+        "b6bf866e57188e28a30a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-948c45278e440aaacc74",
+      "title": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
+      "overview": "Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T21:34:38+00:00",
+      "updated_at": "2026-12-28T21:34:38+00:00",
+      "article_ids": [
+        "364f307587a6a1d5c007"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-2109da3be01f7a784741",
+      "title": "Israels Militär richtet neuen Robotik-Zweig ein",
+      "overview": "Neue Einheit soll Millionen Drohnen und Roboter bis 2028 einsetzen. Ziel ist die Transformation von Kampfeinsätzen",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T21:30:34+00:00",
+      "updated_at": "2026-12-28T21:30:34+00:00",
+      "article_ids": [
+        "b2e5feca0440f26b3a2d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-3f1ef9b54399e7b7fcf6",
+      "title": "Jeremy Corbyn addresses London crowd gathering to protest against US attack on Cuba",
+      "overview": "Crowds waved flags, held signs and chanted ‘hands off Cuba’ and ‘British Government take a stand, US troops off Cuban land’ on Whitehall",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T21:18:32+00:00",
+      "updated_at": "2026-12-28T21:18:32+00:00",
+      "article_ids": [
+        "9dbf43459f199a7a31a7"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-ff1cd3457d68b96b767f",
+      "title": "Allianz gegen Böller: Pyrotechnikgesetz nicht eingehalten",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T11:47:04+00:00",
+      "updated_at": "2026-12-28T21:12:18+00:00",
+      "article_ids": [
+        "25e594376b750d56f351",
+        "a0894feefb92776978b2"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 2
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "allianz",
+        "böller",
+        "gegen"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-169aac74fd78624fa4db",
       "title": "Linke Demo gegen \"US-Imperialismus\" in Wien",
@@ -26254,6 +26830,42 @@
         "AT"
       ],
       "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9b80810bb46615433a03",
+      "title": "Former fetish club site could reopen as church",
+      "overview": "Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T19:53:59+00:00",
+      "updated_at": "2026-12-28T19:53:59+00:00",
+      "article_ids": [
+        "667283a4624f89f00776"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -27894,6 +28506,42 @@
       "ai": null
     },
     {
+      "id": "story-23af36339fe2ffffcd8b",
+      "title": "Brilliant Bedingham leaves England needing history",
+      "overview": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T16:06:35+00:00",
+      "updated_at": "2026-12-28T16:06:35+00:00",
+      "article_ids": [
+        "02f06d565d303ff68d95"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-6da909d174e1bf6616ea",
       "title": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
       "overview": "The Democratic Socialists of America's (DSA) defense of Cuba following a U.S. military strike on the island sparked widespread condemnation from conservatives on social media, with many pointing to the ties between the organization and the communist nation. \"HANDS OFF CUBA!\" the DSA’s X account posted early Monday morning, shortly after U.S. F-35 fighter jets launched precision strikes that destroyed a Cuban military facility and naval shipyard in the Port of Havana, where Pentagon officials said the communist regime had been covertly building and storing attack drones. The DSA’s post was quic",
@@ -28154,6 +28802,42 @@
       "ai": null
     },
     {
+      "id": "story-7b356e42c3cf214c5c1b",
+      "title": "Sunderland great Kerr dies aged 79",
+      "overview": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T15:41:22+00:00",
+      "updated_at": "2026-12-28T15:41:22+00:00",
+      "article_ids": [
+        "b57918043982df9503e9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-37d4957d0d2a146a1db6",
       "title": "Trump sieht Kuba als „direkte Bedrohung“",
       "overview": "In der Nacht auf Montag hat das US-Militär einen Schlag gegen Kuba ausgeführt. Die Führung in Havanna protestierte heftig, die Attacke verstoße gegen das Völkerrecht. Der kubanische Außenminister Bruno Rodriguez erklärte die diplomatischen Beziehungen zu den USA für abgebrochen. Auf einer Pressekonferenz sagte Präsident Donald Trump, Kuba sei eine „direkte Bedrohung“ für die USA. Zugleich kündigte er Gespräche mit Havanna an.",
@@ -28215,6 +28899,42 @@
       "category": "Politics",
       "countries": [
         "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-1e6c1f19a26279c738d1",
+      "title": "Hibs hit with double stand closure over pyro displays",
+      "overview": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T15:30:19+00:00",
+      "updated_at": "2026-12-28T15:30:19+00:00",
+      "article_ids": [
+        "49c43695e2232cccd739"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
       ],
       "language": "en",
       "common_terms": [],
@@ -30434,42 +31154,6 @@
       "ai": null
     },
     {
-      "id": "story-ff1cd3457d68b96b767f",
-      "title": "Allianz gegen Böller: Pyrotechnikgesetz nicht eingehalten",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-28T11:47:04+00:00",
-      "updated_at": "2026-12-28T11:47:04+00:00",
-      "article_ids": [
-        "25e594376b750d56f351"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
       "id": "story-d67c7e5bfdd10f8a081e",
       "title": "Starker Quoten-Abgang für \"Tatort\"-Duo Neuhauser und Krassnitzer",
       "overview": "Letzter Fall von Bibi Fellner und Moritz Eisner sorgte laut ORF für beste \"Tatort\"-Reichweite seit März 2024",
@@ -30830,6 +31514,42 @@
       "ai": null
     },
     {
+      "id": "story-6c3ef8a8f9a90fc6ae64",
+      "title": "Wasser als Anlagethema: Investieren in das \"Blaue Gold\"",
+      "overview": "Anleger investierten zuletzt Unsummen in die KI-Revolution – zu Lasten der Zukunftsbranche Wasserwirtschaft. Dabei könnte die Diskrepanz zwischen Investitionsbedarf und Börsenbewertung lukrativ sein",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T11:00:00+00:00",
+      "updated_at": "2026-12-28T11:00:00+00:00",
+      "article_ids": [
+        "8276b53ec9bc725704a0"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
       "id": "story-32afb0d2940689dd4f8a",
       "title": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
       "overview": "Former prime minister vows to try again next month despite facing death sentence",
@@ -31121,6 +31841,42 @@
         "wintersturm",
         "zieht"
       ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-cf4d83ac918da37ad8b0",
+      "title": "Totschnig sieht Handlungsbedarf bei EU-Agrarbudget und Klimawandel",
+      "overview": "Landwirtschaftsminister: \"Bauern müssen sich mehr an Klimawandel anpassen\" – Stärkste Dürre in Österreich seit 1843 – Viele Fragezeichen bei EU-Agrarbudget",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-28T10:09:04+00:00",
+      "updated_at": "2026-12-28T10:09:04+00:00",
+      "article_ids": [
+        "fdecc542802c07094049"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -33596,42 +34352,6 @@
         "unknown": 1
       },
       "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-b6160fa8ecc8efa2bd9c",
-      "title": "Mindestens ein Toter und viele Vermisste nach Hauseinsturz in Leverkusen",
-      "overview": "Mindestens vier Personen wurden verletzt, die Suche nach weiteren verschütteten Personen läuft noch. Zuvor sollen der Polizei in der Nacht Explosionsgeräusche gemeldet worden sein",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-28T05:48:17+00:00",
-      "updated_at": "2026-12-28T05:48:17+00:00",
-      "article_ids": [
-        "98da03f6d5e66b387805"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
       "countries": [
         "AT"
       ],
@@ -37377,6 +38097,42 @@
         "US"
       ],
       "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-f7c98e8ccb52dbaf2a39",
+      "title": "Paketzustellung: Probleme, Ärgernisse und Positives",
+      "overview": "Mein Forum: Diskutieren Sie dieses Thema mit der STANDARD-Community",
+      "title_kind": "source_headline",
+      "first_published": "2026-12-27T16:00:00+00:00",
+      "updated_at": "2026-12-27T16:00:00+00:00",
+      "article_ids": [
+        "3360c7ea9e40cecd176d"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
       "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
@@ -71590,39 +72346,33 @@
     },
     {
       "id": "story-a45639baa53a164eb852",
-      "title": "Hong Kong’s Jimmy Lai hospitalised",
-      "overview": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
+      "title": "Jailed democracy campaigner Jimmy Lai admitted to hospital in Hong Kong",
+      "overview": "Former newspaper publisher, 79, is serving 20-year sentence for sedition",
       "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:27:21+00:00",
+      "first_published": "2026-12-23T10:01:19+00:00",
       "updated_at": "2026-12-23T10:01:19+00:00",
       "article_ids": [
-        "7e45fa348d37f9459e58",
         "730f7dbb762602adefdc"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
         "left": 0,
         "centre": 0,
         "right": 0,
-        "unknown": 2
+        "unknown": 1
       },
       "publisher_counts": {
         "left": 0,
         "centre": 0,
         "right": 0,
-        "unknown": 2
+        "unknown": 1
       },
-      "category": "Business",
+      "category": "Politics",
       "countries": [
         "UK"
       ],
       "language": "en",
-      "common_terms": [
-        "hong",
-        "jimmy",
-        "kong",
-        "lai"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -75861,41 +76611,33 @@
     },
     {
       "id": "story-ec2ccf2d31f466ff21be",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "overview": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time – video",
+      "overview": "SpaceX’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of the steel launch pad arms simultaneously for the first time. The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk’s quest to increase launches while lowering costs. Continue reading...",
       "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:13:34+00:00",
+      "first_published": "2026-12-22T23:26:03+00:00",
       "updated_at": "2026-12-22T23:26:03+00:00",
       "article_ids": [
-        "6e5caecfa90db143814e",
         "e91a6622e74c7f46eb1d"
       ],
-      "publisher_count": 2,
+      "publisher_count": 1,
       "article_counts": {
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 1
+        "unknown": 0
       },
       "publisher_counts": {
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 1
+        "unknown": 0
       },
-      "category": "World",
+      "category": "Politics",
       "countries": [
-        "UK",
         "US"
       ],
       "language": "en",
-      "common_terms": [
-        "catch",
-        "double",
-        "rocket",
-        "spacex",
-        "starship"
-      ],
+      "common_terms": [],
       "limitations": [
         "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
         "Insufficient coverage for comparison."
@@ -76118,728 +76860,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-013a2433e386f1a29a38",
-      "title": "Erwin Wurm schoss für \"Willkommen Österreich\" Foto von Rubey und Schwarz als Weihnachtswitz",
-      "overview": "Wurms Arbeit für Stermann und Grissemann wird bei \"Licht ins Dunkel\" versteigert",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T21:58:49+00:00",
-      "updated_at": "2026-12-22T21:58:49+00:00",
-      "article_ids": [
-        "18c722d5776e0763c39e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-e7fa3e7cacd4b28ab39c",
-      "title": "Heftige Raketenangriffe: Große Teile Kiews ohne Strom",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T21:58:46+00:00",
-      "updated_at": "2026-12-22T21:58:46+00:00",
-      "article_ids": [
-        "bd911dc722a8c698a64b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-64804889c6ead9f5ab89",
-      "title": "\"NYT\": Ursache von Explosionskatastrophe in Serbien offenbar Drohnen",
-      "overview": "Die Beweislage ist laut Bericht noch vorläufig, deute aber auf eine Beteiligung des russischen Militärgeheimdienstes GRU hin",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T21:56:56+00:00",
-      "updated_at": "2026-12-22T21:56:56+00:00",
-      "article_ids": [
-        "c88e19b9c386c91bd45c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-72732e70b3aab6703055",
-      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
-      "overview": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T21:55:49+00:00",
-      "updated_at": "2026-12-22T21:55:49+00:00",
-      "article_ids": [
-        "67198e0854c6c76c17e7"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ae7997d7bffef9ff00e0",
-      "title": "„NYT“: Explosion in Baric offenbar durch russische Drohnen",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T21:48:46+00:00",
-      "updated_at": "2026-12-22T21:48:46+00:00",
-      "article_ids": [
-        "060f36861064b9b55ab5"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-563e8d5650e12d35cb43",
-      "title": "Share Energy set to increase electricity prices by 21%",
-      "overview": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T21:37:36+00:00",
-      "updated_at": "2026-12-22T21:37:36+00:00",
-      "article_ids": [
-        "90761a69ea6d140bb50d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Business",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-59e56ba71d9dd02a694e",
-      "title": "Trump admin cuts red tape for newlyweds with free tool to simplify last name changes",
-      "overview": "The Trump administration is giving newlyweds one less thing to worry about after saying \"I do,\" launching a free online tool it says cuts through government red tape to simplify changing their last names. The White House on Tuesday touted the new service, available through America.gov, which launched Monday in 21 states and allows eligible newlyweds to update their Social Security records without visiting an office in person. \"Changing your name after marriage should be an exciting milestone, not an overwhelming exercise in navigating government bureaucracy,\" White House spokesperson Taylor Ro",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T21:17:30+00:00",
-      "updated_at": "2026-12-22T21:17:30+00:00",
-      "article_ids": [
-        "011cd5750204d2a0ad37"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-8350d60118a6ac800ec9",
-      "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
-      "overview": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation Public lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially reducing already spread-thin parks staff and further hampering the government’s ability to regulate logging, mining, grazing and oil and gas drilling. Doug Burgum, the interior secretary, launched a sweeping reorganization of frontline agencies that oversee national parks, wildlife conservati",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T21:15:51+00:00",
-      "updated_at": "2026-12-22T21:15:51+00:00",
-      "article_ids": [
-        "48af8f6269a8a9bbe2c5"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-4a86d3448800401230c7",
-      "title": "Drogenvergehen vor 30 Jahren: Rapper 50 Cent begnadigt",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:59:02+00:00",
-      "updated_at": "2026-12-22T21:01:54+00:00",
-      "article_ids": [
-        "305e94bd4f65ee0c61e9",
-        "647f14ec67f7ae663893"
-      ],
-      "publisher_count": 2,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "begnadigt",
-        "cent",
-        "drogenvergehen",
-        "rapper"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0309fc7b8433ee4310ad",
-      "title": "Nvidia-Chef Huang plant Nachfolge im Falle von Ausfall",
-      "overview": "Der Finanzchef und die Leitern für Vertrieb und Lieferketten sollen bei einem möglichen Ausfall Huangs die Führung des Konzerns übernehmen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:57:06+00:00",
-      "updated_at": "2026-12-22T21:00:44+00:00",
-      "article_ids": [
-        "5e471f3cf727bcb6f123",
-        "81a707f81547b4750f8c"
-      ],
-      "publisher_count": 2,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "chef",
-        "huang",
-        "nachfolge",
-        "nvidia",
-        "plant"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3730de86681bd584701b",
-      "title": "IWF billigt weitere Milliardenhilfen für Ukraine",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:55:08+00:00",
-      "updated_at": "2026-12-22T20:55:08+00:00",
-      "article_ids": [
-        "664b75cb2fd0fa5183f1"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-12e6a81a64879836c85a",
-      "title": "Senators at odds over congressional stock trading ban as fight spills into new Congress: 'Totally corrupt'",
-      "overview": "Senators are weighing how far Congress should go in cracking down on lawmakers' personal investments after a fight over the scope of a congressional stock trading ban pushed the issue into the hands of the new Congress. \"I have supported a ban on stock trading consistently for years,\" Sen. Richard Blumenthal, D-Conn., told Fox News Digital. \"A ban not only for members of Congress, but also for their families. And I'm going to push as aggressively as possible for a complete ban when we reconvene on January 3rd.\" Sen. Jeff Merkley, D-Ore., blocked a GOP-led effort to pass a revised Senate versio",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:50:23+00:00",
-      "updated_at": "2026-12-22T20:50:23+00:00",
-      "article_ids": [
-        "a3e8f08bebfb24a3f8e4"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-1a9494c15d33c5761324",
-      "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
-      "overview": "Somali nationals with refugee status have until Feb. 15 to leave the U.S. voluntarily or face immediate deportation, Department of Homeland Security Secretary Markwayne Mullin announced Tuesday on X. \"The Department of Homeland Security is taking decisive action to begin removal operations of ALL Somali nationals with refugee status,\" Mullin wrote. \"Somali nationals with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, OR face immediate deportation and removal.\" Mullin directed those eligible to self-deport using the CBP Home app. The announcement ",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:48:42+00:00",
-      "updated_at": "2026-12-22T20:48:42+00:00",
-      "article_ids": [
-        "a5c29387f52d44840e61"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d3b2860c6c8894783613",
-      "title": "Anthropic-KI täuscht Entwickler häufiger als gedacht",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:27:38+00:00",
-      "updated_at": "2026-12-22T20:38:07+00:00",
-      "article_ids": [
-        "1944c9d362b9a3e39c3f",
-        "525eae13db74679e0f40"
-      ],
-      "publisher_count": 2,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [
-        "als",
-        "entwickler",
-        "gedacht",
-        "häufiger"
-      ],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-cb5e4a87baa50db4c918",
-      "title": "Weihnachten aktiviert den Spieltrieb",
-      "overview": "Für die Spielwarenbranche ist Weihnachten die wichtigste Zeit im Jahr. Und tatsächlich darf man dort trotz zurückhaltender Konsumstimmung mit einem ganz guten Geschäft rechnen. Die Branche profitiert auch davon, dass nicht nur Kinder, sondern auch Erwachsene ihre Liebe zum Spielen wiederentdecken. Das zeigt sich nicht nur beim Gaming: In der ganzen Handelsbranche setzt man auf den Spieltrieb der Konsumenten.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:33:51+00:00",
-      "updated_at": "2026-12-22T20:33:51+00:00",
-      "article_ids": [
-        "8b153fd9b9769f7148f0"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-dd460b36501659e9c110",
-      "title": "Hackerangriff auf Journalistendatenbank in Frankreich",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:29:25+00:00",
-      "updated_at": "2026-12-22T20:29:25+00:00",
-      "article_ids": [
-        "51a5a3b3447ea1fd5246"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7261ef717c64722a27c6",
-      "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
-      "overview": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:27:10+00:00",
-      "updated_at": "2026-12-22T20:27:10+00:00",
-      "article_ids": [
-        "b0ef971e1f3c02d1cfb3"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [
-        {
-          "category": "Defence spending",
-          "sector": "Defence",
-          "symbols": [
-            "LMT"
-          ],
-          "mechanism": "Government procurement can change future order books; awards and delivery timing matter.",
-          "positive": "Confirmed contracts may support supplier demand.",
-          "negative": "Budget reversals or execution costs may offset potential revenue.",
-          "horizon": "Weeks to months; timing uncertain",
-          "uncertainty": "Magnitude, policy details, timing and existing market expectations are uncertain. Scenarios may not materialise.",
-          "article_ids": [
-            "b0ef971e1f3c02d1cfb3"
-          ],
-          "matches": {
-            "LMT": "Available reporting mentions “defence spending”; this links to the configured Defence exposure, not proof of a price effect."
-          }
-        }
-      ],
-      "ai": null
-    },
-    {
-      "id": "story-15c03117192047101a0e",
-      "title": "Erstmals beide Stufen gefangen: Starship von SpaceX landet erfolgreich in Texas",
-      "overview": "Space-X-Chef Musk will Weltraumstarts durch vollständig wiederverwendbare Raumfahrzeuge kostengünstiger machen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:16:04+00:00",
-      "updated_at": "2026-12-22T20:16:04+00:00",
-      "article_ids": [
-        "5d4f34666357f70cd84c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-c3c86399337e1367e04c",
-      "title": "Trump closes out 2026 with more than 3 million illegal alien departures, White House says",
-      "overview": "EXCLUSIVE: The White House says more than 3 million illegal immigrants have left the U.S. since President Donald Trump returned to office, as the administration closes out 2026 touting progress on one of his flagship campaign promises. The administration told Fox News Digital it has deported nearly 1.3 million illegal immigrants and arrested nearly 1.4 million since January 2025, while an estimated 2.2 million have voluntarily left the country. \"This Christmas season, Americans can rejoice that as a result of President Trump’s immigration policies more than 3 million illegal aliens have left t",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-22T20:13:53+00:00",
-      "updated_at": "2026-12-22T20:13:53+00:00",
-      "article_ids": [
-        "29d0d36e5e53c31fdc37"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -76964,25 +76984,25 @@
   "markets": [],
   "status": {
     "state": "ok",
-    "attempted_at": "2026-12-28T20:53:07.553890+00:00",
-    "last_success_at": "2026-12-28T20:53:07.553890+00:00",
+    "attempted_at": "2026-12-29T03:45:40.418004+00:00",
+    "last_success_at": "2026-12-29T03:45:40.418004+00:00",
     "errors": [],
     "source_results": {
       "bbc-world": "23 entries",
       "guardian-us": "33 entries",
-      "fox-politics": "25 entries",
-      "bbc-business": "34 entries",
-      "orf": "20 entries",
-      "standard": "121 entries",
+      "fox-politics": "not modified",
+      "bbc-business": "33 entries",
+      "orf": "22 entries",
+      "standard": "120 entries",
       "bbc-uk-politics": "35 entries",
       "sky-uk-politics": "not modified",
       "guardian-uk-politics": "20 entries",
-      "telegraph": "14 entries",
+      "telegraph": "13 entries",
       "express-uk-politics": "10 entries",
       "telegraph-uk-politics": "not modified",
-      "bbc-uk": "28 entries",
-      "independent-uk-politics": "2 entries",
-      "financial-times": "11 entries"
+      "bbc-uk": "23 entries",
+      "independent-uk-politics": "3 entries",
+      "financial-times": "10 entries"
     },
     "market_status": "Market price data not configured",
     "ai_status": "AI enrichment not configured"
