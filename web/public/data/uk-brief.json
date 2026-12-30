@@ -1,14 +1,62 @@
 {
-  "collected_at": "2026-12-30T17:44:45.798699+00:00",
+  "collected_at": "2026-12-30T23:44:12.105449+00:00",
   "scope": "UK publisher editions, articles from the 24 hours before collection",
   "articles": [
     {
-      "title": "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
-      "excerpt": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "excerpt": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
       "publisher": "BBC World",
       "editorial_label": "unknown",
-      "published_at": "2026-12-30T17:35:51+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-30T23:17:53+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_campaign=rss&at_medium=RSS"
+    },
+    {
+      "title": "Winter power cuts could kill off Burnham’s 10-year plan, union bosses warn",
+      "excerpt": "Unite and GMB leaders warn of ‘Black Wednesday’ moment when Labour could haemorrhage support if homes faced blackouts",
+      "publisher": "The Independent UK Politics",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-30T23:00:56+00:00",
+      "url": "https://www.independent.co.uk/news/uk/home-news/power-cut-energy-winter-burnham-union-b3110366.html"
+    },
+    {
+      "title": "Remarkable 70-yard Raya throw keeps Arsenal’s title charge on track",
+      "excerpt": "Remarkable 70-yard Raya throw keeps Arsenal’s title charge on track",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-30T23:00:28+00:00",
+      "url": "https://www.telegraph.co.uk/football/2026/12/30/fulham-vs-arsenal-live-score-latest-premier-league-updates/"
+    },
+    {
+      "title": "US urges companies to accelerate efforts to upgrade encryption",
+      "excerpt": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-30T22:27:46+00:00",
+      "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Nigel Farage vows to scrap £150 BBC tax and sell off Channel 4 in TV shake-up",
+      "excerpt": "Reform UK would axe the licence fee, sell off Channel 4 and shrink the BBC to a free basic service, saving households £150, it says",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-30T22:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2277927/nigel-farage-reform-bbc-channel-4-sale"
+    },
+    {
+      "title": "Why does the NHS use private ambulances and how much does it pay for them?",
+      "excerpt": "Six of England’s 11 ambulance services used independent providers in 2025-26 NHS using private ambulance firms for 999 calls Continue reading...",
+      "publisher": "The Guardian UK Politics",
+      "editorial_label": "left",
+      "published_at": "2026-12-30T17:43:03+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health"
+    },
+    {
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "excerpt": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "publisher": "BBC World",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-30T21:03:27+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_campaign=rss&at_medium=RSS"
     },
     {
       "title": "‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures",
@@ -19,6 +67,30 @@
       "url": "https://www.independent.co.uk/news/uk/politics/make-adhd-education-mandatory-schools-petition-b3110089.html"
     },
     {
+      "title": "Liverpool stage stunning comeback after red card triggers Villa implosion",
+      "excerpt": "Liverpool stage stunning comeback after red card triggers Villa implosion",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-30T22:43:02+00:00",
+      "url": "https://www.telegraph.co.uk/football/2026/12/30/aston-villa-vs-liverpool-live-score-latest-premier-league/"
+    },
+    {
+      "title": "US stocks slip after Fed minutes hint at further rate rises",
+      "excerpt": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-30T21:14:13+00:00",
+      "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Taxpayer-funded bodies sponsored foreign workers half a million times in a decade",
+      "excerpt": "Councils, the NHS, universities and even the DWP have sponsored foreign workers more than half a million times in a decade, figures show",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2277974/public-bodies-sponsored-foreign-workers-half-million"
+    },
+    {
       "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
       "excerpt": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty US attack on Cuba – latest updates Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on Cuba this Christmas, with both party leaders yet to voice any view on the US president’s latest military action. Andy Burnham, the prime minister, broke his silenc",
       "publisher": "The Guardian UK Politics",
@@ -27,36 +99,12 @@
       "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba"
     },
     {
-      "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
-      "excerpt": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-30T15:36:20+00:00",
-      "url": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Andy Burnham introduces new rule banning popular item in shops - starts January 1",
-      "excerpt": "Lots of changes are coming in 2027.",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-30T09:14:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2277872/andy-burnham-introduces-new-rule-cigarettes-ban"
-    },
-    {
-      "title": "Rob Cross ends Beau Greaves’ fairytale run despite stunning fightback",
-      "excerpt": "Rob Cross ends Beau Greaves’ fairytale run despite stunning fightback",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-29T23:45:37+00:00",
-      "url": "https://www.telegraph.co.uk/darts/2026/12/29/beau-greaves-luke-littler-world-darts-championship-updates/"
-    },
-    {
-      "title": "Car leaves path of destruction in Colorado craft store crash",
-      "excerpt": "Local police released footage showing the vehicle inside the damaged store.",
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "excerpt": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
       "publisher": "BBC World",
       "editorial_label": "unknown",
-      "published_at": "2026-12-30T17:22:24+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-30T19:59:03+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_campaign=rss&at_medium=RSS"
     },
     {
       "title": "Burnham warned against ‘downgrading aspirations’ for housebuilding",
@@ -67,6 +115,30 @@
       "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-housebuilding-labour-manifesto-pledge-b3110160.html"
     },
     {
+      "title": "Man Utd’s 2027 already looks better than 2026 as Pochettino revival has lift-off",
+      "excerpt": "Man Utd’s 2027 already looks better than 2026 as Pochettino revival has lift-off",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-30T22:06:39+00:00",
+      "url": "https://www.telegraph.co.uk/football/2026/12/30/man-utd-vs-sunderland-live-score-latest-premier-league/"
+    },
+    {
+      "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+      "excerpt": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-30T15:36:20+00:00",
+      "url": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Reform UK erupts at Labour as pensioners left waiting for money",
+      "excerpt": "Robert Jenrick takes aim at the key department as pensioners struggle",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-30T17:48:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2278025/reform-uk-erupts-labour-pensioners"
+    },
+    {
       "title": "Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams",
       "excerpt": "People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on. And tolerance of hard times is waning In December 2025, the pollsters More in Common asked the British public to make predictions on 14 issues for the year ahead. They (or is that we?) were right about almost everything. The only wrong prediction was that the UK would enter a reces",
       "publisher": "The Guardian UK Politics",
@@ -75,36 +147,12 @@
       "url": "https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable"
     },
     {
-      "title": "US strikes won’t deliver a brighter future for Cuba",
-      "excerpt": "The Trump administration appears bent on regime change but has no plan for what comes afterwards",
-      "publisher": "Financial Times",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "excerpt": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "publisher": "BBC World",
       "editorial_label": "unknown",
-      "published_at": "2026-12-30T15:28:52+00:00",
-      "url": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde"
-    },
-    {
-      "title": "Andy Burnham just set fire to £800m of YOUR cash - his latest mistake is as bad as it gets",
-      "excerpt": "As we quickly discovered, new PM Andy Burnham is flash with the cash. Especially when it's other people's money.",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-30T08:57:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2277864/andy-burnham-just-set-fire-to-your-cash-latest-mistake-bad-as-it-gets"
-    },
-    {
-      "title": "Man City fail to turn up as stand-in goalkeeper Rulli saves them",
-      "excerpt": "Man City fail to turn up as stand-in goalkeeper Rulli saves them",
-      "publisher": "The Telegraph",
-      "editorial_label": "right",
-      "published_at": "2026-12-29T22:55:46+00:00",
-      "url": "https://www.telegraph.co.uk/football/2026/12/29/everton-vs-man-city-live-score-and-premier-league-updates/"
-    },
-    {
-      "title": "Former deputy head charged with drug trafficking",
-      "excerpt": "Danielle Fox, 40, was charged as part of an investigation into \"serious organised crime\".",
-      "publisher": "BBC UK News",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-30T17:16:24+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwjddx581707o?at_campaign=rss&at_medium=RSS"
+      "published_at": "2026-12-30T19:17:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_campaign=rss&at_medium=RSS"
     },
     {
       "title": "Rishi Sunak calls for AI lessons in school",
@@ -115,84 +163,36 @@
       "url": "https://www.independent.co.uk/news/uk/politics/rishi-sunak-ai-lessons-school-b3110072.html"
     },
     {
+      "title": "Rob Cross ends Beau Greaves’ fairytale run despite stunning fightback",
+      "excerpt": "Rob Cross ends Beau Greaves’ fairytale run despite stunning fightback",
+      "publisher": "The Telegraph",
+      "editorial_label": "right",
+      "published_at": "2026-12-29T23:45:37+00:00",
+      "url": "https://www.telegraph.co.uk/darts/2026/12/29/beau-greaves-luke-littler-world-darts-championship-updates/"
+    },
+    {
+      "title": "US strikes won’t deliver a brighter future for Cuba",
+      "excerpt": "The Trump administration appears bent on regime change but has no plan for what comes afterwards",
+      "publisher": "Financial Times",
+      "editorial_label": "unknown",
+      "published_at": "2026-12-30T15:28:52+00:00",
+      "url": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde"
+    },
+    {
+      "title": "Andy Burnham sparks wood-burning row after flouting Government advice",
+      "excerpt": "The Prime Minister has come under fire for a photo he shared from Christmas",
+      "publisher": "Daily Express Politics",
+      "editorial_label": "right",
+      "published_at": "2026-12-30T17:00:00+00:00",
+      "url": "https://www.express.co.uk/news/politics/2277926/andy-burnham-sparks-wood-burning-row"
+    },
+    {
       "title": "‘If they proscribe us, we get a different vehicle’: Palestine Action ban spawns new protest groups",
       "excerpt": "Silence Elbit Drones and People Against Genocide use similar tactics to PA and say they are making similar impact When an Israeli arms manufacturer sold a UK drone engine factory that had repeatedly been targeted by Palestine Action, it was not just the banned group claiming victory. The sale by Elbit Systems UK (ESUK) of UAV Engines was announced earlier this month, more than 17 months since Pale",
       "publisher": "The Guardian UK Politics",
       "editorial_label": "left",
       "published_at": "2026-12-30T15:00:23+00:00",
       "url": "https://www.theguardian.com/world/2026/dec/30/palestine-action-ban-spawns-new-protest-groups"
-    },
-    {
-      "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
-      "excerpt": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-30T15:27:47+00:00",
-      "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Angela Rayner's sneaky rule change that should make all property owners shudder",
-      "excerpt": "OPINION - MIEKA SMIKES: Under these new rules, Labour have taken sensible safeguards and turned them into an opportunity to literally snatch house keys",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-30T07:00:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2277624/angela-rayners-sneaky-rule-change-comment"
-    },
-    {
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "excerpt": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "publisher": "BBC World",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-30T17:04:41+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "France sets up new police unit to intercept migrant boats launching from remote beaches",
-      "excerpt": "The move comes as Channel crossings fall to their lowest annual total in six years, with 25,636 migrants arriving in the UK so far in 2026",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-30T00:01:21+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/france-migrant-taxi-boats-police-unit-b3109724.html"
-    },
-    {
-      "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
-      "excerpt": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge ‘Labour must not abandon its 1.5m homes target. It needs to take the brakes off’ Keir Starmer’s former policy chief has accused the government of “downgrading its aspirations” on housebuilding after Andy Burnham failed to set any target for new homes in his 10-year plan. Stuart Ingham, who l",
-      "publisher": "The Guardian UK Politics",
-      "editorial_label": "left",
-      "published_at": "2026-12-30T13:00:22+00:00",
-      "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham"
-    },
-    {
-      "title": "Documentaries in 2026: you can see everything and still learn nothing",
-      "excerpt": "Reactions to three very different confessionals proved a poor guide to what a documentary can and can’t achieve",
-      "publisher": "Financial Times",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-30T14:00:03+00:00",
-      "url": "https://www.ft.com/content/cb8ee4e3-2adb-4422-a483-51e46065acb3?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Pensioners face energy bill 'nightmare' as costs to soar this week",
-      "excerpt": "Energy bills will soar from Friday when a new price cap applies",
-      "publisher": "Daily Express Politics",
-      "editorial_label": "right",
-      "published_at": "2026-12-30T06:00:00+00:00",
-      "url": "https://www.express.co.uk/news/politics/2277729/pensioners-face-energy-bill-nightmare"
-    },
-    {
-      "title": "Family sentenced for keeping 84 dogs in squalor",
-      "excerpt": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
-      "publisher": "BBC UK News",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-30T16:55:03+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_campaign=rss&at_medium=RSS"
-    },
-    {
-      "title": "Dog charity urges Andy Burnham to ban fireworks from shop shelves",
-      "excerpt": "The charity says fireworks sales should be restricter to organised public displays only",
-      "publisher": "The Independent UK Politics",
-      "editorial_label": "unknown",
-      "published_at": "2026-12-30T00:01:14+00:00",
-      "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-fireworks-ban-dog-trust-b3109690.html"
     }
   ]
 }
