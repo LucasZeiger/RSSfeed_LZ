@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2027-01-01T19:59:05.315718+00:00",
+  "generated_at": "2027-01-02T01:15:51.473092+00:00",
   "refresh_minutes": 60,
   "sources": [
     {
@@ -214,6 +214,560 @@
     }
   ],
   "articles": [
+    {
+      "id": "e0e7aa6bc138e9069b1e",
+      "source_id": "bbc-uk",
+      "title": "I kept my new year's resolution all year - here's how I did it",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_campaign=rss&at_medium=RSS",
+      "summary": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
+      "published_at": "2027-01-02T01:12:28+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "0742320e7a2fb1c7319a",
+      "source_id": "orf",
+      "title": "Israels Armee warnt Hisbollah vor Angriffen",
+      "url": "https://orf.at/stories/3452597/",
+      "summary": "",
+      "published_at": "2027-01-02T01:10:52+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "9b035a2503af1c48a0a4",
+      "source_id": "orf",
+      "title": "Saudi-Arabien besorgt über neue Angriffe auf Iran",
+      "url": "https://orf.at/stories/3452596/",
+      "summary": "",
+      "published_at": "2027-01-02T01:09:20+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "1899df86b0560094c242",
+      "source_id": "guardian-us",
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a months-long pause in the 10-month-old conflict. Hakeem Jeffries, the incoming House speaker, vowed that congressional Democrats “will advance binding legislation to end the reckless and costly war of choice in Iran” early next week, as Democrats take control of both the US House and",
+      "published_at": "2027-01-02T00:30:16+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "Edward Helmore",
+      "categories": [
+        "US-Israel war on Iran",
+        "World news",
+        "US news",
+        "US politics",
+        "Democrats",
+        "Hakeem Jeffries",
+        "Chuck Schumer"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "b9ebadc025bb4039a703",
+      "source_id": "fox-politics",
+      "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+      "url": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+      "summary": "Democratic lawmakers are furious after President Donald Trump renewed hostilities against Iran just days before a new liberal majority is scheduled to take control of Congress. American and Israeli forces conducted joint strikes against an array of Iranian targets on Friday, officials from both nations have confirmed. A U.S. official told Axios that Trump decided to renew attacks on Thursday, despite the objections of several of his aides. A source briefed on the attack plan told the New York Post that Supreme Leader Mojtaba Khamenei was among the targets of Friday night’s attacks. \"Trump is o",
+      "published_at": "2027-01-02T00:23:08+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "3da6a32c-3443-55b4-a96e-f82f3258a811",
+        "fnc",
+        "Fox News",
+        "fox-news/politics",
+        "fox-news/person/donald-trump",
+        "fox-news/politics/defense/wars/war-with-iran",
+        "fox-news/us/congress",
+        "fox-news/world/conflicts/iran",
+        "fox-news/politics/foreign-policy",
+        "fox-news/politics"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "508870bd60eb1f8ce73a",
+      "source_id": "guardian-us",
+      "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+      "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood international airport, the Federal Aviation Administration said. Continue reading...",
+      "published_at": "2027-01-02T00:17:54+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "Associated Press",
+      "categories": [
+        "Florida",
+        "Air transport",
+        "US news"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "d0429d4eff5e348f264e",
+      "source_id": "orf",
+      "title": "USA und Israel greifen Iran an",
+      "url": "https://orf.at/stories/3452594/",
+      "summary": "",
+      "published_at": "2027-01-01T23:36:03+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "94f5128c356ac4716e16",
+      "source_id": "orf",
+      "title": "USA und Israel starten neue Angriffe auf Iran",
+      "url": "https://orf.at/stories/3452590/",
+      "summary": "Die USA und Israel haben in der Nacht auf Samstag erneut den Iran angegriffen. An mehreren Orten im Land habe es Explosionen gegeben, meldeten Staatsmedien. . Das für die Region zuständige US-Kommando Centcom meldete in der Nacht umfangreiche und anhaltende Kampfhandlungen gegen die Revolutionsgarden. Der Iran reagierte mit Raketenangriffen auf Ziele in Israel. Auch in Dubai waren Berichten zufolge Explosionen zu hören.",
+      "published_at": "2027-01-01T23:29:28+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "0312c345d089634da229",
+      "source_id": "bbc-uk",
+      "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
+      "url": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_campaign=rss&at_medium=RSS",
+      "summary": "Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.",
+      "published_at": "2027-01-01T23:21:41+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "8a155cf97be4f2055612",
+      "source_id": "standard",
+      "title": "USA und Israel starten erneut massive Angriffe auf den Iran – Luftabwehr in Israel und Dubai aktiviert",
+      "url": "https://www.derstandard.at/story/3000000356566/usa-und-israel-starten-erneut-massive-angriffe-auf-den-iran-trump-warnt-tehera?ref=rss",
+      "summary": "Ziel der US-israelischen Angriffe dürfte der Oberste Führer Mojtaba Khamenei gewesen sein. Die neue Offensive soll laut US-Berichten \"Tage dauern\"",
+      "published_at": "2027-01-01T23:18:44+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "15f903dc9d4a7cd5491a",
+      "source_id": "financial-times",
+      "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+      "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+      "summary": "Tehran says it has retaliated against American and Israeli targets, plunging the region into turmoil",
+      "published_at": "2027-01-01T23:14:46+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "financial-times",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "Business"
+    },
+    {
+      "id": "6f6e2c60b251ac71e25e",
+      "source_id": "standard",
+      "title": "Standardrätsel D 11481",
+      "url": "https://www.derstandard.at/story/3000000355827/standardraetsel-d-11481?ref=rss",
+      "summary": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Phoenixen-Rätsel des STANDARD",
+      "published_at": "2027-01-01T23:01:00+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "495939f4c4b88ff513bc",
+      "source_id": "orf",
+      "title": "USA und Israel greifen erneut Iran an",
+      "url": "https://orf.at/stories/3452593/",
+      "summary": "",
+      "published_at": "2027-01-01T22:51:04+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "63553b7e6c9deb681c5a",
+      "source_id": "telegraph",
+      "title": "Calvert-Lewin takes aim at Everton fans after Leeds surge into top four",
+      "url": "https://www.telegraph.co.uk/football/2027/01/01/leeds-united-vs-everton-live-score-and-latest-updates/",
+      "summary": "Calvert-Lewin takes aim at Everton fans after Leeds surge into top four",
+      "published_at": "2027-01-01T22:50:55+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "Dominic King",
+      "categories": [
+        "topics:organisations/leeds-united-fc",
+        "topics:organisations/everton-fc",
+        "topics:events/premier-league",
+        "structure:apple-news-free",
+        "structure:sport",
+        "structure:football",
+        "structure:football/football-live-blog",
+        "structure:us-content"
+      ],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "8742b3555599481c2b13",
+      "source_id": "orf",
+      "title": "Stromausfälle durch Wintersturm in Kalifornien",
+      "url": "https://orf.at/stories/3452591/",
+      "summary": "",
+      "published_at": "2027-01-01T22:25:28+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Chronik"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "1256acd4f48c0fd1f102",
+      "source_id": "orf",
+      "title": "„WSJ“: USA bereiten neue Angriffe auf Kuba vor",
+      "url": "https://orf.at/stories/3452589/",
+      "summary": "",
+      "published_at": "2027-01-01T22:13:05+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "1a1bb215880bd01d95e8",
+      "source_id": "standard",
+      "title": "Furioses Leeds spielt sich mit nächstem Heimsieg in Champions-League-Ränge",
+      "url": "https://www.derstandard.at/story/3000000356565/f252nfter-heimsieg-in-serie-leeds-weiter-furios?ref=rss",
+      "summary": "An der Elland Road gab es ein 3:1 über Everton – den fünften Heimsieg in Folge für Leeds",
+      "published_at": "2027-01-01T22:09:26+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "008645a488a7c41eaa9c",
+      "source_id": "orf",
+      "title": "Neue Regeln für Straße und Schiene",
+      "url": "https://orf.at/stories/3452295/",
+      "summary": "Auf Autofahrende kommen 2027 zahlreiche Änderungen zu. Die Autobahnvignette wird digitalisiert, Verkehrsstrafen vereinheitlicht und neue Vorschriften bei Pickerln und B-Führerscheinen eingeführt. Zugleich steigen die Preise für Lenkerinnen und Lenker. Aber auch Bahnfahrende und Nutzende öffentlicher Verkehrsmittel müssen tiefer in die Tasche greifen.",
+      "published_at": "2027-01-01T22:02:42+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Inland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "f31257172c13f6a68622",
+      "source_id": "fox-politics",
+      "title": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
+      "url": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message",
+      "summary": "President Donald Trump celebrated the first year of his sweeping foreign and domestic agenda in a New Year's Day video posted to Truth Social on Friday, leading with the U.S. military's capture of Venezuelan President Nicolás Maduro and American control over 65 billion barrels of Venezuelan oil. \"Just days into the new year, we captured Venezuelan dictator Nicolás Maduro, won the war in Venezuela in 48 minutes and secured American control over 65 billion barrels of oil,\" Trump said in the message marking the start of 2027. The president's remarks reference Operation Absolute Resolve, the Jan. ",
+      "published_at": "2027-01-01T21:56:37+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "8a06f0ec-2b65-5272-8c0d-6cb00f1d8a43",
+        "fnc",
+        "Fox News",
+        "fox-news/person/donald-trump",
+        "fox-news/politics/executive/white-house",
+        "fox-news/politics/foreign-policy/geopolitics",
+        "fox-news/politics/executive/national-security",
+        "fox-news/politics/foreign-policy",
+        "fox-news/world",
+        "fox-news/politics"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "cb781c37d52e7f5f7242",
+      "source_id": "guardian-us",
+      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+      "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer. Evers’s action means that Brendan Dassey will enter extended supervision outside prison in 2036, rather than having to wait until 2048 – an additional 12 years – even to become eligible. Continue reading...",
+      "published_at": "2027-01-01T21:54:17+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "Associated Press",
+      "categories": [
+        "Wisconsin",
+        "Making a Murderer",
+        "US crime",
+        "US news"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "f917cfe28d20deb85253",
+      "source_id": "bbc-uk",
+      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_campaign=rss&at_medium=RSS",
+      "summary": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+      "published_at": "2027-01-01T21:48:58+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "bbc-uk",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
+    {
+      "id": "b432421cbba63b7a5454",
+      "source_id": "orf",
+      "title": "Kolumbien: Tote bei Angriff auf bewaffnete Gruppe",
+      "url": "https://orf.at/stories/3452588/",
+      "summary": "",
+      "published_at": "2027-01-01T21:39:04+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "779c0b76d8c561bd5467",
+      "source_id": "guardian-us",
+      "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+      "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of people with death sentences. In November, in one of his final major acts in office, the Democrat announced that he was granting clemency to all 548 people in California’s prisons who have been condemned to execution, saying he was changing their sentences to life without the possibility of parole. Continue reading...",
+      "published_at": "2027-01-01T21:32:45+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "Sam Levin",
+      "categories": [
+        "Gavin Newsom",
+        "California",
+        "Capital punishment",
+        "US news",
+        "West Coast"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "10e1316c160fab16df5e",
+      "source_id": "orf",
+      "title": "Luftalarm in Ukraine kurz nach Ende der Waffenruhe",
+      "url": "https://orf.at/stories/3452585/",
+      "summary": "",
+      "published_at": "2027-01-01T21:17:28+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "ae9c7ae041a2f67d65df",
+      "source_id": "orf",
+      "title": "Los-Lobos-Mitgründer Louie Perez verstorben",
+      "url": "https://orf.at/stories/3452584/",
+      "summary": "",
+      "published_at": "2027-01-01T21:11:48+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Kultur"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "26097b2f442f57f5c14b",
+      "source_id": "standard",
+      "title": "Los-Lobos-Mitgründer Louie Pérez im Alter von 73 Jahren gestorben",
+      "url": "https://www.derstandard.at/story/3000000356564/los-lobos-mitgr252nder-louie-p233rez-im-alter-von-73-jahren-gestorben?ref=rss",
+      "summary": "\"La Bamba\" machte die Band weltberühmt. Pérez war Schlagzeuger und einer der Hauptkomponisten",
+      "published_at": "2027-01-01T21:05:29+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "3b692d27d5bccda83ffc",
+      "source_id": "fox-politics",
+      "title": "Will DC's crime turnaround hit a socialist wall when the new mayor takes office?",
+      "url": "https://www.foxnews.com/politics/dc-crime-turnaround-hit-socialist-wall-new-mayor-takes-office",
+      "summary": "After Washington, D.C., rebuked a series of criminal justice reforms that critics dismissed as soft, crime fell to record levels in the nation's capital. But the latest election for the new mayor have some anxious that a potential reversal could see danger return to the streets. On Jan. 2, 2027, City Councilwoman Janeese Lewis George will be sworn in as the eighth mayor of D.C. She will be replacing long-time Mayor Muriel Bowser, widely seen as a more moderate executive. Meanwhile, George is a self-identified democratic socialist who supported defunding the police. Though George and Bowser are",
+      "published_at": "2027-01-01T21:00:25+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "fox-politics",
+      "categories": [
+        "0d1f17ee-4457-5924-a2d5-cd65c030c213",
+        "fnc",
+        "Fox News",
+        "fox-news/politics",
+        "fox-news/us/washington-dc",
+        "fox-news/us/blue-city-crime",
+        "fox-news/crime",
+        "fox-news/media/rise-of-socialism",
+        "fox-news/us/military/national-guard",
+        "fox-news/politics/socialism"
+      ],
+      "language": "en",
+      "country": "US",
+      "category": "Politics"
+    },
+    {
+      "id": "53676e44b84954f7b083",
+      "source_id": "standard",
+      "title": "Black Wings Linz klettern durch 9:2-Spektakel auf Platz zwei",
+      "url": "https://www.derstandard.at/story/3000000356563/eishockey-black-wings-linz-252bernahmen-mit-92-kantersieg-rang-zwei?ref=rss",
+      "summary": "Salzburg siegte bei Meister Graz99ers - KAC verbesserte sich auf Rang vier - Caps-Heimsieg gegen Fehervar - Tabellenführer Bozen gewann Derby-Schlager gegen Pustertal",
+      "published_at": "2027-01-01T20:37:34+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "ab422ef0537119982ad2",
+      "source_id": "standard",
+      "title": "Lilli Tagger startet ihr Tennisjahr in Brisbane gegen Qualifikantin",
+      "url": "https://www.derstandard.at/story/3000000356562/lilli-tagger-startet-ihr-tennisjahr-in-brisbane-gegen-qualifikantin?ref=rss",
+      "summary": "Es geht wieder los: In Australien und Neuseeland finden die ersten Tennisturniere der neuen Saison statt - auch für die ÖTV-Profis",
+      "published_at": "2027-01-01T20:32:40+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "standard",
+      "categories": [],
+      "language": "de",
+      "country": "AT",
+      "category": "Politics"
+    },
+    {
+      "id": "7f8b19fa0fed5b7918c9",
+      "source_id": "orf",
+      "title": "UNO-Mission startet „geordneten Rückzug“",
+      "url": "https://orf.at/stories/3452573/",
+      "summary": "Die Blauhelmmission im Libanon (UNIFIL) hat nach dem Auslaufen ihres Mandats nach fast 50 Jahren am Freitag den Beginn ihres „geordneten“ Rückzugs aus dem Süden des Landes bekanntgegeben. Der Einsatz endet inmitten großer Spannungen im Land. Hintergrund ist ein Streit über die Entwaffnung der proiranischen Terrororganisation Hisbollah.",
+      "published_at": "2027-01-01T20:00:48+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "orf",
+      "categories": [
+        "Ausland"
+      ],
+      "language": "de",
+      "country": "AT",
+      "category": "World"
+    },
+    {
+      "id": "86542d63f39301146faf",
+      "source_id": "bbc-world",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_campaign=rss&at_medium=RSS",
+      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "published_at": "2027-01-01T19:52:32+00:00",
+      "fetched_at": "2027-01-02T01:15:51.473092+00:00",
+      "date_estimated": false,
+      "author": "bbc-world",
+      "categories": [],
+      "language": "en",
+      "country": "UK",
+      "category": "World"
+    },
     {
       "id": "cf80b95f227262a7aa71",
       "source_id": "bbc-uk",
@@ -25596,554 +26150,1006 @@
       "language": "de",
       "country": "AT",
       "category": "Politics"
-    },
-    {
-      "id": "d99ff51f73e7b14f330c",
-      "source_id": "standard",
-      "title": "Alte Wunden, neue Chancen für ÖSV-Abfahrer in Bormio",
-      "url": "https://www.derstandard.at/story/3000000355994/alte-wunden-neue-chancen-fuer-oesv-abfahrer-in-bormio?ref=rss",
-      "summary": "Der Schweizer Alexis Monney war mit einem Torfehler im Abschlusstraining am schnellsten, Vincent Kriechmayr wurde Vierter. Die Abfahrt steigt am Montag, ein Super-G am Dienstag",
-      "published_at": "2026-12-27T13:25:08+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "f08b36cf2d62cce2ba11",
-      "source_id": "standard",
-      "title": "Djokovic soll für Serbien im Daviscup gegen Österreich spielen",
-      "url": "https://www.derstandard.at/story/3000000355993/djokovic-soll-fuer-serbien-im-daviscup-gegen-oesterreich-spielen?ref=rss",
-      "summary": "Der 39-jährige Serbe hat das Duell mit der ÖTV-Equipe im Februar in Vrsac offenbar eingeplant. Ein Einsatz würde eine Voraussetzung für Olympia 2028 in Los Angeles erfüllen",
-      "published_at": "2026-12-27T13:16:30+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "2784af1829461fc3ef55",
-      "source_id": "standard",
-      "title": "Chinas gespaltene Wirtschaft: Schwache Nachfrage im Land trifft auf starke Exporte",
-      "url": "https://www.derstandard.at/story/3000000355978/chinas-gespaltene-wirtschaft-schwache-nachfrage-im-land-trifft-auf-starke-exporte?ref=rss",
-      "summary": "Chinas Industriegewinne verlangsamen sich. Die größeren Autohersteller verdienten von Jänner bis November sogar knapp 30 Prozent weniger als im Vorjahr. Die Elektronikbranche fuhr hingegen mit KI einen Gewinn von über 103 Prozent ein",
-      "published_at": "2026-12-27T13:07:18+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "827cb5b66ed6812cea26",
-      "source_id": "standard",
-      "title": "Verkehrsunfälle in Wien und Niederösterreich, ein Toter",
-      "url": "https://www.derstandard.at/story/3000000355991/verkehrsunfaelle-in-wien-und-niederoesterreich-ein-toter?ref=rss",
-      "summary": "En 83-Jähriger starb in Viehdorf nach einem Aufprall gegen einen Baum. In Wien-Favoriten wurden ein Polizist und ein 17-Jähriger in einem Hochzeitskorso verletzt",
-      "published_at": "2026-12-27T13:05:06+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "88309a2a50c78ed1fb86",
-      "source_id": "express-uk-politics",
-      "title": "Labour told 'time to get a grip' as 'new PIP claim made every 92 seconds'",
-      "url": "https://www.express.co.uk/news/politics/2277281/labour-new-pip-claim",
-      "summary": "The Government has been urged to take the new figures as a \"wake up call\" and stop \"kicking the can down the road\".",
-      "published_at": "2026-12-27T13:05:00+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "Eleanor Burleigh",
-      "categories": [
-        "Politics",
-        "Labour Party",
-        "Disabilities",
-        "Benefits",
-        "PIP",
-        "Personal Independence Payments",
-        "welfare spending",
-        "disability benefits",
-        "Labour welfare reform"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "7a0470ef2c70e3968b66",
-      "source_id": "guardian-us",
-      "title": "Natural return: New Yorkers can now choose to be composted after death",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
-      "summary": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique path About 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively termed by Green-Wood Cemetery as “natural return”. Four years after the practice was legalized by the state of New York, the majestic, neo-gothic, gated, 193-hectare (478-acre) Brooklyn cemetery, resting place to 580,000 people since it was laid in 1838 on rolling hills overlooking New York harbor, announced it was starting w",
-      "published_at": "2026-12-27T13:00:51+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "Edward Helmore in New York City",
-      "categories": [
-        "New York",
-        "Death and dying",
-        "Environment",
-        "US news",
-        "Society"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "6898de9777d9c0d42e6c",
-      "source_id": "fox-politics",
-      "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
-      "url": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties",
-      "summary": "Money and fear of punishment — not patriotism — motivate troops fighting President Vladimir Putin's war, according to a Russian solider who secretly passed information about Moscow's military positions to Ukrainian forces before defecting. Dmitry Zaguzin, a former Russian service member who now fights against Moscow's forces as part of the Freedom of Russia Legion, told Fox News Digital that he began planning his defection after Russia launched its full-scale invasion of Ukraine in 2022, anticipating he would eventually be called back into military service. \"As soon as [the] full-scale invasio",
-      "published_at": "2026-12-27T13:00:25+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "fox-politics",
-      "categories": [
-        "e5b2aeea-c15b-50d4-8acc-c21d0419ce1b",
-        "fnc",
-        "Fox News",
-        "fox-news/world/world-regions/russia",
-        "fox-news/world/conflicts/ukraine",
-        "fox-news/world/personalities/vladimir-putin",
-        "fox-news/us/military",
-        "fox-news/politics/defense/wars",
-        "fox-news/politics",
-        "fox-news/politics"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "155c8486ec670a155c8a",
-      "source_id": "standard",
-      "title": "Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
-      "url": "https://www.derstandard.at/story/3000000355990/mindestens-21-tote-bei-gedr228nge-vor-konzert-in-kamerun?ref=rss",
-      "summary": "Bei den Toten soll es sich um junge Frauen handeln, die Zahl der Opfer könnte noch steigen",
-      "published_at": "2026-12-27T13:00:22+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "403ae312798353a9358d",
-      "source_id": "standard",
-      "title": "Warum sich die Gaming-Szene mit weiblichen Hauptfiguren so schwer tut",
-      "url": "https://www.derstandard.at/story/3000000354042/warum-sich-die-gaming-szene-mit-weiblichen-hauptfiguren-so-schwer-tut?ref=rss",
-      "summary": "Frauen machen hierzulande etwa die Hälfte der Spielenden aus, als Helden in Games dominieren aber weiße Männer. Forschende fordern mehr Vielfalt und Mut in der Spieleentwicklung",
-      "published_at": "2026-12-27T12:57:20+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "e9ae4dbf316f4405d0ed",
-      "source_id": "independent-uk-politics",
-      "title": "Labour in reach of winning majority at general election, new poll suggests",
-      "url": "https://www.independent.co.uk/news/uk/politics/labour-general-election-poll-burnham-latest-b3108800.html",
-      "summary": "Andy Burnham could be set to win back the Red Wall, securing a potential 171 seats across the North of England and the Midlands, the new poll suggests",
-      "published_at": "2026-12-27T12:56:52+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "Athena Stavrou",
-      "categories": [
-        "UK Politics",
-        "UK"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "3a769b41a85dc35c5661",
-      "source_id": "guardian-uk-politics",
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading...",
-      "published_at": "2026-12-27T12:44:01+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "Jessica Elgot Deputy political editor",
-      "categories": [
-        "Ukraine",
-        "Russia",
-        "Politics",
-        "Andy Burnham",
-        "Volodymyr Zelenskyy",
-        "Europe",
-        "World news"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "1baca76ce4f1a32e7019",
-      "source_id": "orf",
-      "title": "US-Handelsstreit: China hält Untersuchungsergebnisse zurück",
-      "url": "https://orf.at/stories/3452140/",
-      "summary": "",
-      "published_at": "2026-12-27T12:37:02+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "c14167647692f64f1d4e",
-      "source_id": "standard",
-      "title": "Rückführung von Syrerin und vierjähriger Tochter sorgt in Deutschland für Kritik",
-      "url": "https://www.derstandard.at/story/3000000355985/rueckfuehrung-von-syrerin-und-vierjaehriger-tochter-sorgt-in-deutschland-fuer-kritik?ref=rss",
-      "summary": "Deutschland hat eine Syrerin und ihre vierjährige Tochter nach Damaskus zurückgeschickt. Zuvor hatten die beiden sechs Wochen im Transitbereich des Flughafens München verbracht",
-      "published_at": "2026-12-27T12:06:46+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "e50109f01aca2f78f053",
-      "source_id": "bbc-world",
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_campaign=rss&at_medium=RSS",
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "published_at": "2026-12-27T12:01:12+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "bbc-world",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "67311638c3a699db597b",
-      "source_id": "express-uk-politics",
-      "title": "Households with gardens face £7,500 charges under Andy Burnham",
-      "url": "https://www.express.co.uk/news/politics/2276827/households-gardens-face-7500-charges",
-      "summary": "New proposed plans are being handled by the Chancellor.",
-      "published_at": "2026-12-27T12:01:00+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "Alycia McNamara",
-      "categories": [
-        "Politics",
-        "Andy Burnham",
-        "Labour Party",
-        "Blackpool",
-        "England",
-        "Conservative Party",
-        "Kemi Badenoch",
-        "John Healey",
-        "Rachel Reeves",
-        "Property"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "adb0131b879012adf2d9",
-      "source_id": "guardian-us",
-      "title": "How to stop New Year’s Eve from being the worst | Dave Schilling",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/27/new-years-eve-expectations",
-      "summary": "Unrealized hopes and exorbitant costs have made me a New Year’s hater. Then again, it’s a nice chance to wear a suit I hate to offer up such terrible news at a moment like this, but it’s time to start prepping for New Year’s Eve. More than 300 days have led us here, the most dreadful holiday on the calendar – our annual reminder of just how horribly lonely we actually are. Continue reading...",
-      "published_at": "2026-12-27T12:00:52+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "Dave Schilling",
-      "categories": [
-        "New year",
-        "Life and style",
-        "Society"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "5e17d904030829489c86",
-      "source_id": "guardian-uk-politics",
-      "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-      "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
-      "summary": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war against Iran to yo-yoing bond markets. But it has continued to defy the pessimists and – in a festive spirit – here are a few reasons to be (cautiously) cheerful. Continue reading...",
-      "published_at": "2026-12-27T12:00:52+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "Heather Stewart",
-      "categories": [
-        "Economics",
-        "Economic growth (GDP)",
-        "Economic policy",
-        "Business",
-        "UK news",
-        "Energy bills",
-        "Household bills",
-        "Politics",
-        "Trade unions"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "2a1495e6ebe03c8dc1cd",
-      "source_id": "orf",
-      "title": "Kiew fürchtet Großangriff vor Silvester",
-      "url": "https://orf.at/stories/3452123/",
-      "summary": "Rund eine Stunde nach Ende der kurzen Weihnachtswaffenruhe am Samstag hat Russland die Ukraine erneut mit Drohnen und Raketen angegriffen. Dabei nahm Moskau vor allem die Energieinfrastruktur ins Visier. Der ukrainische Präsident Wolodymyr Selenskyj warnte anschließend vor einem Großangriff vor der nächsten zweitägigen Waffenruhe, die in der Nacht auf Silvester in Kraft treten soll. Unterdessen kam es auch am Sonntag zu tödlichen Angriffen.",
-      "published_at": "2026-12-27T11:49:01+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "orf",
-      "categories": [
-        "Ausland"
-      ],
-      "language": "de",
-      "country": "AT",
-      "category": "World"
-    },
-    {
-      "id": "00e3a87c6361e949b9fe",
-      "source_id": "standard",
-      "title": "Bleibt Europa auf Kurs, könnte die Ukraine den Krieg 2027 gewinnen",
-      "url": "https://www.derstandard.at/story/3000000355074/bleibt-europa-auf-kurs-koennte-die-ukraine-den-krieg-2027-gewinnen?ref=rss",
-      "summary": "Mit jedem hybriden Angriff, den Putin befiehlt, wächst die Chance, dass Europa endlich einig gegen Russland vorgeht – und der Ukraine entschlossen hilft",
-      "published_at": "2026-12-27T11:48:26+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "59be4760eb5812d8f24e",
-      "source_id": "standard",
-      "title": "Radsport: Pionier Ernesto Colnago mit 94 Jahren gestorben",
-      "url": "https://www.derstandard.at/story/3000000355984/radsport-pionier-ernesto-colnago-mit-94-jahren-gestorben?ref=rss",
-      "summary": "Eddy Merckx und Tadej Pogacar feierten auf den Rädern des Italieners größte Erfolge. Colnago eröffnete 1954 sein eigenes Geschäft und prägte den Radsport über Jahrzehnte",
-      "published_at": "2026-12-27T11:31:13+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "828d0902c1f415694f09",
-      "source_id": "standard",
-      "title": "Donnarumma droht nach nächstem \"dummen Tor\" die Ersatzbank",
-      "url": "https://www.derstandard.at/story/3000000355983/donnarumma-droht-nach-naechstem-dummen-tor-die-ersatzbank?ref=rss",
-      "summary": "Es war der sechste schwere Fauxpas des Torhüters von Manchester City in dieser Saison. Trainer Maresca: \"Wahrscheinlich müssen wir darüber nachdenken, ihm eine Pause zu gönnen\"",
-      "published_at": "2026-12-27T11:25:37+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "534f6619434c8a84ac87",
-      "source_id": "bbc-uk",
-      "title": "Tribute to man killed when car hit pedestrians",
-      "url": "https://www.bbc.co.uk/news/articles/c693387q2124o?at_campaign=rss&at_medium=RSS",
-      "summary": "Stephen Johnson, who died at the scene in Quinton, \"meant the absolute world to us\", his family says.",
-      "published_at": "2026-12-27T11:19:02+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "World"
-    },
-    {
-      "id": "3ed2f7d6efaa3d476449",
-      "source_id": "standard",
-      "title": "19-Jähriger baute in Oberösterreich Unfall, Mutter nahm Schuld auf sich",
-      "url": "https://www.derstandard.at/story/3000000355982/19-jaehriger-baute-in-oberoesterreich-unfall-mutter-nahm-schuld-auf-sich?ref=rss",
-      "summary": "Ein 19-Jähriger prallt in Aschach an der Steyr mit 2,14 Promille gegen Baum. Seine Mutter gab sich als Lenkerin aus",
-      "published_at": "2026-12-27T11:15:08+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "d5978d100cffe51ef12a",
-      "source_id": "standard",
-      "title": "Was tun mit Donald?",
-      "url": "https://www.derstandard.at/story/3000000355554/was-tun-mit-donald?ref=rss",
-      "summary": "Die Verwendungsmöglichkeiten für lahme Enten sind limitiert und von überschaubarem Nutzen",
-      "published_at": "2026-12-27T11:13:52+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "f1460a016c428dc55a0b",
-      "source_id": "standard",
-      "title": "Wann ist es Zeit, eine Freundschaft zu beenden?",
-      "url": "https://www.derstandard.at/story/3000000354517/wann-ist-es-zeit-eine-freundschaft-zu-beenden?ref=rss",
-      "summary": "Manche waren zehn, andere sogar zwanzig Jahre lang eng befreundet, heute sprechen sie kaum noch miteinander. Drei Menschen erzählen, woran ihre Freundschaften zerbrochen sind",
-      "published_at": "2026-12-27T11:07:58+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "ba5f5f50af7c0dc2442e",
-      "source_id": "guardian-us",
-      "title": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir",
-      "summary": "The outgoing Florida governor may not run for president in 2028, but experts say he views himself as a beacon to the extremities of the Republican party One man not even on the ballot during the Republican party’s shellacking in last month’s US midterm elections has emerged as an effective flag-bearer for the ultra-conservative movement voters so soundly rejected. Ron DeSantis, the Florida governor who went from “DeFuture” of the Republican party to a near-outcast after his humiliating failed challenge to Donald Trump for its 2024 presidential nomination, appears to be back in the ascendancy a",
-      "published_at": "2026-12-27T11:00:49+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "Richard Luscombe in Miami",
-      "categories": [
-        "Ron DeSantis",
-        "Republicans",
-        "Florida",
-        "US politics",
-        "US news"
-      ],
-      "language": "en",
-      "country": "US",
-      "category": "Politics"
-    },
-    {
-      "id": "5b77a7c6bf753faf254c",
-      "source_id": "standard",
-      "title": "Crans-Montana begeht Jahreswechsel mit Gedenken an Brandkatastrophe",
-      "url": "https://www.derstandard.at/story/3000000355980/crans-montana-begeht-jahreswechsel-mit-gedenken-an-brandkatastrophe?ref=rss",
-      "summary": "Ein Jahr nach der Katastrophe mit 41 Toten steht der Jahreswechsel in Crans-Montana im Zeichen des Gedenkens. Am Neujahrstag findet in Grône die offizielle Trauerfeier statt",
-      "published_at": "2026-12-27T10:58:48+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "a3542775473bcbd74c23",
-      "source_id": "standard",
-      "title": "Gewaltsame Ausschreitungen gegen Israels Regierung eskalieren weiter",
-      "url": "https://www.derstandard.at/story/3000000355973/gewaltsame-ausschreitungen-gegen-israels-regierung-eskalieren-weiter?ref=rss",
-      "summary": "Todesdrohungen gegen Politiker, Gewalt gegen arabische Israelis und ein immer härterer Ton bei den Demonstrationen dominierten am dritten Protestwochenende in Folge",
-      "published_at": "2026-12-27T10:56:36+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "1aa881ead93343b8ddb1",
-      "source_id": "guardian-uk-politics",
-      "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
-      "summary": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’ Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside government over how the new arrival might affect its most popular resident: Larry the cat. No 10 staff fear the prime minister’s bichon-poo could spook the 19-year-old tabby, who, during his years at Britain’s most famous political address, has caught a mischief of mice and outlasted six prime ministers. Continue reading...",
-      "published_at": "2026-12-27T10:34:07+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "Pippa Crerar Political editor",
-      "categories": [
-        "Cats",
-        "Pets",
-        "Animals",
-        "Andy Burnham",
-        "Politics",
-        "UK news"
-      ],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
-    },
-    {
-      "id": "ccf788f904da4b5930cb",
-      "source_id": "standard",
-      "title": "Der abgesetzte ORF-Direktor Elmar Oberhauser wird 80",
-      "url": "https://www.derstandard.at/story/3000000355963/der-abgesetzte-orf-direktor-elmar-oberhauser-wird-80?ref=rss",
-      "summary": "Auf Wunsch von Westenthalers BZÖ wurde er Infodirektor von ORF-General Alexander Wrabetz. Gegen einen der SPÖ genehmen Chefredakteur legte er sich quer und musste gehen",
-      "published_at": "2026-12-27T10:33:59+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "standard",
-      "categories": [],
-      "language": "de",
-      "country": "AT",
-      "category": "Politics"
-    },
-    {
-      "id": "56a71245ea8e95be21ed",
-      "source_id": "bbc-uk-politics",
-      "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_campaign=rss&at_medium=RSS",
-      "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
-      "published_at": "2026-12-27T10:29:17+00:00",
-      "fetched_at": "2026-12-27T15:26:09.231287+00:00",
-      "date_estimated": false,
-      "author": "bbc-uk-politics",
-      "categories": [],
-      "language": "en",
-      "country": "UK",
-      "category": "Politics"
     }
   ],
   "stories": [
+    {
+      "id": "story-cc20e40501630e27ea06",
+      "title": "I kept my new year's resolution all year - here's how I did it",
+      "overview": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-02T01:12:28+00:00",
+      "updated_at": "2027-01-02T01:12:28+00:00",
+      "article_ids": [
+        "e0e7aa6bc138e9069b1e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-e8856558708902b24ec3",
+      "title": "Israels Armee warnt Hisbollah vor Angriffen",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-02T01:10:52+00:00",
+      "updated_at": "2027-01-02T01:10:52+00:00",
+      "article_ids": [
+        "0742320e7a2fb1c7319a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-9f659fa91937c980b040",
+      "title": "Saudi-Arabien besorgt über neue Angriffe auf Iran",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-02T01:09:20+00:00",
+      "updated_at": "2027-01-02T01:09:20+00:00",
+      "article_ids": [
+        "9b035a2503af1c48a0a4"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-fc1bd374dfd7ab98f76d",
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "overview": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a months-long pause in the 10-month-old conflict. Hakeem Jeffries, the incoming House speaker, vowed that congressional Democrats “will advance binding legislation to end the reckless and costly war of choice in Iran” early next week, as Democrats take control of both the US House and",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-02T00:30:16+00:00",
+      "updated_at": "2027-01-02T00:30:16+00:00",
+      "article_ids": [
+        "1899df86b0560094c242"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-2d19a9d56e152f1bce74",
+      "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+      "overview": "Democratic lawmakers are furious after President Donald Trump renewed hostilities against Iran just days before a new liberal majority is scheduled to take control of Congress. American and Israeli forces conducted joint strikes against an array of Iranian targets on Friday, officials from both nations have confirmed. A U.S. official told Axios that Trump decided to renew attacks on Thursday, despite the objections of several of his aides. A source briefed on the attack plan told the New York Post that Supreme Leader Mojtaba Khamenei was among the targets of Friday night’s attacks. \"Trump is o",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-02T00:23:08+00:00",
+      "updated_at": "2027-01-02T00:23:08+00:00",
+      "article_ids": [
+        "b9ebadc025bb4039a703"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-8fb7bfe48c23e9fa4bab",
+      "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+      "overview": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood international airport, the Federal Aviation Administration said. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-02T00:17:54+00:00",
+      "updated_at": "2027-01-02T00:17:54+00:00",
+      "article_ids": [
+        "508870bd60eb1f8ce73a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-1e3e247b18e87b0af8a5",
+      "title": "USA und Israel greifen erneut Iran an",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T22:51:04+00:00",
+      "updated_at": "2027-01-01T23:36:03+00:00",
+      "article_ids": [
+        "495939f4c4b88ff513bc",
+        "8a155cf97be4f2055612",
+        "94f5128c356ac4716e16",
+        "d0429d4eff5e348f264e"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 3
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "angriffe",
+        "erneut",
+        "greifen",
+        "iran",
+        "israel",
+        "starten",
+        "usa"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-21c934d882621de8c5c4",
+      "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
+      "overview": "Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T23:21:41+00:00",
+      "updated_at": "2027-01-01T23:21:41+00:00",
+      "article_ids": [
+        "0312c345d089634da229"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-b4b136d1d9e6a354479a",
+      "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+      "overview": "Tehran says it has retaliated against American and Israeli targets, plunging the region into turmoil",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T23:14:46+00:00",
+      "updated_at": "2027-01-01T23:14:46+00:00",
+      "article_ids": [
+        "15f903dc9d4a7cd5491a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Business",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-d5f780dcfa1ac85e014e",
+      "title": "Standardrätsel D 11481",
+      "overview": "Täglich neu, exklusiv für Smart-Abonnent:innen: Das knifflige Phoenixen-Rätsel des STANDARD",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T23:01:00+00:00",
+      "updated_at": "2027-01-01T23:01:00+00:00",
+      "article_ids": [
+        "6f6e2c60b251ac71e25e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-268dac9ea0544b89aafe",
+      "title": "Calvert-Lewin takes aim at Everton fans after Leeds surge into top four",
+      "overview": "Calvert-Lewin takes aim at Everton fans after Leeds surge into top four",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T22:50:55+00:00",
+      "updated_at": "2027-01-01T22:50:55+00:00",
+      "article_ids": [
+        "63553b7e6c9deb681c5a"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-2207132dde7614cf6b49",
+      "title": "Stromausfälle durch Wintersturm in Kalifornien",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T22:25:28+00:00",
+      "updated_at": "2027-01-01T22:25:28+00:00",
+      "article_ids": [
+        "8742b3555599481c2b13"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-3e8b160257cc12e2a4bc",
+      "title": "„WSJ“: USA bereiten neue Angriffe auf Kuba vor",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T22:13:05+00:00",
+      "updated_at": "2027-01-01T22:13:05+00:00",
+      "article_ids": [
+        "1256acd4f48c0fd1f102"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-bd75975affed7a992bcf",
+      "title": "Furioses Leeds spielt sich mit nächstem Heimsieg in Champions-League-Ränge",
+      "overview": "An der Elland Road gab es ein 3:1 über Everton – den fünften Heimsieg in Folge für Leeds",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T22:09:26+00:00",
+      "updated_at": "2027-01-01T22:09:26+00:00",
+      "article_ids": [
+        "1a1bb215880bd01d95e8"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-f11e7649ceaf58be901b",
+      "title": "Neue Regeln für Straße und Schiene",
+      "overview": "Auf Autofahrende kommen 2027 zahlreiche Änderungen zu. Die Autobahnvignette wird digitalisiert, Verkehrsstrafen vereinheitlicht und neue Vorschriften bei Pickerln und B-Führerscheinen eingeführt. Zugleich steigen die Preise für Lenkerinnen und Lenker. Aber auch Bahnfahrende und Nutzende öffentlicher Verkehrsmittel müssen tiefer in die Tasche greifen.",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T22:02:42+00:00",
+      "updated_at": "2027-01-01T22:02:42+00:00",
+      "article_ids": [
+        "008645a488a7c41eaa9c"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4a4fb09ca766d4f78cdb",
+      "title": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
+      "overview": "President Donald Trump celebrated the first year of his sweeping foreign and domestic agenda in a New Year's Day video posted to Truth Social on Friday, leading with the U.S. military's capture of Venezuelan President Nicolás Maduro and American control over 65 billion barrels of Venezuelan oil. \"Just days into the new year, we captured Venezuelan dictator Nicolás Maduro, won the war in Venezuela in 48 minutes and secured American control over 65 billion barrels of oil,\" Trump said in the message marking the start of 2027. The president's remarks reference Operation Absolute Resolve, the Jan. ",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T21:56:37+00:00",
+      "updated_at": "2027-01-01T21:56:37+00:00",
+      "article_ids": [
+        "f31257172c13f6a68622"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c950dd7c8819fe3eaa42",
+      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+      "overview": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer. Evers’s action means that Brendan Dassey will enter extended supervision outside prison in 2036, rather than having to wait until 2048 – an additional 12 years – even to become eligible. Continue reading...",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T21:54:17+00:00",
+      "updated_at": "2027-01-01T21:54:17+00:00",
+      "article_ids": [
+        "cb781c37d52e7f5f7242"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-d3d37a0caa3dd512afe9",
+      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+      "overview": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T21:48:58+00:00",
+      "updated_at": "2027-01-01T21:48:58+00:00",
+      "article_ids": [
+        "f917cfe28d20deb85253"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5db957275d3a6aee390c",
+      "title": "Kolumbien: Tote bei Angriff auf bewaffnete Gruppe",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T21:39:04+00:00",
+      "updated_at": "2027-01-01T21:39:04+00:00",
+      "article_ids": [
+        "b432421cbba63b7a5454"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-301714696969f9df7a17",
+      "title": "California Supreme Court blocks Newsom's death row clemency push",
+      "overview": "The California Supreme Court on Thursday denied Gov. Gavin Newsom’s request to change the death sentences of hundreds of inmates to life in prison without parole. The ruling blocks the Democrat governor’s attempt to clear out the largest death row in the Western Hemisphere before he leaves office in January. Under the California Constitution, a governor cannot commute the sentence of anyone who has been convicted of a felony at least twice without a recommendation from at least four state Supreme Court justices. About 70% of California’s 548 death row inmates, or roughly 380 prisoners, fall in",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T03:54:38+00:00",
+      "updated_at": "2027-01-01T21:32:45+00:00",
+      "article_ids": [
+        "69204db4f5552179210b",
+        "779c0b76d8c561bd5467"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [
+        "blocks",
+        "california",
+        "court",
+        "death",
+        "newsom",
+        "row",
+        "supreme"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-4753c279441fa90689de",
+      "title": "Luftalarm in Ukraine kurz nach Ende der Waffenruhe",
+      "overview": "",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T21:17:28+00:00",
+      "updated_at": "2027-01-01T21:17:28+00:00",
+      "article_ids": [
+        "10e1316c160fab16df5e"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c7df6060576b8bf10bc1",
+      "title": "Los-Lobos-Mitgründer Louie Pérez im Alter von 73 Jahren gestorben",
+      "overview": "\"La Bamba\" machte die Band weltberühmt. Pérez war Schlagzeuger und einer der Hauptkomponisten",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T21:05:29+00:00",
+      "updated_at": "2027-01-01T21:11:48+00:00",
+      "article_ids": [
+        "26097b2f442f57f5c14b",
+        "ae9c7ae041a2f67d65df"
+      ],
+      "publisher_count": 2,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [
+        "lobos",
+        "los",
+        "louie",
+        "mitgründer"
+      ],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5b8cd14b26d1ab0ce4ff",
+      "title": "Will DC's crime turnaround hit a socialist wall when the new mayor takes office?",
+      "overview": "After Washington, D.C., rebuked a series of criminal justice reforms that critics dismissed as soft, crime fell to record levels in the nation's capital. But the latest election for the new mayor have some anxious that a potential reversal could see danger return to the streets. On Jan. 2, 2027, City Councilwoman Janeese Lewis George will be sworn in as the eighth mayor of D.C. She will be replacing long-time Mayor Muriel Bowser, widely seen as a more moderate executive. Meanwhile, George is a self-identified democratic socialist who supported defunding the police. Though George and Bowser are",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T21:00:25+00:00",
+      "updated_at": "2027-01-01T21:00:25+00:00",
+      "article_ids": [
+        "3b692d27d5bccda83ffc"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 1,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "US"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-c36448ce7bb8ac74c6a1",
+      "title": "Black Wings Linz klettern durch 9:2-Spektakel auf Platz zwei",
+      "overview": "Salzburg siegte bei Meister Graz99ers - KAC verbesserte sich auf Rang vier - Caps-Heimsieg gegen Fehervar - Tabellenführer Bozen gewann Derby-Schlager gegen Pustertal",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T20:37:34+00:00",
+      "updated_at": "2027-01-01T20:37:34+00:00",
+      "article_ids": [
+        "53676e44b84954f7b083"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-876b07cbeb00954920a1",
+      "title": "Lilli Tagger startet ihr Tennisjahr in Brisbane gegen Qualifikantin",
+      "overview": "Es geht wieder los: In Australien und Neuseeland finden die ersten Tennisturniere der neuen Saison statt - auch für die ÖTV-Profis",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T20:32:40+00:00",
+      "updated_at": "2027-01-01T20:32:40+00:00",
+      "article_ids": [
+        "ab422ef0537119982ad2"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "publisher_counts": {
+        "left": 1,
+        "centre": 0,
+        "right": 0,
+        "unknown": 0
+      },
+      "category": "Politics",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-5d047216ad6f5773664a",
+      "title": "UNO-Mission startet „geordneten Rückzug“",
+      "overview": "Die Blauhelmmission im Libanon (UNIFIL) hat nach dem Auslaufen ihres Mandats nach fast 50 Jahren am Freitag den Beginn ihres „geordneten“ Rückzugs aus dem Süden des Landes bekanntgegeben. Der Einsatz endet inmitten großer Spannungen im Land. Hintergrund ist ein Streit über die Entwaffnung der proiranischen Terrororganisation Hisbollah.",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T20:00:48+00:00",
+      "updated_at": "2027-01-01T20:00:48+00:00",
+      "article_ids": [
+        "7f8b19fa0fed5b7918c9"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "AT"
+      ],
+      "language": "de",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
+    {
+      "id": "story-71717a43e031cce678eb",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "overview": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "title_kind": "source_headline",
+      "first_published": "2027-01-01T19:52:32+00:00",
+      "updated_at": "2027-01-01T19:52:32+00:00",
+      "article_ids": [
+        "86542d63f39301146faf"
+      ],
+      "publisher_count": 1,
+      "article_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "publisher_counts": {
+        "left": 0,
+        "centre": 0,
+        "right": 0,
+        "unknown": 1
+      },
+      "category": "World",
+      "countries": [
+        "UK"
+      ],
+      "language": "en",
+      "common_terms": [],
+      "limitations": [
+        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
+        "Insufficient coverage for comparison."
+      ],
+      "exposures": [],
+      "ai": null
+    },
     {
       "id": "story-1b3bae0fcb93e37f59df",
       "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
@@ -33066,42 +34072,6 @@
         "left": 1,
         "centre": 0,
         "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-301714696969f9df7a17",
-      "title": "California Supreme Court blocks Newsom's death row clemency push",
-      "overview": "The California Supreme Court on Thursday denied Gov. Gavin Newsom’s request to change the death sentences of hundreds of inmates to life in prison without parole. The ruling blocks the Democrat governor’s attempt to clear out the largest death row in the Western Hemisphere before he leaves office in January. Under the California Constitution, a governor cannot commute the sentence of anyone who has been convicted of a felony at least twice without a recommendation from at least four state Supreme Court justices. About 70% of California’s 548 death row inmates, or roughly 380 prisoners, fall in",
-      "title_kind": "source_headline",
-      "first_published": "2027-01-01T03:54:38+00:00",
-      "updated_at": "2027-01-01T03:54:38+00:00",
-      "article_ids": [
-        "69204db4f5552179210b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
         "unknown": 0
       },
       "category": "Politics",
@@ -75269,1122 +76239,6 @@
       ],
       "exposures": [],
       "ai": null
-    },
-    {
-      "id": "story-6c0272b30a4dc25a6ae3",
-      "title": "Alte Wunden, neue Chancen für ÖSV-Abfahrer in Bormio",
-      "overview": "Der Schweizer Alexis Monney war mit einem Torfehler im Abschlusstraining am schnellsten, Vincent Kriechmayr wurde Vierter. Die Abfahrt steigt am Montag, ein Super-G am Dienstag",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T13:25:08+00:00",
-      "updated_at": "2026-12-27T13:25:08+00:00",
-      "article_ids": [
-        "d99ff51f73e7b14f330c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-9349dfaae31939709033",
-      "title": "Djokovic soll für Serbien im Daviscup gegen Österreich spielen",
-      "overview": "Der 39-jährige Serbe hat das Duell mit der ÖTV-Equipe im Februar in Vrsac offenbar eingeplant. Ein Einsatz würde eine Voraussetzung für Olympia 2028 in Los Angeles erfüllen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T13:16:30+00:00",
-      "updated_at": "2026-12-27T13:16:30+00:00",
-      "article_ids": [
-        "f08b36cf2d62cce2ba11"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-61e548e945672f645b4c",
-      "title": "Chinas gespaltene Wirtschaft: Schwache Nachfrage im Land trifft auf starke Exporte",
-      "overview": "Chinas Industriegewinne verlangsamen sich. Die größeren Autohersteller verdienten von Jänner bis November sogar knapp 30 Prozent weniger als im Vorjahr. Die Elektronikbranche fuhr hingegen mit KI einen Gewinn von über 103 Prozent ein",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T13:07:18+00:00",
-      "updated_at": "2026-12-27T13:07:18+00:00",
-      "article_ids": [
-        "2784af1829461fc3ef55"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-56a21390f91d1f33c30f",
-      "title": "Verkehrsunfälle in Wien und Niederösterreich, ein Toter",
-      "overview": "En 83-Jähriger starb in Viehdorf nach einem Aufprall gegen einen Baum. In Wien-Favoriten wurden ein Polizist und ein 17-Jähriger in einem Hochzeitskorso verletzt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T13:05:06+00:00",
-      "updated_at": "2026-12-27T13:05:06+00:00",
-      "article_ids": [
-        "827cb5b66ed6812cea26"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-f914c47f51dba5164865",
-      "title": "Labour told 'time to get a grip' as 'new PIP claim made every 92 seconds'",
-      "overview": "The Government has been urged to take the new figures as a \"wake up call\" and stop \"kicking the can down the road\".",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T13:05:00+00:00",
-      "updated_at": "2026-12-27T13:05:00+00:00",
-      "article_ids": [
-        "88309a2a50c78ed1fb86"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-6445007a0b9b54a8c213",
-      "title": "Natural return: New Yorkers can now choose to be composted after death",
-      "overview": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique path About 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively termed by Green-Wood Cemetery as “natural return”. Four years after the practice was legalized by the state of New York, the majestic, neo-gothic, gated, 193-hectare (478-acre) Brooklyn cemetery, resting place to 580,000 people since it was laid in 1838 on rolling hills overlooking New York harbor, announced it was starting w",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T13:00:51+00:00",
-      "updated_at": "2026-12-27T13:00:51+00:00",
-      "article_ids": [
-        "7a0470ef2c70e3968b66"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-7080e0f44db9728f3f29",
-      "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
-      "overview": "Money and fear of punishment — not patriotism — motivate troops fighting President Vladimir Putin's war, according to a Russian solider who secretly passed information about Moscow's military positions to Ukrainian forces before defecting. Dmitry Zaguzin, a former Russian service member who now fights against Moscow's forces as part of the Freedom of Russia Legion, told Fox News Digital that he began planning his defection after Russia launched its full-scale invasion of Ukraine in 2022, anticipating he would eventually be called back into military service. \"As soon as [the] full-scale invasio",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T13:00:25+00:00",
-      "updated_at": "2026-12-27T13:00:25+00:00",
-      "article_ids": [
-        "6898de9777d9c0d42e6c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-bac89b65e446af478d7e",
-      "title": "Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
-      "overview": "Bei den Toten soll es sich um junge Frauen handeln, die Zahl der Opfer könnte noch steigen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T13:00:22+00:00",
-      "updated_at": "2026-12-27T13:00:22+00:00",
-      "article_ids": [
-        "155c8486ec670a155c8a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0aca42f66525dd5f91f8",
-      "title": "Warum sich die Gaming-Szene mit weiblichen Hauptfiguren so schwer tut",
-      "overview": "Frauen machen hierzulande etwa die Hälfte der Spielenden aus, als Helden in Games dominieren aber weiße Männer. Forschende fordern mehr Vielfalt und Mut in der Spieleentwicklung",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T12:57:20+00:00",
-      "updated_at": "2026-12-27T12:57:20+00:00",
-      "article_ids": [
-        "403ae312798353a9358d"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-299ada754ed44d02d7e2",
-      "title": "Labour in reach of winning majority at general election, new poll suggests",
-      "overview": "Andy Burnham could be set to win back the Red Wall, securing a potential 171 seats across the North of England and the Midlands, the new poll suggests",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T12:56:52+00:00",
-      "updated_at": "2026-12-27T12:56:52+00:00",
-      "article_ids": [
-        "e9ae4dbf316f4405d0ed"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-1b607cd5b45ae5de5c29",
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "overview": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. The prime minister’s promise came as Russian strikes resumed on Kyiv shortly after a 48-hour Christmas ceasefire ended, killing at least one person on Boxing Day. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T12:44:01+00:00",
-      "updated_at": "2026-12-27T12:44:01+00:00",
-      "article_ids": [
-        "3a769b41a85dc35c5661"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-d49b0c99518e894f922e",
-      "title": "US-Handelsstreit: China hält Untersuchungsergebnisse zurück",
-      "overview": "",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T12:37:02+00:00",
-      "updated_at": "2026-12-27T12:37:02+00:00",
-      "article_ids": [
-        "1baca76ce4f1a32e7019"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-fad040372aa425d9fb80",
-      "title": "Rückführung von Syrerin und vierjähriger Tochter sorgt in Deutschland für Kritik",
-      "overview": "Deutschland hat eine Syrerin und ihre vierjährige Tochter nach Damaskus zurückgeschickt. Zuvor hatten die beiden sechs Wochen im Transitbereich des Flughafens München verbracht",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T12:06:46+00:00",
-      "updated_at": "2026-12-27T12:06:46+00:00",
-      "article_ids": [
-        "c14167647692f64f1d4e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-38dfde2566a886447cf5",
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "overview": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T12:01:12+00:00",
-      "updated_at": "2026-12-27T12:01:12+00:00",
-      "article_ids": [
-        "e50109f01aca2f78f053"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-fb33e654cf81fab433a3",
-      "title": "Households with gardens face £7,500 charges under Andy Burnham",
-      "overview": "New proposed plans are being handled by the Chancellor.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T12:01:00+00:00",
-      "updated_at": "2026-12-27T12:01:00+00:00",
-      "article_ids": [
-        "67311638c3a699db597b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 1,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-9e734a04d7641e5cbe36",
-      "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-      "overview": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war against Iran to yo-yoing bond markets. But it has continued to defy the pessimists and – in a festive spirit – here are a few reasons to be (cautiously) cheerful. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T12:00:52+00:00",
-      "updated_at": "2026-12-27T12:00:52+00:00",
-      "article_ids": [
-        "5e17d904030829489c86"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3ce1505a5c22ce57c61a",
-      "title": "How to stop New Year’s Eve from being the worst | Dave Schilling",
-      "overview": "Unrealized hopes and exorbitant costs have made me a New Year’s hater. Then again, it’s a nice chance to wear a suit I hate to offer up such terrible news at a moment like this, but it’s time to start prepping for New Year’s Eve. More than 300 days have led us here, the most dreadful holiday on the calendar – our annual reminder of just how horribly lonely we actually are. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T12:00:52+00:00",
-      "updated_at": "2026-12-27T12:00:52+00:00",
-      "article_ids": [
-        "adb0131b879012adf2d9"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-592977283488d6d0b06a",
-      "title": "Kiew fürchtet Großangriff vor Silvester",
-      "overview": "Rund eine Stunde nach Ende der kurzen Weihnachtswaffenruhe am Samstag hat Russland die Ukraine erneut mit Drohnen und Raketen angegriffen. Dabei nahm Moskau vor allem die Energieinfrastruktur ins Visier. Der ukrainische Präsident Wolodymyr Selenskyj warnte anschließend vor einem Großangriff vor der nächsten zweitägigen Waffenruhe, die in der Nacht auf Silvester in Kraft treten soll. Unterdessen kam es auch am Sonntag zu tödlichen Angriffen.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T11:49:01+00:00",
-      "updated_at": "2026-12-27T11:49:01+00:00",
-      "article_ids": [
-        "2a1495e6ebe03c8dc1cd"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-3a0044a9880a00f47906",
-      "title": "Bleibt Europa auf Kurs, könnte die Ukraine den Krieg 2027 gewinnen",
-      "overview": "Mit jedem hybriden Angriff, den Putin befiehlt, wächst die Chance, dass Europa endlich einig gegen Russland vorgeht – und der Ukraine entschlossen hilft",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T11:48:26+00:00",
-      "updated_at": "2026-12-27T11:48:26+00:00",
-      "article_ids": [
-        "00e3a87c6361e949b9fe"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-676b8cdde5bc800743ae",
-      "title": "Radsport: Pionier Ernesto Colnago mit 94 Jahren gestorben",
-      "overview": "Eddy Merckx und Tadej Pogacar feierten auf den Rädern des Italieners größte Erfolge. Colnago eröffnete 1954 sein eigenes Geschäft und prägte den Radsport über Jahrzehnte",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T11:31:13+00:00",
-      "updated_at": "2026-12-27T11:31:13+00:00",
-      "article_ids": [
-        "59be4760eb5812d8f24e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-1b30be2fc6d2cd2e9e9c",
-      "title": "Donnarumma droht nach nächstem \"dummen Tor\" die Ersatzbank",
-      "overview": "Es war der sechste schwere Fauxpas des Torhüters von Manchester City in dieser Saison. Trainer Maresca: \"Wahrscheinlich müssen wir darüber nachdenken, ihm eine Pause zu gönnen\"",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T11:25:37+00:00",
-      "updated_at": "2026-12-27T11:25:37+00:00",
-      "article_ids": [
-        "828d0902c1f415694f09"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-bffc978be3acc29881ea",
-      "title": "Tribute to man killed when car hit pedestrians",
-      "overview": "Stephen Johnson, who died at the scene in Quinton, \"meant the absolute world to us\", his family says.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T11:19:02+00:00",
-      "updated_at": "2026-12-27T11:19:02+00:00",
-      "article_ids": [
-        "534f6619434c8a84ac87"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "World",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-804b6a9834816df7faca",
-      "title": "19-Jähriger baute in Oberösterreich Unfall, Mutter nahm Schuld auf sich",
-      "overview": "Ein 19-Jähriger prallt in Aschach an der Steyr mit 2,14 Promille gegen Baum. Seine Mutter gab sich als Lenkerin aus",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T11:15:08+00:00",
-      "updated_at": "2026-12-27T11:15:08+00:00",
-      "article_ids": [
-        "3ed2f7d6efaa3d476449"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-278cf1bea8e8b01ec27f",
-      "title": "Was tun mit Donald?",
-      "overview": "Die Verwendungsmöglichkeiten für lahme Enten sind limitiert und von überschaubarem Nutzen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T11:13:52+00:00",
-      "updated_at": "2026-12-27T11:13:52+00:00",
-      "article_ids": [
-        "d5978d100cffe51ef12a"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-05541a25e8f7d255e319",
-      "title": "Wann ist es Zeit, eine Freundschaft zu beenden?",
-      "overview": "Manche waren zehn, andere sogar zwanzig Jahre lang eng befreundet, heute sprechen sie kaum noch miteinander. Drei Menschen erzählen, woran ihre Freundschaften zerbrochen sind",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T11:07:58+00:00",
-      "updated_at": "2026-12-27T11:07:58+00:00",
-      "article_ids": [
-        "f1460a016c428dc55a0b"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-ae0e39d6674d7816cfa8",
-      "title": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
-      "overview": "The outgoing Florida governor may not run for president in 2028, but experts say he views himself as a beacon to the extremities of the Republican party One man not even on the ballot during the Republican party’s shellacking in last month’s US midterm elections has emerged as an effective flag-bearer for the ultra-conservative movement voters so soundly rejected. Ron DeSantis, the Florida governor who went from “DeFuture” of the Republican party to a near-outcast after his humiliating failed challenge to Donald Trump for its 2024 presidential nomination, appears to be back in the ascendancy a",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T11:00:49+00:00",
-      "updated_at": "2026-12-27T11:00:49+00:00",
-      "article_ids": [
-        "ba5f5f50af7c0dc2442e"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-0114809408d63aaaa53b",
-      "title": "Crans-Montana begeht Jahreswechsel mit Gedenken an Brandkatastrophe",
-      "overview": "Ein Jahr nach der Katastrophe mit 41 Toten steht der Jahreswechsel in Crans-Montana im Zeichen des Gedenkens. Am Neujahrstag findet in Grône die offizielle Trauerfeier statt",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T10:58:48+00:00",
-      "updated_at": "2026-12-27T10:58:48+00:00",
-      "article_ids": [
-        "5b77a7c6bf753faf254c"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-5ed6b1df433d5c14d0de",
-      "title": "Gewaltsame Ausschreitungen gegen Israels Regierung eskalieren weiter",
-      "overview": "Todesdrohungen gegen Politiker, Gewalt gegen arabische Israelis und ein immer härterer Ton bei den Demonstrationen dominierten am dritten Protestwochenende in Folge",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T10:56:36+00:00",
-      "updated_at": "2026-12-27T10:56:36+00:00",
-      "article_ids": [
-        "a3542775473bcbd74c23"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-686318b4d5293426d77e",
-      "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
-      "overview": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’ Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside government over how the new arrival might affect its most popular resident: Larry the cat. No 10 staff fear the prime minister’s bichon-poo could spook the 19-year-old tabby, who, during his years at Britain’s most famous political address, has caught a mischief of mice and outlasted six prime ministers. Continue reading...",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T10:34:07+00:00",
-      "updated_at": "2026-12-27T10:34:07+00:00",
-      "article_ids": [
-        "1aa881ead93343b8ddb1"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-2412baed4e61c2494a0b",
-      "title": "Der abgesetzte ORF-Direktor Elmar Oberhauser wird 80",
-      "overview": "Auf Wunsch von Westenthalers BZÖ wurde er Infodirektor von ORF-General Alexander Wrabetz. Gegen einen der SPÖ genehmen Chefredakteur legte er sich quer und musste gehen",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T10:33:59+00:00",
-      "updated_at": "2026-12-27T10:33:59+00:00",
-      "article_ids": [
-        "ccf788f904da4b5930cb"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "publisher_counts": {
-        "left": 1,
-        "centre": 0,
-        "right": 0,
-        "unknown": 0
-      },
-      "category": "Politics",
-      "countries": [
-        "AT"
-      ],
-      "language": "de",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
-    },
-    {
-      "id": "story-da4a51f9cad9b732a336",
-      "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
-      "overview": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
-      "title_kind": "source_headline",
-      "first_published": "2026-12-27T10:29:17+00:00",
-      "updated_at": "2026-12-27T10:29:17+00:00",
-      "article_ids": [
-        "56a71245ea8e95be21ed"
-      ],
-      "publisher_count": 1,
-      "article_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "publisher_counts": {
-        "left": 0,
-        "centre": 0,
-        "right": 0,
-        "unknown": 1
-      },
-      "category": "Politics",
-      "countries": [
-        "UK"
-      ],
-      "language": "en",
-      "common_terms": [],
-      "limitations": [
-        "Coverage reflects configured sources, not all reporting. Political labels are country-contextual editorial assessments.",
-        "Insufficient coverage for comparison."
-      ],
-      "exposures": [],
-      "ai": null
     }
   ],
   "instruments": [
@@ -76509,25 +76363,25 @@
   "markets": [],
   "status": {
     "state": "ok",
-    "attempted_at": "2027-01-01T19:59:05.315718+00:00",
-    "last_success_at": "2027-01-01T19:59:05.315718+00:00",
+    "attempted_at": "2027-01-02T01:15:51.473092+00:00",
+    "last_success_at": "2027-01-02T01:15:51.473092+00:00",
     "errors": [],
     "source_results": {
       "bbc-world": "41 entries",
       "guardian-us": "33 entries",
       "fox-politics": "25 entries",
       "bbc-business": "31 entries",
-      "orf": "25 entries",
-      "standard": "120 entries",
-      "bbc-uk-politics": "20 entries",
-      "sky-uk-politics": "1 entries",
+      "orf": "31 entries",
+      "standard": "118 entries",
+      "bbc-uk-politics": "22 entries",
+      "sky-uk-politics": "not modified",
       "guardian-uk-politics": "21 entries",
-      "telegraph": "not modified",
+      "telegraph": "17 entries",
       "express-uk-politics": "10 entries",
       "telegraph-uk-politics": "not modified",
-      "bbc-uk": "25 entries",
+      "bbc-uk": "26 entries",
       "independent-uk-politics": "3 entries",
-      "financial-times": "10 entries"
+      "financial-times": "9 entries"
     },
     "market_status": "Market price data not configured",
     "ai_status": "AI enrichment not configured"
